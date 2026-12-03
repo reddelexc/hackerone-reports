@@ -10,6 +10,7 @@
   --sidebar-hover: #eef0f4;
   --sidebar-active: #e0e7ff;
   --link: #2563eb;
+  --link-visited: #6d28d9;
   --bounty: #059669;
   --upvotes: #6d28d9;
   --shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
@@ -29,6 +30,7 @@
   --sidebar-hover: #1e2030;
   --sidebar-active: #1e3a5f;
   --link: #60a5fa;
+  --link-visited: #a78bfa;
   --bounty: #34d399;
   --upvotes: #a78bfa;
   --shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
@@ -231,6 +233,10 @@ body {
   color: var(--link);
   text-decoration: none;
   font-weight: 500;
+}
+
+.report-content a:visited {
+  color: var(--link-visited);
 }
 
 .report-content a:hover {
