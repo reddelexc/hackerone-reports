@@ -1,4 +1,101 @@
 program,title,link,upvotes,bounty,vuln_type
+WordPress,Unauthenticated exposure of GatherPress online meeting URL via registered REST post meta (gatherpress_online_event_link),hackerone.com/reports/4032763,8,0.0,Improper Access Control - Generic
+curl,heap-use-after-free in HSTS cache save via reentrant HSTS write callback,hackerone.com/reports/4265852,7,0.0,Use After Free
+Shopify,Theme Access passwords could read staff-member PII through the Admin API,hackerone.com/reports/3576972,12,0.0,Improper Access Control - Generic
+phpBB,Tokenless GET request releases held private messages and applies mailbox rules,hackerone.com/reports/3894647,10,0.0,Cross-Site Request Forgery (CSRF)
+MariaDB,GRANT OPTION-only user can enumerate all database names via SHOW DATABASES / I_S.SCHEMATA - incomplete fix of MDEV-37951,hackerone.com/reports/3908287,8,0.0,Information Disclosure
+Solidus,GHSA-rw5f incomplete fix: solidus_admin address save lets user managers set an admin's password,hackerone.com/reports/4180053,12,0.0,Incorrect Authorization
+Solidus, Incomplete fix for GHSA-r9gh-7v7c-6g4j: guests still buy any variant at a cheaper price via the cart,hackerone.com/reports/4179257,14,0.0,Business Logic Errors
+IBM,Bulk Entitlement Management Vulnerability,hackerone.com/reports/4180378,20,0.0,Improper Access Control - Generic
+Node.js,JSON.parse() silently returns wrong object keys; one parse corrupts later parses in the same isolate,hackerone.com/reports/3799145,16,0.0,Modification of Assumed-Immutable Data (MAID)
+WordPress,Unauthenticated disclosure of trashed/draft post content via o2 read API suppress_filters bypass on make.wordpress.org,hackerone.com/reports/4145445,32,0.0,
+Essity,Unauthenticated .NET SOAP services on www.████████ expose a hidden B2B distributor directory and global download analytics,hackerone.com/reports/3794259,13,0.0,Missing Authentication for Critical Function
+Essity,Authentication Bypass via CVE-2023-45023 in TYPO3 femanager on ████████,hackerone.com/reports/3986567,6,0.0,Missing Authorization
+Essity,Stored XSS in TYPO3 femanager backend via unsanitized registration fields on ████████,hackerone.com/reports/3986667,7,0.0,Cross-site Scripting (XSS) - Stored
+Django,Dot-segment request canonicalization crosses cache route identity,hackerone.com/reports/4089063,11,0.0,
+curl,CRLF injection in the XOAUTH2 bearer token allows HTTP header injection and HTTP/1.1 request splitting,hackerone.com/reports/4260460,19,0.0,
+curl,"Set-Cookie whose first Domain attribute does not match is dropped whole, discarding the matching later Domain (RFC 6265 5.3)",hackerone.com/reports/4257154,8,0.0,
+curl,Quadratic-time parsing of an FTP PASV reply can stall curl,hackerone.com/reports/4260611,7,0.0,Uncontrolled Resource Consumption
+Weblate,"Inconsistent Authorization Allows Glossary Terminology Flag Updates Without `""glossary.edit""`",hackerone.com/reports/4162843,5,0.0,Improper Access Control - Generic
+IBM,SSRF via Service Configuration,hackerone.com/reports/3943272,17,0.0,Server-Side Request Forgery (SSRF)
+IBM,DNS rebinding vulnerability allows browser-based control of database management tools,hackerone.com/reports/3883762,20,0.0,Improper Authentication - Generic
+HackerOne,SSRF Protection Bypass via IPv4-Compatible IPv6 Addresses in private_address_check,hackerone.com/reports/4133874,31,200.0,Server-Side Request Forgery (SSRF)
+curl,CVE-2026-125702: failed redirect another protocol upload UAF,hackerone.com/reports/4237284,17,0.0,Use After Free
+curl,Schannel: CURLSSLOPT_AUTO_CLIENT_CERT authenticates after cross-origin redirect via session cache,hackerone.com/reports/4247943,6,0.0,Authentication Bypass by Primary Weakness
+Essity,Stord HTML Injection in Contact Form,hackerone.com/reports/3761455,18,0.0,XSS Targeting HTML Attributes
+WordPress,WordPress core-updater extracted-installer race: full pre-authentication-to-RCE PoC,hackerone.com/reports/3913508,21,0.0,Improper Access Control - Generic
+Nextcloud,Unicode RTLO character allowed in uploaded filenames leading to executable file upload and misleading UI handling in Nextcloud Notes,hackerone.com/reports/3490059,46,0.0,Violation of Secure Design Principles
+Essity,error based SQL injection on ████████,hackerone.com/reports/4216475,91,0.0,SQL Injection
+Revive Adserver,"Entity deletion can leave agency, advertiser, and publisher accounts active",hackerone.com/reports/4207136,30,0.0,Insufficient Session Expiration
+Revive Adserver,VAST XML injection can replace video playback tracking,hackerone.com/reports/4209444,36,0.0,XML Injection
+Revive Adserver,Cross-advertiser tracker association exposes tracker metadata,hackerone.com/reports/4211442,27,0.0,Improper Access Control - Generic
+Revive Adserver,SQL injection via includebanner array keys in zone-include.php,hackerone.com/reports/4228805,19,0.0,SQL Injection
+Revive Adserver,Formula injection via entity names in XLS reports,hackerone.com/reports/4193662,12,0.0,Code Injection
+Revive Adserver,Cross-agency advertiser and website name disclosure in XLS reports,hackerone.com/reports/4206093,11,0.0,Information Disclosure
+Revive Adserver,Cross-agency campaign and banner name disclosure in zone linking,hackerone.com/reports/4204516,6,0.0,Insecure Direct Object Reference (IDOR)
+Revive Adserver,Unauthenticated cross-tracker variable injection can suppress conversions,hackerone.com/reports/4215622,4,0.0,Improper Access Control - Generic
+Revive Adserver,Reflected XSS through delivery macro re-injection,hackerone.com/reports/4195061,10,0.0,Cross-site Scripting (XSS) - Reflected
+Revive Adserver,Reflected XSS through the ct0 delivery parameter,hackerone.com/reports/4235206,5,0.0,Cross-site Scripting (XSS) - Reflected
+AWS VDP,Python Sandbox Escape in AWS MCP Server `run_script`,hackerone.com/reports/3891423,16,0.0,Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection')
+IBM,Sensitive Access Tokens Logged in Server Log Files,hackerone.com/reports/4172841,18,0.0,Information Disclosure
+IBM,DNS Rebinding Enables Unauthorized MCP Tool Access,hackerone.com/reports/3883702,32,0.0,Improper Authentication - Generic
+Weblate,"weblate.org: a removed customer owner regains ownership with one GET to /fosdem/donate/, even after token rotation, and can lock out the other owners",hackerone.com/reports/4118627,12,0.0,Improper Access Control - Generic
+Essity,Default OAuth2 Credentials on SAP Commerce Cloud — Admin Token via Published Sample Secret (CVE-2026-44761),hackerone.com/reports/3966705,12,0.0,Use of Hard-coded Credentials
+IBM,Unauthenticated API Writes  to Full IBM Software Access,hackerone.com/reports/4180338,31,0.0,Improper Authentication - Generic
+Essity,IDOR: private ████████ post comments can be read and written by any authenticated user,hackerone.com/reports/4191937,35,0.0,Insecure Direct Object Reference (IDOR)
+MariaDB,Spatial functions perform 4-byte heap buffer over-reads on truncated WKB inputs,hackerone.com/reports/3643157,15,0.0,Buffer Over-read
+curl,Multiple Vulnerabilities in curl/libcurl URL Parser (RFC3986 Compliance Issues),hackerone.com/reports/4227402,21,0.0,
+curl,Use-after-free read of the CURLOPT_RESOLVE list after curl_easy_reset(),hackerone.com/reports/4224454,8,0.0,Use After Free
+Node.js,Node.js ZipFile returns attacker-controlled prefix bytes after failed ZIP header validation,hackerone.com/reports/4004290,12,0.0,Business Logic Errors
+Node.js,"crypto.randomUUID() and randomInt() entropy caches are saved into user-land startup snapshots and SEAs, so every process repeats the same values",hackerone.com/reports/4059814,6,0.0,Use of Insufficiently Random Values
+WordPress,"Broken access control: any member can self-assign arbitrary BuddyPress member types via the ungated ""types"" REST parameter, bypassing the bp_moderate ",hackerone.com/reports/3892948,23,0.0,Improper Access Control - Generic
+Evernote,Evernote(WindowsApp) XSS to RCE,hackerone.com/reports/2119149,60,2000.0,Code Injection
+Weblate,"Project-scoped language_aliases reaches LanguageManager.auto_create() unvalidated, creating site-wide Language rows without language.add",hackerone.com/reports/4119675,18,0.0,Improper Access Control - Generic
+Node.js,Node.js Brotli decoder out-of-bounds write permits remote code execution,hackerone.com/reports/4107681,21,0.0,Classic Buffer Overflow
+Rocket.Chat,"Mass assignment in chat.sendMessage allows unprivileged users to forge message state: persistent room DoS, stored HTML injection, and cross-user write",hackerone.com/reports/4059370,14,0.0,Improper Access Control - Generic
+Nextcloud,Nextcloud subadmin → admin takeover when allowed_admin_ranges is set: SubAdmin::isUserAccessible() classifies the admin target via IP-gated isAdmin(),hackerone.com/reports/4004074,17,0.0,Privilege Escalation
+curl,Cross-IP Cookie Disclosure via Empty Custom Host Header Truncation,hackerone.com/reports/4218369,12,0.0,Information Disclosure
+Discourse,Access and see `reactions recieved` on the notification of any user,hackerone.com/reports/2256569,32,0.0,Improper Authentication - Generic
+GitHub, All stored Slack and Teams credentials can be deleted via Management Console CSRF,hackerone.com/reports/3882740,35,0.0,Cross-Site Request Forgery (CSRF)
+Essity,Unauthenticated arbitrary local file read via ABCpdf on www.████████,hackerone.com/reports/4191812,36,0.0,Path Traversal
+Weblate,CPU Exhaustion via Crafted TOML Files in translation-finder,hackerone.com/reports/4105212,21,0.0,Uncontrolled Resource Consumption
+Basecamp,Image upload reaches TIFF/JPEG heap overwrite (potential RCE),hackerone.com/reports/3938691,50,0.0,Heap Overflow
+curl,SFTP connection reuse skips the host-key pin of a later transfer,hackerone.com/reports/4199917,26,0.0,Missing Critical Step in Authentication
+Arc,Unauthenticated remote process termination of Arc RPC nodes via custom JS tracer (Boa engine) leads to sustained node DoS,hackerone.com/reports/3966160,254,10000.0,Uncontrolled Resource Consumption
+Weblate,Anonymous API Rate Limit Bypass via X-Forwarded-For,hackerone.com/reports/4059744,34,0.0,Uncontrolled Resource Consumption
+Weblate,Anonymous Translation Suggestion IP Address Exposure Through Change API,hackerone.com/reports/4117330,24,0.0,Information Disclosure
+Weblate,Privilege escalation via unfiltered role restoration in project backup import,hackerone.com/reports/4081135,48,0.0,Privilege Escalation
+Basecamp,Cross-account stored XSS on app.basecamp.com leads to persistent administrator takeover,hackerone.com/reports/4175245,84,0.0,Cross-site Scripting (XSS) - Stored
+PortSwigger Web Security,Burp Community OpenAPI site-map action reads a local schema example through $id rebasing,hackerone.com/reports/4000535,69,1000.0,Path Traversal
+Shopify,Unauthenticated UCP/MCP catalog access on a password-protected dev store,hackerone.com/reports/4062639,34,0.0,Improper Access Control - Generic
+Node.js,HTTP/2 stream teardown can send freed response memory to the peer,hackerone.com/reports/4110110,28,0.0,Use After Free
+Node.js,HTTPS Agent reuses TLS authentication state across distinct secureContext policies,hackerone.com/reports/3908163,25,0.0,Improper Certificate Validation
+Basecamp,"Public board pages are served Cache-Control: public with no Vary: Cookie, so a   signed-in visitor's response is cached at the edge and returned to ev",hackerone.com/reports/4151790,18,0.0,Information Disclosure
+WordPress,DOM-based XSS in playground.wordpress.net (/scope:*/wp-includes/empty.html) lets any attacker run JavaScript on the origin via a single crafted link,hackerone.com/reports/3863343,36,0.0,Cross-site Scripting (XSS) - DOM
+WordPress,Stored XSS in the Classic block element path,hackerone.com/reports/4100259,28,0.0,Cross-site Scripting (XSS) - Stored
+Revive Adserver,CSRF in tracker invocation page,hackerone.com/reports/3981932,14,0.0,Cross-Site Request Forgery (CSRF)
+Revive Adserver,Cross-agency delivery rule set creation,hackerone.com/reports/3929216,11,0.0,Insecure Direct Object Reference (IDOR)
+Revive Adserver,Cross-agency disclosure in website listing,hackerone.com/reports/3883840,12,0.0,Insecure Direct Object Reference (IDOR)
+Revive Adserver,Reflected XSS via invocation banner ID field in admin-generate.php,hackerone.com/reports/3942028,13,0.0,Cross-site Scripting (XSS) - Reflected
+Revive Adserver,Formula injection in conversion tracking report export,hackerone.com/reports/3859000,9,0.0,Code Injection
+Revive Adserver,Stored XSS via unescaped tracker name in append-code check,hackerone.com/reports/3826207,11,0.0,Cross-site Scripting (XSS) - Stored
+Revive Adserver,Reflected XSS via wrong permission check in conversion statistics,hackerone.com/reports/3878649,10,0.0,Cross-site Scripting (XSS) - Reflected
+Revive Adserver,Reflected XSS in popup invocation options,hackerone.com/reports/3971985,10,0.0,Cross-site Scripting (XSS) - Reflected
+Revive Adserver,Missing campaign ownership check in zone bulk linking,hackerone.com/reports/3958112,10,0.0,Insecure Direct Object Reference (IDOR)
+Revive Adserver,Stored XSS in report date selection,hackerone.com/reports/4116433,2,0.0,Cross-site Scripting (XSS) - Stored
+Revive Adserver,Unauthenticated reflected XSS in update history,hackerone.com/reports/4075098,2,0.0,Cross-site Scripting (XSS) - Reflected
+Revive Adserver,Reflected XSS via invocation iFrame size fields,hackerone.com/reports/3908050,2,0.0,Cross-site Scripting (XSS) - Reflected
+Revive Adserver,Access control bypass due to request precedence issue in global input registration,hackerone.com/reports/3831102,4,0.0,Insecure Direct Object Reference (IDOR)
+Revive Adserver,Blind SQL injection due to request precedence issue in global input registration,hackerone.com/reports/3896779,2,0.0,SQL Injection
+Nextcloud,"Unauthenticated attacker can book appointments at arbitrary times, including outside availability and in the past",hackerone.com/reports/3943436,10,0.0,Business Logic Errors
+IBM,Blind SQL Injection — IBM Training Course Search API,hackerone.com/reports/4152726,17,0.0,SQL Injection
+Essity,"Mass PII Exposure: 120,000+ Consumer Email Addresses Leaked via Author Enumeration on ████████",hackerone.com/reports/3840113,30,0.0,Information Disclosure
+AWS VDP,SQL Injection via Unsanitized Identifiers and String Literals in `@aws-cdk/aws-redshift-alpha` Custom Resource Handlers,hackerone.com/reports/3797662,30,0.0,SQL Injection
+Trellix,Broken Access Control on **healthwatch.trellix.com** Leading to Unauthorized Access and Sensitive Data Exposure,hackerone.com/reports/3417759,45,0.0,Improper Access Control - Generic
+WordPress,Open Email Relay on WordPress Gutenberg Plugin via formAction parameter leads to phishing and spam campaigns,hackerone.com/reports/3460138,24,0.0,
+MariaDB,MariaDB CLI Utility Issues,hackerone.com/reports/3849007,27,0.0,SQL Injection
+curl,curl 8.23.0 keeps sending requests to an HTTP/3 backend after Alt-Svc: clear,hackerone.com/reports/4177724,25,0.0,Improper Access Control - Generic
+Weblate," Billion laughs entity expansion in Qt .ts discovery: a crafted ~950 KB file forces ~55 MB of XML expansion per parse, cost scales with crafted file c",hackerone.com/reports/4094236,29,0.0,XML Entity Expansion
 AWS VDP,Unescaped consent-prompt renderer (HTML()) enables concealed-approval OS command injection in strands-agents/tools use_computer — RCE,hackerone.com/reports/4077800,13,0.0,OS Command Injection
 WordPress,"Unauthenticated Disclosure of Private, Draft, and Password-Protected Post Content via Core Read-Permission Bypass in SCF Reference Fields",hackerone.com/reports/4152553,27,0.0,Information Disclosure
 WordPress,WordCamp Meta gpre: password-protected event RSVP list readable without password via /gpre/v1/.../rsvp-responses,hackerone.com/reports/4029867,23,0.0,Improper Access Control - Generic

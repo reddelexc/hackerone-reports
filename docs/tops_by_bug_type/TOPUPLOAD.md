@@ -43,124 +43,127 @@ Top Upload reports from HackerOne:
 41. [insecure storage of information, you can view any file uploaded to the server without authentication and only with a single link](https://hackerone.com/reports/2007235) to Radancy - 55 upvotes, $0
 42. [Stored XSS via SVG Upload — check_content() Blocklist Bypass & 256-Byte Scan Limit (Self-Propagating Worm)](https://hackerone.com/reports/3606773) to phpBB - 55 upvotes, $0
 43. [SSRF and local file disclosure by video upload on https://www.tube8.com/](https://hackerone.com/reports/574133) to Pornhub - 53 upvotes, $500
-44. [SSRF in VCARD photo upload functionality](https://hackerone.com/reports/296045) to Open-Xchange - 49 upvotes, $850
-45. [Upload of Avatars for other Users](https://hackerone.com/reports/501084) to Rocket.Chat - 47 upvotes, $0
-46. [China - ecjobsdc.starbucks.com.cn html/shtml file upload vulnerability](https://hackerone.com/reports/412481) to Starbucks - 46 upvotes, $0
-47. [Upload profile photo from URL](https://hackerone.com/reports/713) to HackerOne - 44 upvotes, $0
-48. [forum.getmonero.org Shell upload](https://hackerone.com/reports/357858) to Monero - 43 upvotes, $0
-49. [Blind SSRF Vulnerability in Appstore Release Upload Form](https://hackerone.com/reports/2925666) to Nextcloud - 43 upvotes, $0
-50. [Stored XSS via SVG Upload in chat.line.biz](https://hackerone.com/reports/3008878) to LY Corporation - 40 upvotes, $100
-51. [Unrestricted File Upload Blind Stored Xss  in subdomain ads.tiktok.com](https://hackerone.com/reports/1577370) to TikTok - 38 upvotes, $250
-52. [Shell upload in http://widget.support.my.com/](https://hackerone.com/reports/317043) to Mail.ru - 36 upvotes, $1000
-53. [SSRF and local file disclosure by video upload on http://www.youporn.com/](https://hackerone.com/reports/574134) to Pornhub - 35 upvotes, $500
-54. [Unrestricted File Upload on reddit.secure.force.com](https://hackerone.com/reports/1606957) to Reddit - 34 upvotes, $100
-55. [No validation to Image upload user can upload ( php APK zip files and can be used as storage purpose)](https://hackerone.com/reports/1644062) to Linktree - 33 upvotes, $750
-56. [Upload Profile Photo in any folder you want with any extension you want](https://hackerone.com/reports/753375) to Stripo Inc - 33 upvotes, $0
-57. [RCE via File Upload  with a Null Byte Truncated File Extension at https://██████/](https://hackerone.com/reports/2054184) to U.S. Dept Of Defense - 33 upvotes, $0
-58. [SSRF in upload IMG through URL](https://hackerone.com/reports/228377) to Discourse - 32 upvotes, $64
-59. [RCE in profile picture upload](https://hackerone.com/reports/135072) to HackerOne - 32 upvotes, $0
-60. [Unrestricted File Upload](https://hackerone.com/reports/184596) to U.S. Dept Of Defense - 31 upvotes, $0
-61. [SVG file that HTML Included is able to upload via File Manager](https://hackerone.com/reports/437863) to Concrete CMS - 26 upvotes, $0
-62. [Shell upload in partner service](https://hackerone.com/reports/369557) to Mail.ru - 25 upvotes, $500
-63. [Unrestricted file upload on the image of contacts](https://hackerone.com/reports/808287) to Nextcloud - 24 upvotes, $100
-64. [File Upload XSS in image uploading of App in mopub](https://hackerone.com/reports/97672) to X / xAI - 24 upvotes, $0
-65. [SSRF & unrestricted file upload on https://my.stripo.email/](https://hackerone.com/reports/771382) to Stripo Inc - 24 upvotes, $0
-66. [Unrestricted File Upload on https://app.lemlist.com](https://hackerone.com/reports/722919) to lemlist - 24 upvotes, $0
-67. [Wordpress 4.7.2 - Two XSS in Media Upload when file too large.](https://hackerone.com/reports/203515) to WordPress - 23 upvotes, $0
-68. [Unrestricted File Upload on https://auth.ratelimited.me](https://hackerone.com/reports/463604) to RATELIMITED - 23 upvotes, $0
-69. [XSS via unicode characters in upload filename](https://hackerone.com/reports/179695) to WordPress - 23 upvotes, $0
-70. [[SFTP] TOCTOU Race Condition in Upload Resume Logic Leads to Arbitrary File Append](https://hackerone.com/reports/3432833) to curl - 23 upvotes, $0
-71. [Suspended users can bypass UGC upload ban](https://hackerone.com/reports/354660) to Valve - 22 upvotes, $500
-72. [XSS through image upload of contacts using svg file](https://hackerone.com/reports/894876) to Nextcloud - 22 upvotes, $100
-73. [ XXE in upload file feature](https://hackerone.com/reports/105787) to Informatica - 22 upvotes, $0
-74. [Malicious file upload (secure.lahitapiola.fi)](https://hackerone.com/reports/305237) to LocalTapiola - 22 upvotes, $0
-75. [Low privileges (auth) Remote Command Execution - PHP file upload bypass.](https://hackerone.com/reports/841397) to ExpressionEngine - 22 upvotes, $0
-76. [Reporters can upload design to issues using the "Move to" feature](https://hackerone.com/reports/1112297) to GitLab - 21 upvotes, $600
-77. [Server side request forgery on image upload for lists](https://hackerone.com/reports/158016) to Instacart - 21 upvotes, $50
-78. [Arbritrary file Upload on AirMax](https://hackerone.com/reports/73480) to Ubiquiti Inc. - 21 upvotes, $0
-79. [XSS through image upload of contacts using svg file with png extension ](https://hackerone.com/reports/998422) to Nextcloud - 21 upvotes, $0
-80. [Unrestricted Upload of File with Dangerous Type](https://hackerone.com/reports/1081766) to Enjin - 20 upvotes, $0
-81. [Unrestricted File Upload in Chat Window](https://hackerone.com/reports/826288) to Qulture.Rocks - 19 upvotes, $0
-82. [Unauthenticated arbitrary file upload on the https://█████/ (█████████)](https://hackerone.com/reports/698789) to U.S. Dept Of Defense - 19 upvotes, $0
-83. [[chaturbate.com] - CSRF Vulnerability on image upload](https://hackerone.com/reports/401483) to Chaturbate - 17 upvotes, $300
-84. [(Pornhub & Youporn & Brazzers ANDROID APP) : Upload Malicious APK / Overrite Existing APK  / Android BackOffice Access ](https://hackerone.com/reports/142352) to Pornhub - 16 upvotes, $1500
-85. [[█████] Bug Reports allow for Unrestricted File Upload](https://hackerone.com/reports/1850065) to U.S. Dept Of Defense - 16 upvotes, $0
-86. [SVG parser loads external resources on image upload](https://hackerone.com/reports/97501) to Shopify - 15 upvotes, $0
-87. [Unrestricted File Upload Leads to XSS & Potential RCE](https://hackerone.com/reports/900179) to U.S. Dept Of Defense - 15 upvotes, $0
-88. [Buddypress 2.9.1 - Exceeding the maximum upload size  - XSS leading to potential RCE. ](https://hackerone.com/reports/263109) to WordPress - 14 upvotes, $0
-89. [Unrestricted file upload (RCE)](https://hackerone.com/reports/343726) to Node.js third-party modules - 14 upvotes, $0
-90. [SVG file upload leads to XML injection](https://hackerone.com/reports/845832) to Lab45 - 14 upvotes, $0
-91. [Blind SSRF via image upload URL downloader on https://██████/ ](https://hackerone.com/reports/1691501) to U.S. Dept Of Defense - 14 upvotes, $0
-92. [Content-Security Policy bypass with File Uploads](https://hackerone.com/reports/1380157) to Rocket.Chat - 14 upvotes, $0
-93. [Unrestricted File Upload To Xss Stored [ https://ideas.browser.mail.ru/ ]](https://hackerone.com/reports/603788) to Mail.ru - 13 upvotes, $0
-94. [(Critical) Remote Code Execution Through Old TinyMCE upload bypass](https://hackerone.com/reports/778629) to 8x8 - 13 upvotes, $0
-95. [Unrestricted File Upload in Chat Window](https://hackerone.com/reports/925513) to OWOX, Inc. - 13 upvotes, $0
-96. [store xss in calendar via upload filename](https://hackerone.com/reports/385407) to Open-Xchange - 12 upvotes, $250
-97. [DOS: out of memory from gif through upload api](https://hackerone.com/reports/1620170) to Mattermost - 12 upvotes, $150
-98. [Post Based XSS On Upload Via CK Editor [semrush.com]](https://hackerone.com/reports/375352) to Semrush - 12 upvotes, $0
-99. [Unrestricted File Upload Leading to Remote Code Execution](https://hackerone.com/reports/683965) to Central Security Project - 12 upvotes, $0
-100. [Remote code execution due to unvalidated file upload](https://hackerone.com/reports/1164452) to MTN Group - 12 upvotes, $0
-101. [Unauthenticated arbitrary file upload on the https://█████/ (█████.mil)](https://hackerone.com/reports/698793) to U.S. Dept Of Defense - 12 upvotes, $0
-102. [41: `main_checkfds()` pipe reuse leaks proxy credentials into HTTPS upload body](https://hackerone.com/reports/3973158) to curl - 12 upvotes, $0
-103. [Open redirect open.rocket.chat/file-upload/ID/filename.svg](https://hackerone.com/reports/368927) to Rocket.Chat - 11 upvotes, $0
-104. [Vulnerability in GoldSource Engine allows to upload and run an arbitrary DLL on client](https://hackerone.com/reports/508894) to Valve - 11 upvotes, $0
-105. [File upload vulnerability on a DoD website](https://hackerone.com/reports/191243) to U.S. Dept Of Defense - 10 upvotes, $0
-106. [UniFi Video Server - Arbitrary file upload as SYSTEM](https://hackerone.com/reports/129641) to Ubiquiti Inc. - 10 upvotes, $0
-107. [File Upload Restriction Bypass](https://hackerone.com/reports/259913) to U.S. Dept Of Defense - 10 upvotes, $0
-108. [idor on upload profile functionality ](https://hackerone.com/reports/741683) to U.S. Dept Of Defense - 10 upvotes, $0
-109. [Upload and delete files in debug page without access control.](https://hackerone.com/reports/1714767) to U.S. Dept Of Defense - 10 upvotes, $0
-110. [DNN - Unrestricted Arbitrary File Upload #████████](https://hackerone.com/reports/3414079) to U.S. Dept Of Defense - 10 upvotes, $0
-111. [A malicious user can upload a malicious script through managesieve  and trigger its execution in order to consume almost 100% of CPU (LMTP).](https://hackerone.com/reports/989668) to Open-Xchange - 9 upvotes, $300
-112. [apps.owncloud.com: Malicious file upload leads to remote code execution](https://hackerone.com/reports/84374) to ownCloud - 9 upvotes, $0
-113. [Stored XSS thru SVG upload](https://hackerone.com/reports/130591) to Moneybird - 9 upvotes, $0
-114. [Unrestricted File Upload on https://my.stripo.email and https://stripo.email](https://hackerone.com/reports/823588) to Stripo Inc - 9 upvotes, $0
-115. [Unrestricted File Upload to ███████SubmitRequest/Index.cfm?fwa=wizardform](https://hackerone.com/reports/813395) to U.S. Dept Of Defense - 9 upvotes, $0
-116. [TFTP upload ignores --continue-at / CURLOPT_RESUME_FROM and leaks skipped local file prefix](https://hackerone.com/reports/3776433) to curl - 9 upvotes, $0
-117. [CVE-2026-92392: HTTP/2 upload Use-After-Free](https://hackerone.com/reports/4030333) to curl - 9 upvotes, $0
-118. [Possible to Upload Local Arbitrary Private File to the Cloud  against User's Will](https://hackerone.com/reports/384472) to Mail.ru - 8 upvotes, $150
-119. [Unrestricted File Upload](https://hackerone.com/reports/683024) to U.S. Dept Of Defense - 8 upvotes, $0
-120. [From Unrestricted File Upload to Remote Command Execution](https://hackerone.com/reports/4836) to Yahoo! - 7 upvotes, $0
-121. [Remote file Inclusion - RFI in upload](https://hackerone.com/reports/14092) to Slack - 7 upvotes, $0
-122. [Upload directory of Mtn.ci](https://hackerone.com/reports/762118) to MTN Group - 7 upvotes, $0
-123. [Avatar image upload and bypass  real image verification ](https://hackerone.com/reports/145604) to Nextcloud - 6 upvotes, $0
-124. [Unrestricted file upload - cloudacademy.informatica.com](https://hackerone.com/reports/253202) to Informatica - 6 upvotes, $0
-125. [Arbitrary file upload when setting an avatar](https://hackerone.com/reports/149268) to ExpressionEngine - 6 upvotes, $0
-126. [HTML injection and limited XSS via logo image upload - Nextcloud 12.0.0](https://hackerone.com/reports/231524) to Nextcloud - 6 upvotes, $0
-127. [Unrestricted file upload vulnerability in IMCE](https://hackerone.com/reports/1121317) to Acronis - 6 upvotes, $0
-128. [Rustls backend discloses out-of-bounds heap data during legal IMAP upload cancellation](https://hackerone.com/reports/4085412) to curl - 6 upvotes, $0
-129. [CodeQL query to detect weak (duplicated) encryption keys for ASP.NET Telerik Upload ](https://hackerone.com/reports/781880) to GitHub Security Lab - 5 upvotes, $500
-130. [Image Upload Path Disclosure](https://hackerone.com/reports/158021) to Instacart - 5 upvotes, $100
-131. [Missing "size check" on files to upload could make memory leaks.](https://hackerone.com/reports/19532) to Uzbey - 5 upvotes, $0
-132. [Malicious File Upload](https://hackerone.com/reports/131028) to Moneybird - 5 upvotes, $0
-133. [File upload over private IM channel](https://hackerone.com/reports/143903) to Slack - 5 upvotes, $0
-134. [potential RCE and XSS via file upload requiring user account and default settings](https://hackerone.com/reports/678727) to Nextcloud - 5 upvotes, $0
-135. [ActiveStorage direct upload fails to sign content-length header for S3 service](https://hackerone.com/reports/789579) to Ruby on Rails - 5 upvotes, $0
-136. [Able to upload backgrounds before entering 2FA](https://hackerone.com/reports/1080839) to CS Money - 5 upvotes, $0
-137. [[z.tochka.com] Unlimited file uploads lead to malware executed](https://hackerone.com/reports/950853) to QIWI - 5 upvotes, $0
-138. [Arbitrary file upload and stored XSS via ███ support request](https://hackerone.com/reports/865354) to U.S. Dept Of Defense - 5 upvotes, $0
-139. [RTSP ANNOUNCE/SET_PARAMETER upload with --use-ascii / CURLOPT_TRANSFERTEXT sends more body bytes than the declared Content-Length (incomplete fix of e](https://hackerone.com/reports/4124486) to curl - 5 upvotes, $0
-140. [SCP upload with --crlf sends more bytes than the size declared to the server (same class curl refused for IMAP CVE-2026-87864 and RTSP)](https://hackerone.com/reports/4123654) to curl - 5 upvotes, $0
-141. [Arbitrary file uploads to Amazon WS.](https://hackerone.com/reports/7929) to HackerOne - 4 upvotes, $0
-142. [Can upload files without authentication on AirFibre 3.2](https://hackerone.com/reports/201529) to Ubiquiti Inc. - 4 upvotes, $0
-143. [Upload directory of Mtn.co.sz has listing enabled](https://hackerone.com/reports/760484) to MTN Group - 4 upvotes, $0
-144. [Unrestricted file upload leads to stored xss on https://████████/](https://hackerone.com/reports/854445) to U.S. Dept Of Defense - 4 upvotes, $0
-145. [Full path disclosure vulnerability  via Upload .htaccess file](https://hackerone.com/reports/919429) to Nextcloud - 4 upvotes, $0
-146. [S3 bucket Upload on studio.redditinc.com (s3-r-w.ap-east-1.amazonaws.com)](https://hackerone.com/reports/1276733) to Reddit - 4 upvotes, $0
-147. [Reflected XSS via File Upload](https://hackerone.com/reports/1816181) to Reddit - 4 upvotes, $0
-148. [Flash Cross Domain Policy Bypass by Using File Upload and Redirection - only in Chrome](https://hackerone.com/reports/51265) to Internet Bug Bounty - 3 upvotes, $0
-149. [NoSQL-Injection discloses S3 File Upload URLs](https://hackerone.com/reports/1458020) to Rocket.Chat - 3 upvotes, $0
-150. [36: HTTP upload resume offset consumed twice after early 307/308 redirect](https://hackerone.com/reports/3971706) to curl - 3 upvotes, $0
-151. [libcurl TLS shorter-retry mismatch discloses client heap memory during cancelled IMAPS upload](https://hackerone.com/reports/4105853) to curl - 3 upvotes, $0
-152. [e.mail.ru: File upload "Chapito" circus](https://hackerone.com/reports/20616) to Mail.ru - 2 upvotes, $1000
-153. [ftp upload of video allows naming that is not sanitized as the manual naming](https://hackerone.com/reports/45368) to Vimeo - 2 upvotes, $0
-154. [Arbitrary File Upload in Logo & Log in image Theming setting.](https://hackerone.com/reports/155690) to Nextcloud - 2 upvotes, $0
-155. [libcurl upload read callbacks miss recursive API guard, allowing prohibited multi API reentry and ASAN-confirmed UAF](https://hackerone.com/reports/3832393) to curl - 2 upvotes, $0
-156. [File upload XSS (Java applet) on http://slackatwork.com/](https://hackerone.com/reports/97657) to Slack - 1 upvotes, $200
-157. [cloud.mail.ru: File upload XSS using Content-Type header](https://hackerone.com/reports/20720) to Mail.ru - 1 upvotes, $150
-158. [Remote File Upload Vulnerability in business-blog.zomato.com](https://hackerone.com/reports/114389) to Eternal - 1 upvotes, $0
-159. [Uploading Plain Text to uber-documents.s3.amazonaws.com Through the Driver Document Upload Page](https://hackerone.com/reports/126374) to Uber - 1 upvotes, $0
-160. [UNRESTRICTED FILE UPLOAD AT chat.makerdao.com](https://hackerone.com/reports/692360) to BlockDev Sp. Z o.o - 1 upvotes, $0
-161. [Parallel upload hangs curl if upload file not found](https://hackerone.com/reports/1019372) to curl - 1 upvotes, $0
-162. [Null Pointer Dereference in PHP Session Upload Progress](https://hackerone.com/reports/798744) to Internet Bug Bounty - 1 upvotes, $0
-163. [CVE-2026-111954: upload reader failed redirect UAF](https://hackerone.com/reports/4123190) to curl - 1 upvotes, $0
-164. [unknow files Upload  in profile photo](https://hackerone.com/reports/52383) to Dropbox Acquisitions - 0 upvotes, $0
+44. [Image upload reaches TIFF/JPEG heap overwrite (potential RCE)](https://hackerone.com/reports/3938691) to Basecamp - 50 upvotes, $0
+45. [SSRF in VCARD photo upload functionality](https://hackerone.com/reports/296045) to Open-Xchange - 49 upvotes, $850
+46. [Upload of Avatars for other Users](https://hackerone.com/reports/501084) to Rocket.Chat - 47 upvotes, $0
+47. [China - ecjobsdc.starbucks.com.cn html/shtml file upload vulnerability](https://hackerone.com/reports/412481) to Starbucks - 46 upvotes, $0
+48. [Unicode RTLO character allowed in uploaded filenames leading to executable file upload and misleading UI handling in Nextcloud Notes](https://hackerone.com/reports/3490059) to Nextcloud - 46 upvotes, $0
+49. [Upload profile photo from URL](https://hackerone.com/reports/713) to HackerOne - 44 upvotes, $0
+50. [forum.getmonero.org Shell upload](https://hackerone.com/reports/357858) to Monero - 43 upvotes, $0
+51. [Blind SSRF Vulnerability in Appstore Release Upload Form](https://hackerone.com/reports/2925666) to Nextcloud - 43 upvotes, $0
+52. [Stored XSS via SVG Upload in chat.line.biz](https://hackerone.com/reports/3008878) to LY Corporation - 40 upvotes, $100
+53. [Unrestricted File Upload Blind Stored Xss  in subdomain ads.tiktok.com](https://hackerone.com/reports/1577370) to TikTok - 38 upvotes, $250
+54. [Shell upload in http://widget.support.my.com/](https://hackerone.com/reports/317043) to Mail.ru - 36 upvotes, $1000
+55. [SSRF and local file disclosure by video upload on http://www.youporn.com/](https://hackerone.com/reports/574134) to Pornhub - 35 upvotes, $500
+56. [Unrestricted File Upload on reddit.secure.force.com](https://hackerone.com/reports/1606957) to Reddit - 34 upvotes, $100
+57. [No validation to Image upload user can upload ( php APK zip files and can be used as storage purpose)](https://hackerone.com/reports/1644062) to Linktree - 33 upvotes, $750
+58. [Upload Profile Photo in any folder you want with any extension you want](https://hackerone.com/reports/753375) to Stripo Inc - 33 upvotes, $0
+59. [RCE via File Upload  with a Null Byte Truncated File Extension at https://██████/](https://hackerone.com/reports/2054184) to U.S. Dept Of Defense - 33 upvotes, $0
+60. [SSRF in upload IMG through URL](https://hackerone.com/reports/228377) to Discourse - 32 upvotes, $64
+61. [RCE in profile picture upload](https://hackerone.com/reports/135072) to HackerOne - 32 upvotes, $0
+62. [Unrestricted File Upload](https://hackerone.com/reports/184596) to U.S. Dept Of Defense - 31 upvotes, $0
+63. [SVG file that HTML Included is able to upload via File Manager](https://hackerone.com/reports/437863) to Concrete CMS - 26 upvotes, $0
+64. [Shell upload in partner service](https://hackerone.com/reports/369557) to Mail.ru - 25 upvotes, $500
+65. [Unrestricted file upload on the image of contacts](https://hackerone.com/reports/808287) to Nextcloud - 24 upvotes, $100
+66. [File Upload XSS in image uploading of App in mopub](https://hackerone.com/reports/97672) to X / xAI - 24 upvotes, $0
+67. [SSRF & unrestricted file upload on https://my.stripo.email/](https://hackerone.com/reports/771382) to Stripo Inc - 24 upvotes, $0
+68. [Unrestricted File Upload on https://app.lemlist.com](https://hackerone.com/reports/722919) to lemlist - 24 upvotes, $0
+69. [Wordpress 4.7.2 - Two XSS in Media Upload when file too large.](https://hackerone.com/reports/203515) to WordPress - 23 upvotes, $0
+70. [Unrestricted File Upload on https://auth.ratelimited.me](https://hackerone.com/reports/463604) to RATELIMITED - 23 upvotes, $0
+71. [XSS via unicode characters in upload filename](https://hackerone.com/reports/179695) to WordPress - 23 upvotes, $0
+72. [[SFTP] TOCTOU Race Condition in Upload Resume Logic Leads to Arbitrary File Append](https://hackerone.com/reports/3432833) to curl - 23 upvotes, $0
+73. [Suspended users can bypass UGC upload ban](https://hackerone.com/reports/354660) to Valve - 22 upvotes, $500
+74. [XSS through image upload of contacts using svg file](https://hackerone.com/reports/894876) to Nextcloud - 22 upvotes, $100
+75. [ XXE in upload file feature](https://hackerone.com/reports/105787) to Informatica - 22 upvotes, $0
+76. [Malicious file upload (secure.lahitapiola.fi)](https://hackerone.com/reports/305237) to LocalTapiola - 22 upvotes, $0
+77. [Low privileges (auth) Remote Command Execution - PHP file upload bypass.](https://hackerone.com/reports/841397) to ExpressionEngine - 22 upvotes, $0
+78. [Reporters can upload design to issues using the "Move to" feature](https://hackerone.com/reports/1112297) to GitLab - 21 upvotes, $600
+79. [Server side request forgery on image upload for lists](https://hackerone.com/reports/158016) to Instacart - 21 upvotes, $50
+80. [Arbritrary file Upload on AirMax](https://hackerone.com/reports/73480) to Ubiquiti Inc. - 21 upvotes, $0
+81. [XSS through image upload of contacts using svg file with png extension ](https://hackerone.com/reports/998422) to Nextcloud - 21 upvotes, $0
+82. [Unrestricted Upload of File with Dangerous Type](https://hackerone.com/reports/1081766) to Enjin - 20 upvotes, $0
+83. [Unrestricted File Upload in Chat Window](https://hackerone.com/reports/826288) to Qulture.Rocks - 19 upvotes, $0
+84. [Unauthenticated arbitrary file upload on the https://█████/ (█████████)](https://hackerone.com/reports/698789) to U.S. Dept Of Defense - 19 upvotes, $0
+85. [[chaturbate.com] - CSRF Vulnerability on image upload](https://hackerone.com/reports/401483) to Chaturbate - 17 upvotes, $300
+86. [CVE-2026-125702: failed redirect another protocol upload UAF](https://hackerone.com/reports/4237284) to curl - 17 upvotes, $0
+87. [(Pornhub & Youporn & Brazzers ANDROID APP) : Upload Malicious APK / Overrite Existing APK  / Android BackOffice Access ](https://hackerone.com/reports/142352) to Pornhub - 16 upvotes, $1500
+88. [[█████] Bug Reports allow for Unrestricted File Upload](https://hackerone.com/reports/1850065) to U.S. Dept Of Defense - 16 upvotes, $0
+89. [SVG parser loads external resources on image upload](https://hackerone.com/reports/97501) to Shopify - 15 upvotes, $0
+90. [Unrestricted File Upload Leads to XSS & Potential RCE](https://hackerone.com/reports/900179) to U.S. Dept Of Defense - 15 upvotes, $0
+91. [Buddypress 2.9.1 - Exceeding the maximum upload size  - XSS leading to potential RCE. ](https://hackerone.com/reports/263109) to WordPress - 14 upvotes, $0
+92. [Unrestricted file upload (RCE)](https://hackerone.com/reports/343726) to Node.js third-party modules - 14 upvotes, $0
+93. [SVG file upload leads to XML injection](https://hackerone.com/reports/845832) to Lab45 - 14 upvotes, $0
+94. [Blind SSRF via image upload URL downloader on https://██████/ ](https://hackerone.com/reports/1691501) to U.S. Dept Of Defense - 14 upvotes, $0
+95. [Content-Security Policy bypass with File Uploads](https://hackerone.com/reports/1380157) to Rocket.Chat - 14 upvotes, $0
+96. [Unrestricted File Upload To Xss Stored [ https://ideas.browser.mail.ru/ ]](https://hackerone.com/reports/603788) to Mail.ru - 13 upvotes, $0
+97. [(Critical) Remote Code Execution Through Old TinyMCE upload bypass](https://hackerone.com/reports/778629) to 8x8 - 13 upvotes, $0
+98. [Unrestricted File Upload in Chat Window](https://hackerone.com/reports/925513) to OWOX, Inc. - 13 upvotes, $0
+99. [store xss in calendar via upload filename](https://hackerone.com/reports/385407) to Open-Xchange - 12 upvotes, $250
+100. [DOS: out of memory from gif through upload api](https://hackerone.com/reports/1620170) to Mattermost - 12 upvotes, $150
+101. [Post Based XSS On Upload Via CK Editor [semrush.com]](https://hackerone.com/reports/375352) to Semrush - 12 upvotes, $0
+102. [Unrestricted File Upload Leading to Remote Code Execution](https://hackerone.com/reports/683965) to Central Security Project - 12 upvotes, $0
+103. [Remote code execution due to unvalidated file upload](https://hackerone.com/reports/1164452) to MTN Group - 12 upvotes, $0
+104. [Unauthenticated arbitrary file upload on the https://█████/ (█████.mil)](https://hackerone.com/reports/698793) to U.S. Dept Of Defense - 12 upvotes, $0
+105. [41: `main_checkfds()` pipe reuse leaks proxy credentials into HTTPS upload body](https://hackerone.com/reports/3973158) to curl - 12 upvotes, $0
+106. [Open redirect open.rocket.chat/file-upload/ID/filename.svg](https://hackerone.com/reports/368927) to Rocket.Chat - 11 upvotes, $0
+107. [Vulnerability in GoldSource Engine allows to upload and run an arbitrary DLL on client](https://hackerone.com/reports/508894) to Valve - 11 upvotes, $0
+108. [File upload vulnerability on a DoD website](https://hackerone.com/reports/191243) to U.S. Dept Of Defense - 10 upvotes, $0
+109. [UniFi Video Server - Arbitrary file upload as SYSTEM](https://hackerone.com/reports/129641) to Ubiquiti Inc. - 10 upvotes, $0
+110. [File Upload Restriction Bypass](https://hackerone.com/reports/259913) to U.S. Dept Of Defense - 10 upvotes, $0
+111. [idor on upload profile functionality ](https://hackerone.com/reports/741683) to U.S. Dept Of Defense - 10 upvotes, $0
+112. [Upload and delete files in debug page without access control.](https://hackerone.com/reports/1714767) to U.S. Dept Of Defense - 10 upvotes, $0
+113. [DNN - Unrestricted Arbitrary File Upload #████████](https://hackerone.com/reports/3414079) to U.S. Dept Of Defense - 10 upvotes, $0
+114. [A malicious user can upload a malicious script through managesieve  and trigger its execution in order to consume almost 100% of CPU (LMTP).](https://hackerone.com/reports/989668) to Open-Xchange - 9 upvotes, $300
+115. [apps.owncloud.com: Malicious file upload leads to remote code execution](https://hackerone.com/reports/84374) to ownCloud - 9 upvotes, $0
+116. [Stored XSS thru SVG upload](https://hackerone.com/reports/130591) to Moneybird - 9 upvotes, $0
+117. [Unrestricted File Upload on https://my.stripo.email and https://stripo.email](https://hackerone.com/reports/823588) to Stripo Inc - 9 upvotes, $0
+118. [Unrestricted File Upload to ███████SubmitRequest/Index.cfm?fwa=wizardform](https://hackerone.com/reports/813395) to U.S. Dept Of Defense - 9 upvotes, $0
+119. [TFTP upload ignores --continue-at / CURLOPT_RESUME_FROM and leaks skipped local file prefix](https://hackerone.com/reports/3776433) to curl - 9 upvotes, $0
+120. [CVE-2026-92392: HTTP/2 upload Use-After-Free](https://hackerone.com/reports/4030333) to curl - 9 upvotes, $0
+121. [Possible to Upload Local Arbitrary Private File to the Cloud  against User's Will](https://hackerone.com/reports/384472) to Mail.ru - 8 upvotes, $150
+122. [Unrestricted File Upload](https://hackerone.com/reports/683024) to U.S. Dept Of Defense - 8 upvotes, $0
+123. [From Unrestricted File Upload to Remote Command Execution](https://hackerone.com/reports/4836) to Yahoo! - 7 upvotes, $0
+124. [Remote file Inclusion - RFI in upload](https://hackerone.com/reports/14092) to Slack - 7 upvotes, $0
+125. [Upload directory of Mtn.ci](https://hackerone.com/reports/762118) to MTN Group - 7 upvotes, $0
+126. [Avatar image upload and bypass  real image verification ](https://hackerone.com/reports/145604) to Nextcloud - 6 upvotes, $0
+127. [Unrestricted file upload - cloudacademy.informatica.com](https://hackerone.com/reports/253202) to Informatica - 6 upvotes, $0
+128. [Arbitrary file upload when setting an avatar](https://hackerone.com/reports/149268) to ExpressionEngine - 6 upvotes, $0
+129. [HTML injection and limited XSS via logo image upload - Nextcloud 12.0.0](https://hackerone.com/reports/231524) to Nextcloud - 6 upvotes, $0
+130. [Unrestricted file upload vulnerability in IMCE](https://hackerone.com/reports/1121317) to Acronis - 6 upvotes, $0
+131. [Rustls backend discloses out-of-bounds heap data during legal IMAP upload cancellation](https://hackerone.com/reports/4085412) to curl - 6 upvotes, $0
+132. [CodeQL query to detect weak (duplicated) encryption keys for ASP.NET Telerik Upload ](https://hackerone.com/reports/781880) to GitHub Security Lab - 5 upvotes, $500
+133. [Image Upload Path Disclosure](https://hackerone.com/reports/158021) to Instacart - 5 upvotes, $100
+134. [Missing "size check" on files to upload could make memory leaks.](https://hackerone.com/reports/19532) to Uzbey - 5 upvotes, $0
+135. [Malicious File Upload](https://hackerone.com/reports/131028) to Moneybird - 5 upvotes, $0
+136. [File upload over private IM channel](https://hackerone.com/reports/143903) to Slack - 5 upvotes, $0
+137. [potential RCE and XSS via file upload requiring user account and default settings](https://hackerone.com/reports/678727) to Nextcloud - 5 upvotes, $0
+138. [ActiveStorage direct upload fails to sign content-length header for S3 service](https://hackerone.com/reports/789579) to Ruby on Rails - 5 upvotes, $0
+139. [Able to upload backgrounds before entering 2FA](https://hackerone.com/reports/1080839) to CS Money - 5 upvotes, $0
+140. [[z.tochka.com] Unlimited file uploads lead to malware executed](https://hackerone.com/reports/950853) to QIWI - 5 upvotes, $0
+141. [Arbitrary file upload and stored XSS via ███ support request](https://hackerone.com/reports/865354) to U.S. Dept Of Defense - 5 upvotes, $0
+142. [RTSP ANNOUNCE/SET_PARAMETER upload with --use-ascii / CURLOPT_TRANSFERTEXT sends more body bytes than the declared Content-Length (incomplete fix of e](https://hackerone.com/reports/4124486) to curl - 5 upvotes, $0
+143. [SCP upload with --crlf sends more bytes than the size declared to the server (same class curl refused for IMAP CVE-2026-87864 and RTSP)](https://hackerone.com/reports/4123654) to curl - 5 upvotes, $0
+144. [Arbitrary file uploads to Amazon WS.](https://hackerone.com/reports/7929) to HackerOne - 4 upvotes, $0
+145. [Can upload files without authentication on AirFibre 3.2](https://hackerone.com/reports/201529) to Ubiquiti Inc. - 4 upvotes, $0
+146. [Upload directory of Mtn.co.sz has listing enabled](https://hackerone.com/reports/760484) to MTN Group - 4 upvotes, $0
+147. [Unrestricted file upload leads to stored xss on https://████████/](https://hackerone.com/reports/854445) to U.S. Dept Of Defense - 4 upvotes, $0
+148. [Full path disclosure vulnerability  via Upload .htaccess file](https://hackerone.com/reports/919429) to Nextcloud - 4 upvotes, $0
+149. [S3 bucket Upload on studio.redditinc.com (s3-r-w.ap-east-1.amazonaws.com)](https://hackerone.com/reports/1276733) to Reddit - 4 upvotes, $0
+150. [Reflected XSS via File Upload](https://hackerone.com/reports/1816181) to Reddit - 4 upvotes, $0
+151. [Flash Cross Domain Policy Bypass by Using File Upload and Redirection - only in Chrome](https://hackerone.com/reports/51265) to Internet Bug Bounty - 3 upvotes, $0
+152. [NoSQL-Injection discloses S3 File Upload URLs](https://hackerone.com/reports/1458020) to Rocket.Chat - 3 upvotes, $0
+153. [36: HTTP upload resume offset consumed twice after early 307/308 redirect](https://hackerone.com/reports/3971706) to curl - 3 upvotes, $0
+154. [libcurl TLS shorter-retry mismatch discloses client heap memory during cancelled IMAPS upload](https://hackerone.com/reports/4105853) to curl - 3 upvotes, $0
+155. [e.mail.ru: File upload "Chapito" circus](https://hackerone.com/reports/20616) to Mail.ru - 2 upvotes, $1000
+156. [ftp upload of video allows naming that is not sanitized as the manual naming](https://hackerone.com/reports/45368) to Vimeo - 2 upvotes, $0
+157. [Arbitrary File Upload in Logo & Log in image Theming setting.](https://hackerone.com/reports/155690) to Nextcloud - 2 upvotes, $0
+158. [libcurl upload read callbacks miss recursive API guard, allowing prohibited multi API reentry and ASAN-confirmed UAF](https://hackerone.com/reports/3832393) to curl - 2 upvotes, $0
+159. [File upload XSS (Java applet) on http://slackatwork.com/](https://hackerone.com/reports/97657) to Slack - 1 upvotes, $200
+160. [cloud.mail.ru: File upload XSS using Content-Type header](https://hackerone.com/reports/20720) to Mail.ru - 1 upvotes, $150
+161. [Remote File Upload Vulnerability in business-blog.zomato.com](https://hackerone.com/reports/114389) to Eternal - 1 upvotes, $0
+162. [Uploading Plain Text to uber-documents.s3.amazonaws.com Through the Driver Document Upload Page](https://hackerone.com/reports/126374) to Uber - 1 upvotes, $0
+163. [UNRESTRICTED FILE UPLOAD AT chat.makerdao.com](https://hackerone.com/reports/692360) to BlockDev Sp. Z o.o - 1 upvotes, $0
+164. [Parallel upload hangs curl if upload file not found](https://hackerone.com/reports/1019372) to curl - 1 upvotes, $0
+165. [Null Pointer Dereference in PHP Session Upload Progress](https://hackerone.com/reports/798744) to Internet Bug Bounty - 1 upvotes, $0
+166. [CVE-2026-111954: upload reader failed redirect UAF](https://hackerone.com/reports/4123190) to curl - 1 upvotes, $0
+167. [unknow files Upload  in profile photo](https://hackerone.com/reports/52383) to Dropbox Acquisitions - 0 upvotes, $0

@@ -185,20 +185,20 @@
       "file": "tops_by_program/TOPAUTOMATTIC.md"
     },
     {
-      "name": "shopify-scripts",
-      "file": "tops_by_program/TOPSHOPIFYSCRIPTS.md"
-    },
-    {
       "name": "Weblate",
       "file": "tops_by_program/TOPWEBLATE.md"
     },
     {
-      "name": "Legal Robot",
-      "file": "tops_by_program/TOPLEGALROBOT.md"
+      "name": "shopify-scripts",
+      "file": "tops_by_program/TOPSHOPIFYSCRIPTS.md"
     },
     {
       "name": "Node.js",
       "file": "tops_by_program/TOPNODEJS.md"
+    },
+    {
+      "name": "Legal Robot",
+      "file": "tops_by_program/TOPLEGALROBOT.md"
     },
     {
       "name": "Gratipay",
@@ -249,12 +249,12 @@
       "file": "tops_by_program/TOPROCKSTARGAMES.md"
     },
     {
-      "name": "Ubiquiti Inc.",
-      "file": "tops_by_program/TOPUBIQUITIINC.md"
-    },
-    {
       "name": "WordPress",
       "file": "tops_by_program/TOPWORDPRESS.md"
+    },
+    {
+      "name": "Ubiquiti Inc.",
+      "file": "tops_by_program/TOPUBIQUITIINC.md"
     },
     {
       "name": "Rocket.Chat",

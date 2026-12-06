@@ -48,51 +48,52 @@ Top reports from Rocket.Chat program at HackerOne:
 46. [Slack Token exposed over internet (Github)](https://hackerone.com/reports/386614) to Rocket.Chat - 14 upvotes, $0
 47. [Arbitrary file read in Rocket.Chat-Desktop](https://hackerone.com/reports/943737) to Rocket.Chat - 14 upvotes, $0
 48. [Content-Security Policy bypass with File Uploads](https://hackerone.com/reports/1380157) to Rocket.Chat - 14 upvotes, $0
-49. [Remote Code Execution in Rocket.Chat Desktop](https://hackerone.com/reports/276031) to Rocket.Chat - 13 upvotes, $0
-50. [API Keys Hardcoded in Github repository](https://hackerone.com/reports/766346) to Rocket.Chat - 13 upvotes, $0
-51. [Post-Auth Blind NoSQL Injection in the users.list API leads to Remote Code Execution](https://hackerone.com/reports/1130874) to Rocket.Chat - 13 upvotes, $0
-52. [Insecure use of shell.openExternal() in Rocket.Chat Desktop App leading to RCE](https://hackerone.com/reports/924151) to Rocket.Chat - 13 upvotes, $0
-53. [Unauthenticated clients can modify Livechat Business Hours](https://hackerone.com/reports/1063164) to Rocket.Chat - 13 upvotes, $0
-54. [Hi! Security Team Rocket.Chat, It's possible to get information about the users emails without authentication](https://hackerone.com/reports/1089116) to Rocket.Chat - 12 upvotes, $0
-55. [Blind XSS](https://hackerone.com/reports/1091118) to Rocket.Chat - 12 upvotes, $0
-56. [XSS in various MessageTypes](https://hackerone.com/reports/1379400) to Rocket.Chat - 12 upvotes, $0
-57. [Open redirect open.rocket.chat/file-upload/ID/filename.svg](https://hackerone.com/reports/368927) to Rocket.Chat - 11 upvotes, $0
-58. [XSS (leads to arbitrary file read in Rocket.Chat-Desktop)](https://hackerone.com/reports/724153) to Rocket.Chat - 11 upvotes, $0
-59. [Session Hijack via Self-XSS](https://hackerone.com/reports/962902) to Rocket.Chat - 11 upvotes, $0
-60. [NoSQL injection in listEmojiCustom method call](https://hackerone.com/reports/1757676) to Rocket.Chat - 11 upvotes, $0
-61. [Rocket.Chat Desktop client fails to open browser on 3rd party external actions from PDF documents](https://hackerone.com/reports/1967109) to Rocket.Chat - 11 upvotes, $0
-62. [Improper ACL in Message Starring](https://hackerone.com/reports/1060837) to Rocket.Chat - 11 upvotes, $0
-63. [Moving private messages into vision with updateMessage method](https://hackerone.com/reports/1406479) to Rocket.Chat - 10 upvotes, $0
-64. [Broken access control on apps ](https://hackerone.com/reports/491892) to Rocket.Chat - 9 upvotes, $0
-65. [Possible Domain Takeover on AWS Instance.](https://hackerone.com/reports/1390782) to Rocket.Chat - 9 upvotes, $0
-66. [Regex account takeover](https://hackerone.com/reports/1581059) to Rocket.Chat - 9 upvotes, $0
-67. [TOTP 2 Factor Authentication Bypass](https://hackerone.com/reports/1448268) to Rocket.Chat - 8 upvotes, $0
-68. [Pinning leaks message content](https://hackerone.com/reports/1062538) to Rocket.Chat - 8 upvotes, $0
-69. [XSS (stored) Wizard is saving executable code](https://hackerone.com/reports/384517) to Rocket.Chat - 7 upvotes, $0
-70. [Reflected Cross-Site Scripting(CVE-2022-32770 )](https://hackerone.com/reports/1844777) to Rocket.Chat - 7 upvotes, $0
-71. [Impersonation in Sequential Messages](https://hackerone.com/reports/1379645) to Rocket.Chat - 7 upvotes, $0
-72. [Bypass local authentication (PIN code)](https://hackerone.com/reports/1126414) to Rocket.Chat - 6 upvotes, $0
-73. [Improper Access Control - Generic](https://hackerone.com/reports/992280) to Rocket.Chat - 6 upvotes, $0
-74. [Mute User can disclose private channel members to unauthorized users](https://hackerone.com/reports/1445810) to Rocket.Chat - 6 upvotes, $0
-75. [SAML authentication bypass through unauthenticated `addSamlProvider` Meteor Call](https://hackerone.com/reports/1049375) to Rocket.Chat - 5 upvotes, $0
-76. [Post-Auth Stored XSS with User Interaction leads to Remote Code Execution](https://hackerone.com/reports/1132202) to Rocket.Chat - 5 upvotes, $0
-77. [Custom crafted message object in Meteor.Call allows remote code execution and impersonation](https://hackerone.com/reports/534887) to Rocket.Chat - 5 upvotes, $0
-78. [Messages can be hidden regardless of server configuration](https://hackerone.com/reports/1379451) to Rocket.Chat - 5 upvotes, $0
-79. [Cross-Site-Scripting in "Search Messages"](https://hackerone.com/reports/1781131) to Rocket.Chat - 5 upvotes, $0
-80. [User Impersonation through sendMessage options](https://hackerone.com/reports/1031525) to Rocket.Chat - 5 upvotes, $0
-81. [Persistent CSS injection with ’marked’ markdown parser in Rocket.Chat](https://hackerone.com/reports/1401268) to Rocket.Chat - 4 upvotes, $0
-82. [API route chat.getThreadsList leaks private message content](https://hackerone.com/reports/1446767) to Rocket.Chat - 4 upvotes, $0
-83. [Insecure use of shell.openExternal() leads to RCE in Rocket.Chat-Desktop](https://hackerone.com/reports/1781102) to Rocket.Chat - 4 upvotes, $0
-84. [Android App Crashes while sending message to users/ on channel ](https://hackerone.com/reports/832217) to Rocket.Chat - 3 upvotes, $0
-85. [It is possible to elevate privileges for any authenticated user to view permissions matrix and view Direct messages without appropriate permissions.](https://hackerone.com/reports/917946) to Rocket.Chat - 3 upvotes, $0
-86. [getUserMentionsByChannel leaks messages with mention from private channel](https://hackerone.com/reports/1410246) to Rocket.Chat - 3 upvotes, $0
-87. [REST API gets `query` as parameter and executes it](https://hackerone.com/reports/1140631) to Rocket.Chat - 3 upvotes, $0
-88. [NoSQL-Injection discloses S3 File Upload URLs](https://hackerone.com/reports/1458020) to Rocket.Chat - 3 upvotes, $0
-89. [Retrospective change of message timestamp and order](https://hackerone.com/reports/1379635) to Rocket.Chat - 3 upvotes, $0
-90. [Maliciously crafted message can cause Rocket.Chat server to stop responding](https://hackerone.com/reports/1461340) to Rocket.Chat - 3 upvotes, $0
-91. [Message ID Enumeration with Action Link Handler](https://hackerone.com/reports/1406953) to Rocket.Chat - 2 upvotes, $0
-92. [getRoomRoles Method leaks Channel Owner](https://hackerone.com/reports/1447440) to Rocket.Chat - 2 upvotes, $0
-93. [Rocket.chat user info security issue](https://hackerone.com/reports/1517377) to Rocket.Chat - 2 upvotes, $0
-94. [getUsersOfRoom discloses users in private channels](https://hackerone.com/reports/1410357) to Rocket.Chat - 2 upvotes, $0
-95. [Unintended information disclosure in the Hubot Log files](https://hackerone.com/reports/1394399) to Rocket.Chat - 1 upvotes, $0
-96. [Message ID Enumeration with Regular Expression in getReadReceipts Meteor method](https://hackerone.com/reports/1377105) to Rocket.Chat - 1 upvotes, $0
+49. [Mass assignment in chat.sendMessage allows unprivileged users to forge message state: persistent room DoS, stored HTML injection, and cross-user write](https://hackerone.com/reports/4059370) to Rocket.Chat - 14 upvotes, $0
+50. [Remote Code Execution in Rocket.Chat Desktop](https://hackerone.com/reports/276031) to Rocket.Chat - 13 upvotes, $0
+51. [API Keys Hardcoded in Github repository](https://hackerone.com/reports/766346) to Rocket.Chat - 13 upvotes, $0
+52. [Post-Auth Blind NoSQL Injection in the users.list API leads to Remote Code Execution](https://hackerone.com/reports/1130874) to Rocket.Chat - 13 upvotes, $0
+53. [Insecure use of shell.openExternal() in Rocket.Chat Desktop App leading to RCE](https://hackerone.com/reports/924151) to Rocket.Chat - 13 upvotes, $0
+54. [Unauthenticated clients can modify Livechat Business Hours](https://hackerone.com/reports/1063164) to Rocket.Chat - 13 upvotes, $0
+55. [Hi! Security Team Rocket.Chat, It's possible to get information about the users emails without authentication](https://hackerone.com/reports/1089116) to Rocket.Chat - 12 upvotes, $0
+56. [Blind XSS](https://hackerone.com/reports/1091118) to Rocket.Chat - 12 upvotes, $0
+57. [XSS in various MessageTypes](https://hackerone.com/reports/1379400) to Rocket.Chat - 12 upvotes, $0
+58. [Open redirect open.rocket.chat/file-upload/ID/filename.svg](https://hackerone.com/reports/368927) to Rocket.Chat - 11 upvotes, $0
+59. [XSS (leads to arbitrary file read in Rocket.Chat-Desktop)](https://hackerone.com/reports/724153) to Rocket.Chat - 11 upvotes, $0
+60. [Session Hijack via Self-XSS](https://hackerone.com/reports/962902) to Rocket.Chat - 11 upvotes, $0
+61. [NoSQL injection in listEmojiCustom method call](https://hackerone.com/reports/1757676) to Rocket.Chat - 11 upvotes, $0
+62. [Rocket.Chat Desktop client fails to open browser on 3rd party external actions from PDF documents](https://hackerone.com/reports/1967109) to Rocket.Chat - 11 upvotes, $0
+63. [Improper ACL in Message Starring](https://hackerone.com/reports/1060837) to Rocket.Chat - 11 upvotes, $0
+64. [Moving private messages into vision with updateMessage method](https://hackerone.com/reports/1406479) to Rocket.Chat - 10 upvotes, $0
+65. [Broken access control on apps ](https://hackerone.com/reports/491892) to Rocket.Chat - 9 upvotes, $0
+66. [Possible Domain Takeover on AWS Instance.](https://hackerone.com/reports/1390782) to Rocket.Chat - 9 upvotes, $0
+67. [Regex account takeover](https://hackerone.com/reports/1581059) to Rocket.Chat - 9 upvotes, $0
+68. [TOTP 2 Factor Authentication Bypass](https://hackerone.com/reports/1448268) to Rocket.Chat - 8 upvotes, $0
+69. [Pinning leaks message content](https://hackerone.com/reports/1062538) to Rocket.Chat - 8 upvotes, $0
+70. [XSS (stored) Wizard is saving executable code](https://hackerone.com/reports/384517) to Rocket.Chat - 7 upvotes, $0
+71. [Reflected Cross-Site Scripting(CVE-2022-32770 )](https://hackerone.com/reports/1844777) to Rocket.Chat - 7 upvotes, $0
+72. [Impersonation in Sequential Messages](https://hackerone.com/reports/1379645) to Rocket.Chat - 7 upvotes, $0
+73. [Bypass local authentication (PIN code)](https://hackerone.com/reports/1126414) to Rocket.Chat - 6 upvotes, $0
+74. [Improper Access Control - Generic](https://hackerone.com/reports/992280) to Rocket.Chat - 6 upvotes, $0
+75. [Mute User can disclose private channel members to unauthorized users](https://hackerone.com/reports/1445810) to Rocket.Chat - 6 upvotes, $0
+76. [SAML authentication bypass through unauthenticated `addSamlProvider` Meteor Call](https://hackerone.com/reports/1049375) to Rocket.Chat - 5 upvotes, $0
+77. [Post-Auth Stored XSS with User Interaction leads to Remote Code Execution](https://hackerone.com/reports/1132202) to Rocket.Chat - 5 upvotes, $0
+78. [Custom crafted message object in Meteor.Call allows remote code execution and impersonation](https://hackerone.com/reports/534887) to Rocket.Chat - 5 upvotes, $0
+79. [Messages can be hidden regardless of server configuration](https://hackerone.com/reports/1379451) to Rocket.Chat - 5 upvotes, $0
+80. [Cross-Site-Scripting in "Search Messages"](https://hackerone.com/reports/1781131) to Rocket.Chat - 5 upvotes, $0
+81. [User Impersonation through sendMessage options](https://hackerone.com/reports/1031525) to Rocket.Chat - 5 upvotes, $0
+82. [Persistent CSS injection with ’marked’ markdown parser in Rocket.Chat](https://hackerone.com/reports/1401268) to Rocket.Chat - 4 upvotes, $0
+83. [API route chat.getThreadsList leaks private message content](https://hackerone.com/reports/1446767) to Rocket.Chat - 4 upvotes, $0
+84. [Insecure use of shell.openExternal() leads to RCE in Rocket.Chat-Desktop](https://hackerone.com/reports/1781102) to Rocket.Chat - 4 upvotes, $0
+85. [Android App Crashes while sending message to users/ on channel ](https://hackerone.com/reports/832217) to Rocket.Chat - 3 upvotes, $0
+86. [It is possible to elevate privileges for any authenticated user to view permissions matrix and view Direct messages without appropriate permissions.](https://hackerone.com/reports/917946) to Rocket.Chat - 3 upvotes, $0
+87. [getUserMentionsByChannel leaks messages with mention from private channel](https://hackerone.com/reports/1410246) to Rocket.Chat - 3 upvotes, $0
+88. [REST API gets `query` as parameter and executes it](https://hackerone.com/reports/1140631) to Rocket.Chat - 3 upvotes, $0
+89. [NoSQL-Injection discloses S3 File Upload URLs](https://hackerone.com/reports/1458020) to Rocket.Chat - 3 upvotes, $0
+90. [Retrospective change of message timestamp and order](https://hackerone.com/reports/1379635) to Rocket.Chat - 3 upvotes, $0
+91. [Maliciously crafted message can cause Rocket.Chat server to stop responding](https://hackerone.com/reports/1461340) to Rocket.Chat - 3 upvotes, $0
+92. [Message ID Enumeration with Action Link Handler](https://hackerone.com/reports/1406953) to Rocket.Chat - 2 upvotes, $0
+93. [getRoomRoles Method leaks Channel Owner](https://hackerone.com/reports/1447440) to Rocket.Chat - 2 upvotes, $0
+94. [Rocket.chat user info security issue](https://hackerone.com/reports/1517377) to Rocket.Chat - 2 upvotes, $0
+95. [getUsersOfRoom discloses users in private channels](https://hackerone.com/reports/1410357) to Rocket.Chat - 2 upvotes, $0
+96. [Unintended information disclosure in the Hubot Log files](https://hackerone.com/reports/1394399) to Rocket.Chat - 1 upvotes, $0
+97. [Message ID Enumeration with Regular Expression in getReadReceipts Meteor method](https://hackerone.com/reports/1377105) to Rocket.Chat - 1 upvotes, $0

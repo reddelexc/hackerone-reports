@@ -130,200 +130,206 @@ Top REST API reports from HackerOne:
 128. [Cross-Site Request Forgery on the Federalist API (all endpoints), using Flash file on the attacker's host](https://hackerone.com/reports/263662) to GSA Bounty - 34 upvotes, $0
 129. [API request signature can be reused with other parameters/data than the original in certain cases](https://hackerone.com/reports/425314) to Gatecoin - 34 upvotes, $0
 130. [Users can enable API access for free via mass assignment](https://hackerone.com/reports/267781) to New Relic - 34 upvotes, $0
-131. [Make API calls on behalf of another user (CSRF protection bypass)](https://hackerone.com/reports/44146) to Vimeo - 33 upvotes, $0
-132. [Internal machine learning API endpoint for CWE classification is vulnerable to path traversal](https://hackerone.com/reports/2032778) to HackerOne - 33 upvotes, $0
-133. [ API Data Leakage Vulnerability Report - `xvcams.com`](https://hackerone.com/reports/2979153) to XVIDEOS - 33 upvotes, $0
-134. [A disabled account's API key still works on BMO's Mojolicious /rest/ routes, including for security-group bugs filed after the disable](https://hackerone.com/reports/4000084) to Mozilla - 32 upvotes, $4000
-135. [Secret API Key is logged in cleartext ](https://hackerone.com/reports/1662194) to Omise - 32 upvotes, $0
-136. [Facebook App API credentials leaked in the APK](https://hackerone.com/reports/1641475) to GlassWire - 31 upvotes, $0
-137. [CSRF in all API endpoints when authenticated using HTTP Authentication](https://hackerone.com/reports/195156) to Shopify - 30 upvotes, $0
-138. [/applications/dpc_(get|post) provide full access to api.steampowered.com with the Dota2 API key](https://hackerone.com/reports/674800) to Valve - 30 upvotes, $0
-139. [Non-Production API Endpoints for the Device Farm Service Fail to Log to CloudTrail Resulting in Silent Permission Enumeration](https://hackerone.com/reports/2999116) to AWS VDP - 30 upvotes, $0
-140. [Information Disclosure in API Endpoint /users](https://hackerone.com/reports/3027405) to U.S. Dept Of Defense - 30 upvotes, $0
-141. [Public and secret api key leaked via Solana BBP github repo](https://hackerone.com/reports/987084) to Solana BBP - 29 upvotes, $0
-142. [API docs expose an active token for the sample domain theburritobot.com](https://hackerone.com/reports/1507412) to Cloudflare Public Bug Bounty - 28 upvotes, $500
-143. [Full Api Access and Run All Functions via Starbucks App](https://hackerone.com/reports/232650) to Starbucks - 28 upvotes, $0
-144. [GraphQL Introspection Enabled on Shopify API Endpoint (Intended Behavior)](https://hackerone.com/reports/2886723) to Shopify - 28 upvotes, $0
-145. [XML‑RPC login leak exposes valid session ID enabling unauthorized API access](https://hackerone.com/reports/3783738) to Revive Adserver - 28 upvotes, $0
-146. [Internal Employee informations Disclosure via TikTok Athena api](https://hackerone.com/reports/1575560) to TikTok - 27 upvotes, $1000
-147. [Api Token Leaked in [shoppers.shipt.com]](https://hackerone.com/reports/979333) to Shipt - 27 upvotes, $200
-148. [GitHub API Key for BrewTestBot is publicly exposed](https://hackerone.com/reports/388740) to Homebrew - 27 upvotes, $0
-149. [URL API: triple-slash parses path segment as hostname](https://hackerone.com/reports/3923212) to curl - 27 upvotes, $0
-150. [API token sent to URL dictated by an untrusted project .weblate file](https://hackerone.com/reports/3825141) to Weblate - 27 upvotes, $0
-151. [Non-Production API Endpoint for the EventBridge Service Fails to Log to CloudTrail Resulting in Silent Permission Enumeration](https://hackerone.com/reports/3021618) to AWS VDP - 26 upvotes, $0
-152. [Stored XSS on PyPi simple API endpoint](https://hackerone.com/reports/856836) to GitLab - 25 upvotes, $3000
-153. [Infinite Upvoting/Downvoting: Lockout Bypass, Plus: Exposed API Documentation](https://hackerone.com/reports/142569) to Urban Dictionary - 25 upvotes, $0
-154. [Open API For Username enumeration](https://hackerone.com/reports/385322) to WordPress - 25 upvotes, $0
-155. [jaas.8x8.vc: Removed users can still have READ/WRITE access to the workspace via different API endpoints](https://hackerone.com/reports/1479894) to 8x8 - 25 upvotes, $0
-156. [Non-Production API Endpoints for the bedrock Service Fail to Log to CloudTrail Resulting in Silent Permission Enumeration](https://hackerone.com/reports/2951803) to AWS VDP - 25 upvotes, $0
-157. [Unbounded decompression chain in HTTP responses on Node.js Fetch API via Content-Encoding leads to resource exhaustion](https://hackerone.com/reports/3456148) to Node.js - 25 upvotes, $0
-158. [Google Maps API key leaked during device pairing](https://hackerone.com/reports/724039) to Ping Identity - 24 upvotes, $150
-159. [weak protection against brute-forcing on login api leads to account takeover ](https://hackerone.com/reports/766875) to Palo Alto Software - 24 upvotes, $0
-160. [Flickr API key leaked in GitHub commit](https://hackerone.com/reports/1992261) to Mozilla - 24 upvotes, $0
-161. [REST API Endpoint leads to Unauthorized user disclosed private [ issue ] details](https://hackerone.com/reports/1099489) to Mail.ru - 23 upvotes, $1000
-162. [Privilege Escalation using API-\>Feature](https://hackerone.com/reports/239719) to Ubiquiti Inc. - 23 upvotes, $0
-163. [[H1-2006 2020] Bypassing access control checks by modifying the URL, internal application state, or the HTML page, or using a custom API attack tool](https://hackerone.com/reports/895172) to h1-ctf - 23 upvotes, $0
-164. [relap.io/admin/api - административный API доступен без аутентификации](https://hackerone.com/reports/949643) to Mail.ru - 23 upvotes, $0
-165. [████ api key exposed in github.com/███/███](https://hackerone.com/reports/1454965) to 8x8 - 23 upvotes, $0
-166. [Sauce Labs API key unencrypted in an old commit](https://hackerone.com/reports/1302395) to Ruby on Rails - 23 upvotes, $0
-167. [Non-Production API Endpoints for the cloudwatch Service Fail to Log to CloudTrail Resulting in Silent Permission Enumeration](https://hackerone.com/reports/2972435) to AWS VDP - 23 upvotes, $0
-168. [Non-Production API Endpoints for the Global Accelerator Service Fail to Log to CloudTrail Resulting in Silent Permission Enumeration](https://hackerone.com/reports/3029552) to AWS VDP - 23 upvotes, $0
-169. [Unauthorized Access to Protected Tweets via niche.co API](https://hackerone.com/reports/273698) to X / xAI - 22 upvotes, $0
-170. [Leak of Google Sheets API credentials](https://hackerone.com/reports/965314) to Azbuka Vkusa - 22 upvotes, $0
-171. [Exposed API-key allows to control nightly builds of firmwares (█████████ & ████████)](https://hackerone.com/reports/179986) to Ubiquiti Inc. - 21 upvotes, $0
-172. [Public and secret api key leaked in JavaScript source](https://hackerone.com/reports/1051029) to Top Echelon Software - 21 upvotes, $0
-173. [Campaign Account Balance and History Disclosed in API Response](https://hackerone.com/reports/1587374) to LinkedIn - 21 upvotes, $0
-174. [Users querying dim_hacker_reports table through Analytics API can determine data from dim_reports table using WHERE or HAVING query](https://hackerone.com/reports/1824342) to HackerOne - 21 upvotes, $0
-175. [Non-Production API Endpoints for the Health Service Fail to Log to CloudTrail Resulting in Silent Permission Enumeration](https://hackerone.com/reports/3042588) to AWS VDP - 21 upvotes, $0
-176. [Non-Production API Endpoints for the Amazon Cloudwatch Fails to Log to CloudTrail Resulting in Silent Permission Enumeration](https://hackerone.com/reports/3775702) to AWS VDP - 21 upvotes, $0
-177. [Deck app: Invalid tag color is accepted by API and breaks frontend UI](https://hackerone.com/reports/3485178) to Nextcloud - 21 upvotes, $0
-178. [Missing brute force protection on OAuth2 API controller](https://hackerone.com/reports/1258448) to Nextcloud - 20 upvotes, $500
-179. [AppLovin API Key hardcoded in a Github repo](https://hackerone.com/reports/674774) to X / xAI - 20 upvotes, $280
-180. [Redmin API Key Exposed In GIthub ](https://hackerone.com/reports/901210) to Mail.ru - 20 upvotes, $0
-181. [Public Postman Api Collection Leaks Internal access to https://assets-paris-dev.codefi.network/ ](https://hackerone.com/reports/1523651) to MetaMask - 19 upvotes, $500
-182. [Unauthorized team members can leak information and see all API calls through /1/admin/* endpoints, even after they have been removed.](https://hackerone.com/reports/156520) to Algolia - 19 upvotes, $400
-183. [Team membership information returned on API level based on ID](https://hackerone.com/reports/3484601) to Nextcloud - 19 upvotes, $200
-184. [User Information Disclosure via the REST API - /?_method=GET](https://hackerone.com/reports/384782) to LocalTapiola - 19 upvotes, $0
-185. [Add a video to favourite list of any user [via YouPorn API / FrontEnd]](https://hackerone.com/reports/203047) to Pornhub - 19 upvotes, $0
-186. [Non-revoked API Key Disclosure in a Disclosed API Key Disclosure Report on Stripo](https://hackerone.com/reports/1047125) to Stripo Inc - 19 upvotes, $0
-187. [Leaking Rockset API key on Github](https://hackerone.com/reports/1094151) to Rockset - 19 upvotes, $0
-188. [Low authorization level at server side API operation e2e.updateGroupKey, let an attacker break the E2E architecture.](https://hackerone.com/reports/1757663) to Rocket.Chat - 19 upvotes, $0
-189. [Bypassing creation of  API tokens without email verification](https://hackerone.com/reports/1812705) to Cloudflare Public Bug Bounty - 19 upvotes, $0
-190. [Invalid Phabricator API token revealed through error message when escalating a report](https://hackerone.com/reports/335123) to HackerOne - 18 upvotes, $500
-191. [IDOR- Activate Mopub on different organizations- steal api token- Fabric.io](https://hackerone.com/reports/95552) to X / xAI - 18 upvotes, $0
-192. [XSS (reflected, and then, cookie persisted)  on api documentation site theme selector (old version of dokuwiki)](https://hackerone.com/reports/1066502) to Mail.ru - 18 upvotes, $0
-193. [Non-Production API Endpoints for the Glue Service Fail to Log to CloudTrail Resulting in Silent Permission Enumeration](https://hackerone.com/reports/3031512) to AWS VDP - 18 upvotes, $0
-194. [Non-Production API Endpoints for the AI Ops Service Fails to Log to CloudTrail Resulting in Silent Permission Enumeration](https://hackerone.com/reports/3418966) to AWS VDP - 18 upvotes, $0
-195. [Race condition on the Federalist API endpoints can lead to the Denial of Service attack](https://hackerone.com/reports/249319) to GSA Bounty - 17 upvotes, $0
-196. [CSRF in attach phone API endpoint on delivery-club.ru](https://hackerone.com/reports/690812) to Mail.ru - 17 upvotes, $0
-197. [CVE-2016-6415 on api-staging.plazius.ru [46.148.201.218]](https://hackerone.com/reports/962872) to Mail.ru - 17 upvotes, $0
-198. [anti_ransomware_service.exe REST API does not require authentication](https://hackerone.com/reports/858608) to Acronis - 17 upvotes, $0
-199. [Akismet API keys are exposed by authentication method](https://hackerone.com/reports/1736846) to Automattic - 17 upvotes, $0
-200. [Chat room member disclosure via autocomplete API](https://hackerone.com/reports/1850407) to Nextcloud - 17 upvotes, $0
-201. [Non-Production API Endpoints for the Neptune Graph Service Fail to Log to CloudTrail Resulting in Silent Permission Enumeration](https://hackerone.com/reports/3068422) to AWS VDP - 17 upvotes, $0
-202. [Race condition on global `gss_context` during SOCKS5 GSS-API negotiation in libcurl](https://hackerone.com/reports/3356088) to curl - 17 upvotes, $0
-203. [Improper data update process on UpdatePhabricatorIntegration mutation leads to leak of Phabricator Conduit API token.](https://hackerone.com/reports/1161141) to HackerOne - 16 upvotes, $0
-204. [api keys leaked](https://hackerone.com/reports/1762927) to Reddit - 16 upvotes, $0
-205. [Full Path Disclosure in Wordpress Rest API Response](https://hackerone.com/reports/1358888) to Showmax - 15 upvotes, $50
-206. [Employees with Any Permissions Can Create App with Full Permissions and Perform any API Action](https://hackerone.com/reports/135989) to Moneybird - 15 upvotes, $0
-207. [No rate limit in stats api token endpoint](https://hackerone.com/reports/412526) to Chaturbate - 15 upvotes, $0
-208. [MemeCTF serial exploitation to local file read to Papertrail access via API-token leakage and more](https://hackerone.com/reports/416123) to h1-5411-CTF - 15 upvotes, $0
-209. [https://zest.co.th/zestlinepay/checkproduct API endpoint suffers from Boolean-based SQL injection](https://hackerone.com/reports/783147) to Razer - 15 upvotes, $0
-210. [SSL expired subdomain leads to API swap with main and flagged cookies. Unable to log device ids and certain session tokens. ](https://hackerone.com/reports/1024880) to Basecamp - 15 upvotes, $0
-211. [Full name of other accounts exposed through NR API Explorer (another workaround of #476958)](https://hackerone.com/reports/520518) to New Relic - 14 upvotes, $750
-212. [DOM XSS at `https://adobedocs.github.io/indesign-api-docs/?configUrl={site}` due to outdated Swagger UI](https://hackerone.com/reports/1736327) to Adobe - 14 upvotes, $0
-213. [Non-Production API Endpoints for the Route 53 Service Fail to Log to CloudTrail Resulting in Silent Permission Enumeration](https://hackerone.com/reports/3092085) to AWS VDP - 14 upvotes, $0
-214. [Socket API drops expired timeouts for transfers queued behind a connection limit](https://hackerone.com/reports/4021952) to curl - 14 upvotes, $0
-215. [IDOR - setAttribute action of user object in API](https://hackerone.com/reports/285432) to Open-Xchange - 13 upvotes, $400
-216. [Open API - AWS S3 GET Bucket (List Objects) Version 1](https://hackerone.com/reports/609233) to ecobee - 13 upvotes, $0
-217. [API Keys Hardcoded in Github repository](https://hackerone.com/reports/766346) to Rocket.Chat - 13 upvotes, $0
-218. [Transferring a public group to a private group doesn't remove code from the Elastichsearch API search result](https://hackerone.com/reports/748375) to GitLab - 13 upvotes, $0
-219. [Improper authorization on `/api/as/v1/credentials/` allows any App Search user to access all API keys and escalate privileges](https://hackerone.com/reports/1168528) to Elastic - 13 upvotes, $0
-220. [Post-Auth Blind NoSQL Injection in the users.list API leads to Remote Code Execution](https://hackerone.com/reports/1130874) to Rocket.Chat - 13 upvotes, $0
-221. [Non-revoked API Key Information disclosure via Stripo_report()](https://hackerone.com/reports/1613714) to Stripo Inc - 13 upvotes, $0
-222. [Non-revoked API Key Disclosure in a Disclosed API Key Disclosure Report on Stripo](https://hackerone.com/reports/1709815) to Stripo Inc - 13 upvotes, $0
-223. [Unauthenticated access to internal API at██████████.███.edu  [HtUS]](https://hackerone.com/reports/1627980) to U.S. Dept Of Defense - 13 upvotes, $0
-224. [Eval-based XSS in Game JS API (mailru.core.js) via cross-origin postMessage()](https://hackerone.com/reports/1071294) to Mail.ru - 12 upvotes, $200
-225. [DOS: out of memory from gif through upload api](https://hackerone.com/reports/1620170) to Mattermost - 12 upvotes, $150
-226. [Leaking sensitive information lead to compromise employer API keys](https://hackerone.com/reports/273630) to Yelp - 12 upvotes, $0
-227. [Secret API Key Leakage via Query String](https://hackerone.com/reports/276041) to Zendesk - 12 upvotes, $0
-228. [Remote attacker can impersonate Social users via ActivityPub API](https://hackerone.com/reports/461308) to Nextcloud - 12 upvotes, $0
-229. [User personal data disclosure via API](https://hackerone.com/reports/630235) to Vercel - 12 upvotes, $0
-230. [Отправка произвольных запросов к API с правами любого установленного у пользователя iframe/miniapp](https://hackerone.com/reports/987132) to VK.com - 12 upvotes, $0
-231. [vidyard api auth_token exposed](https://hackerone.com/reports/878434) to 8x8 - 12 upvotes, $0
-232. [Reachable assertion in node:zlib sync API crashes the entire process via spoofed TypedArray byteLength (all 11 *Sync functions affected)](https://hackerone.com/reports/3857258) to Node.js - 12 upvotes, $0
-233. [Users with read-only access to a Nextcloud Table can enumerate its share recipients via the Tables API](https://hackerone.com/reports/3524971) to Nextcloud - 12 upvotes, $0
-234. [Authenticated but unauthorized users may enumerate Application names via the API](https://hackerone.com/reports/1916583) to Internet Bug Bounty - 11 upvotes, $2400
-235. [No brute force protection on web-api-cloud.acronis.com](https://hackerone.com/reports/972045) to Acronis - 11 upvotes, $100
-236. [Publicy accessible IDRAC instance at api-m.inapp.pushwoosh.com](https://hackerone.com/reports/187025) to Pushwoosh - 11 upvotes, $0
-237. [User Information Disclosure via REST API](https://hackerone.com/reports/197786) to ownCloud - 11 upvotes, $0
-238. [Private API key leakage due to lack of access control](https://hackerone.com/reports/376060) to Cloudflare Vulnerability Disclosure - 11 upvotes, $0
-239. [H1514 Shopify API ruby SDK session setup lacks input validation, resulting in SSRF and leakage of client secret](https://hackerone.com/reports/423437) to Shopify - 11 upvotes, $0
-240. [Hard-coded API keys at NordVpn Android App](https://hackerone.com/reports/792850) to Nord Security - 11 upvotes, $0
-241. [HTML injection in API response including request url](https://hackerone.com/reports/1719588) to Reddit - 11 upvotes, $0
-242. [Group admin can remove user from all his groups via API](https://hackerone.com/reports/199286) to Nextcloud - 10 upvotes, $0
-243. [Insecure Cache-Control Leading to API key Retrieval](https://hackerone.com/reports/231805) to ThisData - 10 upvotes, $0
-244. [Reflected XSS in openapi.starbucks.com /searchasyoutype/v1/search?x-api-key=](https://hackerone.com/reports/213190) to Starbucks - 10 upvotes, $0
-245. [Хранимая XSS ( API )](https://hackerone.com/reports/311063) to Mail.ru - 10 upvotes, $0
-246. [Insecure Storage and Overly Permissive Google Maps API Key in Android App](https://hackerone.com/reports/488371) to Mail.ru - 10 upvotes, $0
-247. [Git repo on https://██████.mil/ discloses API password](https://hackerone.com/reports/765825) to U.S. Dept Of Defense - 10 upvotes, $0
-248. [Sending trusted ████ and ██████████ emails through public API endpoint in ███████ site](https://hackerone.com/reports/1067276) to U.S. Dept Of Defense - 10 upvotes, $0
-249. [Revoked User can still view  the Merge Request  created by him via API](https://hackerone.com/reports/962604) to GitLab - 9 upvotes, $1500
-250. [Conduit feed.publish API allows you to spoof other users or make it look like you have access to a restricted object](https://hackerone.com/reports/1566325) to Phabricator - 9 upvotes, $300
-251. [API Webhooks Fire And Are Unlisted After Permissions Removed](https://hackerone.com/reports/227230) to Shopify - 9 upvotes, $0
-252. [Disclosure of Users Information On Wordpress Api  [https://jitsi.org/]](https://hackerone.com/reports/772778) to 8x8 - 9 upvotes, $0
-253. [Unauthorized users can enumerate internal team resources via the Teams API when a team is visible to everyone](https://hackerone.com/reports/3511955) to Nextcloud - 9 upvotes, $0
-254. [Ability to view monitor names of other NR accounts through internal API (v3) via "monitor_id" parameter ](https://hackerone.com/reports/462321) to New Relic - 8 upvotes, $2000
-255. [API: missing invalidation of OAuth2 Authorization Code during access revocation causes authorization bypass](https://hackerone.com/reports/57603) to Vimeo - 8 upvotes, $0
-256. [Shopify android client all API request's response leakage, including access_token, cookie, response header, response body content](https://hackerone.com/reports/56002) to Shopify - 8 upvotes, $0
-257. [User Information Disclosure via REST API](https://hackerone.com/reports/197877) to Nextcloud - 8 upvotes, $0
-258. [Подмена SSL-сертификата для любой группы в секции Управление группой-\>Работа с API неавторизированным пользователем.](https://hackerone.com/reports/215326) to VK.com - 8 upvotes, $0
-259. [Wordpress.com REST API oauth bypass via Cross Site Flashing](https://hackerone.com/reports/176308) to Automattic - 8 upvotes, $0
-260. [Google Maps API Key Leakage](https://hackerone.com/reports/1321830) to Uber - 8 upvotes, $0
-261. [hardcoded api secret & api key in com.reddit.frontpage](https://hackerone.com/reports/1241116) to Reddit - 8 upvotes, $0
-262. [User information disclosed via API](https://hackerone.com/reports/1218461) to U.S. General Services Administration - 8 upvotes, $0
-263. [Blockstack Browser For Mac leaks "Core API Password" to 3rd parties](https://hackerone.com/reports/541760) to Hiro - 8 upvotes, $0
-264. [[Critical Data Breach] Exposure of PII Data Leak via API Response](https://hackerone.com/reports/3078508) to U.S. Dept Of Defense - 8 upvotes, $0
-265. [Session ID reuse allowing XML‑RPC API authentication bypass](https://hackerone.com/reports/3672641) to Revive Adserver - 8 upvotes, $0
-266. [Deprecated owners.query API bypasses object view policy](https://hackerone.com/reports/1584409) to Phabricator - 7 upvotes, $300
-267. [Disclosure of Users Information via Wordpress API (?rest_route)](https://hackerone.com/reports/335341) to LocalTapiola - 7 upvotes, $50
-268. [Private snippets in public / internal projects leaked though GitLab API](https://hackerone.com/reports/134305) to GitLab - 7 upvotes, $0
-269. [CSRF : Reset API ](https://hackerone.com/reports/223333) to Weblate - 7 upvotes, $0
-270. [Stored XSS in content when Graph is created via API](https://hackerone.com/reports/287562) to Infogram - 7 upvotes, $0
-271. [Api token exposed in Reverb.com's public github repository](https://hackerone.com/reports/352623) to Reverb.com - 7 upvotes, $0
-272. [Insecure Storage and Overly Permissive API Keys](https://hackerone.com/reports/1283575) to Stripo Inc - 7 upvotes, $0
-273. [API Key reported in #1465145 not rotated and thus is still valid and can be used by anyone](https://hackerone.com/reports/1591770) to Adobe - 7 upvotes, $0
-274. [I found some api keys in js files ,huge leak of  token addresses and huge amount of js files are not forbidden ](https://hackerone.com/reports/1787121) to AMBER AI - 7 upvotes, $0
-275. [API Key added for one Indices works for all other indices too.](https://hackerone.com/reports/118925) to Algolia - 6 upvotes, $1000
-276. [[NR Infrastructure] Restricted user can update integration provider account name via integrations API](https://hackerone.com/reports/397483) to New Relic - 6 upvotes, $750
-277. [[NR Alerts] Internal API exposes Synthetics monitor details to a restricted user without view monitor permissions](https://hackerone.com/reports/386556) to New Relic - 6 upvotes, $750
-278. [API: Bug in method auth.signup , дающий возможность бесконечно звонить ](https://hackerone.com/reports/107877) to VK.com - 6 upvotes, $500
-279. [Urgent : Disclosure of all the apps with hash ID in mopub through API request (Authentication bypass) ](https://hackerone.com/reports/98432) to X / xAI - 6 upvotes, $0
-280. [[api.data.gov] Leak Valid API With out Verification -](https://hackerone.com/reports/266449) to GSA Bounty - 6 upvotes, $0
-281. [Public and secret api key leaked via omise github repo(owned by omise)](https://hackerone.com/reports/508024) to Omise - 6 upvotes, $0
-282. [Mapbox API Access Token with No Scope Can Read Styles](https://hackerone.com/reports/122050) to Mapbox - 5 upvotes, $200
-283. [API OAuth Public Key disclosure in mobile app](https://hackerone.com/reports/160120) to Instacart - 5 upvotes, $0
-284. [The mailbox verification API interface is unlimited and can be used as a mailbox bomb](https://hackerone.com/reports/221948) to Phabricator - 5 upvotes, $0
-285. [No Rate Limitation on Regenerate Api Key](https://hackerone.com/reports/243619) to Weblate - 5 upvotes, $0
-286. [Private account causes displayed through API](https://hackerone.com/reports/826005) to Staging.every.org - 5 upvotes, $0
-287. [SSRF in login page using fetch API exposes victims IP address to attacker controled server](https://hackerone.com/reports/996273) to U.S. Dept Of Defense - 5 upvotes, $0
-288. [Acessed internal api documentation and information](https://hackerone.com/reports/1049733) to Mail.ru - 5 upvotes, $0
-289. [NULL pointer dereference in libcurl URL API redirect_url() with CURLU_DEFAULT_SCHEME](https://hackerone.com/reports/3736234) to curl - 5 upvotes, $0
-290. [Bypass access restrictions from API](https://hackerone.com/reports/67557) to Shopify - 4 upvotes, $1000
-291. [Conversation API Leaks Details Of UnAuthorized Conversations](https://hackerone.com/reports/674866) to Vanilla - 4 upvotes, $150
-292. [User Enumeration, Information Disclosure and Lack of Rate Limitation on API](https://hackerone.com/reports/5200) to Coinbase - 4 upvotes, $0
-293. [Timing Attack Side-Channel on API Token Verification](https://hackerone.com/reports/31167) to joola.io - 4 upvotes, $0
-294. [Stored XSS in api key of operator wallet](https://hackerone.com/reports/41758) to Enter - 4 upvotes, $0
-295. [Header Misconfiguration - PHP API](https://hackerone.com/reports/64941) to Shopify - 4 upvotes, $0
-296. [The email API to reset password is unlimited and can be used as a email bomb](https://hackerone.com/reports/222080) to Nextcloud - 4 upvotes, $0
-297. [Abuse of Api that causes spamming users and possible DOS due to missing rate limit on contact form](https://hackerone.com/reports/223542) to Weblate - 4 upvotes, $0
-298. [API Does Not Apply Access Controls to Translations](https://hackerone.com/reports/232994) to Weblate - 4 upvotes, $0
-299. [Insecure Direct Object Reference on API without API key](https://hackerone.com/reports/284963) to Semrush - 4 upvotes, $0
-300. [twitter api access token leaked on github ](https://hackerone.com/reports/361089) to Liberapay - 4 upvotes, $0
-301. [API key is not validated for C.R.M integration [Pipedrive] of LOGGED IN USER, A user can use another USER'S API key for this operation.](https://hackerone.com/reports/962033) to Dropcontact - 4 upvotes, $0
-302. [Getting API access key Through  Introspection query Graphql](https://hackerone.com/reports/969456) to New Relic - 4 upvotes, $0
-303. [API route chat.getThreadsList leaks private message content](https://hackerone.com/reports/1446767) to Rocket.Chat - 4 upvotes, $0
-304. [Permission Model bypass via FileHandle.utimes() in the promises API](https://hackerone.com/reports/3625987) to Node.js - 4 upvotes, $0
-305. [Inadequate input validation on API endpoint leading to self denial of service and increased system load.](https://hackerone.com/reports/90912) to IRCCloud - 3 upvotes, $500
-306. [Apps can access 'channels' beta api](https://hackerone.com/reports/98499) to Shopify - 3 upvotes, $500
-307. [API keys being cached ](https://hackerone.com/reports/12425) to Kadira - 3 upvotes, $0
-308. [API: Bug in method auth.validatePhone](https://hackerone.com/reports/64963) to VK.com - 3 upvotes, $0
-309. [Cross site scripting On api Calculator API requests](https://hackerone.com/reports/78003) to ok.ru - 3 upvotes, $0
-310. [Unprotected Api EndPoints](https://hackerone.com/reports/511536) to Semmle - 3 upvotes, $0
-311. [Логирование ответов запросов VK API в приложении Клевер](https://hackerone.com/reports/475177) to VK.com - 3 upvotes, $0
-312. [Cross-Site Request Forgery (CSRF) in my.games API](https://hackerone.com/reports/855269) to Mail.ru - 3 upvotes, $0
-313. [Unprotected ██████ and Test site API Exposes Documents, Credentials, and Emails in ██████████ Proposal System](https://hackerone.com/reports/745171) to U.S. Dept Of Defense - 3 upvotes, $0
-314. [REST API gets `query` as parameter and executes it](https://hackerone.com/reports/1140631) to Rocket.Chat - 3 upvotes, $0
-315. [Unauthenticated Stored XSS in API Panel](https://hackerone.com/reports/107321) to WePay - 2 upvotes, $100
-316. [Reflected XSS on Zomato API](https://hackerone.com/reports/125762) to Eternal - 2 upvotes, $0
-317. [The email API to test email-server settings is unlimited and can be used as a email bomb](https://hackerone.com/reports/222660) to Nextcloud - 2 upvotes, $0
-318. [Abuse of Api that causes spamming users and possible DOS due to missing rate limit](https://hackerone.com/reports/223557) to Weblate - 2 upvotes, $0
-319. [CRLF Injection in legacy url API (url.parse().hostname)](https://hackerone.com/reports/771596) to Node.js - 2 upvotes, $0
-320. [Account owner/admin can't actually delete personal users' API keys](https://hackerone.com/reports/782703) to New Relic - 2 upvotes, $0
-321. [[api.33slona.ru] Доступ к API из за неправильной конфигурации сервера 302 редирет.](https://hackerone.com/reports/819714) to Mail.ru - 2 upvotes, $0
-322. [Google API Key is not restricted for specific application package name and signature [Mail.ru Cloud for Android]](https://hackerone.com/reports/797636) to Mail.ru - 2 upvotes, $0
-323. [API Server DoS (crash?) if many large resources (~1MB each) are concurrently/repeatedly sent to an external Validating WebHook endpoint](https://hackerone.com/reports/1096907) to Kubernetes - 2 upvotes, $0
-324. [libcurl upload read callbacks miss recursive API guard, allowing prohibited multi API reentry and ASAN-confirmed UAF](https://hackerone.com/reports/3832393) to curl - 2 upvotes, $0
-325. [Legacy API exposes private video titles](https://hackerone.com/reports/111386) to Vimeo - 1 upvotes, $0
-326. [CSRF - Regenerate all admin api keys](https://hackerone.com/reports/119148) to New Relic - 1 upvotes, $0
-327. [Create Api Key is not working](https://hackerone.com/reports/255025) to Legal Robot - 1 upvotes, $0
+131. [Anonymous API Rate Limit Bypass via X-Forwarded-For](https://hackerone.com/reports/4059744) to Weblate - 34 upvotes, $0
+132. [Make API calls on behalf of another user (CSRF protection bypass)](https://hackerone.com/reports/44146) to Vimeo - 33 upvotes, $0
+133. [Internal machine learning API endpoint for CWE classification is vulnerable to path traversal](https://hackerone.com/reports/2032778) to HackerOne - 33 upvotes, $0
+134. [ API Data Leakage Vulnerability Report - `xvcams.com`](https://hackerone.com/reports/2979153) to XVIDEOS - 33 upvotes, $0
+135. [A disabled account's API key still works on BMO's Mojolicious /rest/ routes, including for security-group bugs filed after the disable](https://hackerone.com/reports/4000084) to Mozilla - 32 upvotes, $4000
+136. [Secret API Key is logged in cleartext ](https://hackerone.com/reports/1662194) to Omise - 32 upvotes, $0
+137. [Unauthenticated disclosure of trashed/draft post content via o2 read API suppress_filters bypass on make.wordpress.org](https://hackerone.com/reports/4145445) to WordPress - 32 upvotes, $0
+138. [Facebook App API credentials leaked in the APK](https://hackerone.com/reports/1641475) to GlassWire - 31 upvotes, $0
+139. [Unauthenticated API Writes  to Full IBM Software Access](https://hackerone.com/reports/4180338) to IBM - 31 upvotes, $0
+140. [CSRF in all API endpoints when authenticated using HTTP Authentication](https://hackerone.com/reports/195156) to Shopify - 30 upvotes, $0
+141. [/applications/dpc_(get|post) provide full access to api.steampowered.com with the Dota2 API key](https://hackerone.com/reports/674800) to Valve - 30 upvotes, $0
+142. [Non-Production API Endpoints for the Device Farm Service Fail to Log to CloudTrail Resulting in Silent Permission Enumeration](https://hackerone.com/reports/2999116) to AWS VDP - 30 upvotes, $0
+143. [Information Disclosure in API Endpoint /users](https://hackerone.com/reports/3027405) to U.S. Dept Of Defense - 30 upvotes, $0
+144. [Public and secret api key leaked via Solana BBP github repo](https://hackerone.com/reports/987084) to Solana BBP - 29 upvotes, $0
+145. [API docs expose an active token for the sample domain theburritobot.com](https://hackerone.com/reports/1507412) to Cloudflare Public Bug Bounty - 28 upvotes, $500
+146. [Full Api Access and Run All Functions via Starbucks App](https://hackerone.com/reports/232650) to Starbucks - 28 upvotes, $0
+147. [GraphQL Introspection Enabled on Shopify API Endpoint (Intended Behavior)](https://hackerone.com/reports/2886723) to Shopify - 28 upvotes, $0
+148. [XML‑RPC login leak exposes valid session ID enabling unauthorized API access](https://hackerone.com/reports/3783738) to Revive Adserver - 28 upvotes, $0
+149. [Internal Employee informations Disclosure via TikTok Athena api](https://hackerone.com/reports/1575560) to TikTok - 27 upvotes, $1000
+150. [Api Token Leaked in [shoppers.shipt.com]](https://hackerone.com/reports/979333) to Shipt - 27 upvotes, $200
+151. [GitHub API Key for BrewTestBot is publicly exposed](https://hackerone.com/reports/388740) to Homebrew - 27 upvotes, $0
+152. [URL API: triple-slash parses path segment as hostname](https://hackerone.com/reports/3923212) to curl - 27 upvotes, $0
+153. [API token sent to URL dictated by an untrusted project .weblate file](https://hackerone.com/reports/3825141) to Weblate - 27 upvotes, $0
+154. [Non-Production API Endpoint for the EventBridge Service Fails to Log to CloudTrail Resulting in Silent Permission Enumeration](https://hackerone.com/reports/3021618) to AWS VDP - 26 upvotes, $0
+155. [Stored XSS on PyPi simple API endpoint](https://hackerone.com/reports/856836) to GitLab - 25 upvotes, $3000
+156. [Infinite Upvoting/Downvoting: Lockout Bypass, Plus: Exposed API Documentation](https://hackerone.com/reports/142569) to Urban Dictionary - 25 upvotes, $0
+157. [Open API For Username enumeration](https://hackerone.com/reports/385322) to WordPress - 25 upvotes, $0
+158. [jaas.8x8.vc: Removed users can still have READ/WRITE access to the workspace via different API endpoints](https://hackerone.com/reports/1479894) to 8x8 - 25 upvotes, $0
+159. [Non-Production API Endpoints for the bedrock Service Fail to Log to CloudTrail Resulting in Silent Permission Enumeration](https://hackerone.com/reports/2951803) to AWS VDP - 25 upvotes, $0
+160. [Unbounded decompression chain in HTTP responses on Node.js Fetch API via Content-Encoding leads to resource exhaustion](https://hackerone.com/reports/3456148) to Node.js - 25 upvotes, $0
+161. [Google Maps API key leaked during device pairing](https://hackerone.com/reports/724039) to Ping Identity - 24 upvotes, $150
+162. [weak protection against brute-forcing on login api leads to account takeover ](https://hackerone.com/reports/766875) to Palo Alto Software - 24 upvotes, $0
+163. [Flickr API key leaked in GitHub commit](https://hackerone.com/reports/1992261) to Mozilla - 24 upvotes, $0
+164. [Anonymous Translation Suggestion IP Address Exposure Through Change API](https://hackerone.com/reports/4117330) to Weblate - 24 upvotes, $0
+165. [REST API Endpoint leads to Unauthorized user disclosed private [ issue ] details](https://hackerone.com/reports/1099489) to Mail.ru - 23 upvotes, $1000
+166. [Privilege Escalation using API-\>Feature](https://hackerone.com/reports/239719) to Ubiquiti Inc. - 23 upvotes, $0
+167. [[H1-2006 2020] Bypassing access control checks by modifying the URL, internal application state, or the HTML page, or using a custom API attack tool](https://hackerone.com/reports/895172) to h1-ctf - 23 upvotes, $0
+168. [relap.io/admin/api - административный API доступен без аутентификации](https://hackerone.com/reports/949643) to Mail.ru - 23 upvotes, $0
+169. [████ api key exposed in github.com/███/███](https://hackerone.com/reports/1454965) to 8x8 - 23 upvotes, $0
+170. [Sauce Labs API key unencrypted in an old commit](https://hackerone.com/reports/1302395) to Ruby on Rails - 23 upvotes, $0
+171. [Non-Production API Endpoints for the cloudwatch Service Fail to Log to CloudTrail Resulting in Silent Permission Enumeration](https://hackerone.com/reports/2972435) to AWS VDP - 23 upvotes, $0
+172. [Non-Production API Endpoints for the Global Accelerator Service Fail to Log to CloudTrail Resulting in Silent Permission Enumeration](https://hackerone.com/reports/3029552) to AWS VDP - 23 upvotes, $0
+173. [Unauthorized Access to Protected Tweets via niche.co API](https://hackerone.com/reports/273698) to X / xAI - 22 upvotes, $0
+174. [Leak of Google Sheets API credentials](https://hackerone.com/reports/965314) to Azbuka Vkusa - 22 upvotes, $0
+175. [Exposed API-key allows to control nightly builds of firmwares (█████████ & ████████)](https://hackerone.com/reports/179986) to Ubiquiti Inc. - 21 upvotes, $0
+176. [Public and secret api key leaked in JavaScript source](https://hackerone.com/reports/1051029) to Top Echelon Software - 21 upvotes, $0
+177. [Campaign Account Balance and History Disclosed in API Response](https://hackerone.com/reports/1587374) to LinkedIn - 21 upvotes, $0
+178. [Users querying dim_hacker_reports table through Analytics API can determine data from dim_reports table using WHERE or HAVING query](https://hackerone.com/reports/1824342) to HackerOne - 21 upvotes, $0
+179. [Non-Production API Endpoints for the Health Service Fail to Log to CloudTrail Resulting in Silent Permission Enumeration](https://hackerone.com/reports/3042588) to AWS VDP - 21 upvotes, $0
+180. [Non-Production API Endpoints for the Amazon Cloudwatch Fails to Log to CloudTrail Resulting in Silent Permission Enumeration](https://hackerone.com/reports/3775702) to AWS VDP - 21 upvotes, $0
+181. [Deck app: Invalid tag color is accepted by API and breaks frontend UI](https://hackerone.com/reports/3485178) to Nextcloud - 21 upvotes, $0
+182. [Missing brute force protection on OAuth2 API controller](https://hackerone.com/reports/1258448) to Nextcloud - 20 upvotes, $500
+183. [AppLovin API Key hardcoded in a Github repo](https://hackerone.com/reports/674774) to X / xAI - 20 upvotes, $280
+184. [Redmin API Key Exposed In GIthub ](https://hackerone.com/reports/901210) to Mail.ru - 20 upvotes, $0
+185. [Public Postman Api Collection Leaks Internal access to https://assets-paris-dev.codefi.network/ ](https://hackerone.com/reports/1523651) to MetaMask - 19 upvotes, $500
+186. [Unauthorized team members can leak information and see all API calls through /1/admin/* endpoints, even after they have been removed.](https://hackerone.com/reports/156520) to Algolia - 19 upvotes, $400
+187. [Team membership information returned on API level based on ID](https://hackerone.com/reports/3484601) to Nextcloud - 19 upvotes, $200
+188. [User Information Disclosure via the REST API - /?_method=GET](https://hackerone.com/reports/384782) to LocalTapiola - 19 upvotes, $0
+189. [Add a video to favourite list of any user [via YouPorn API / FrontEnd]](https://hackerone.com/reports/203047) to Pornhub - 19 upvotes, $0
+190. [Non-revoked API Key Disclosure in a Disclosed API Key Disclosure Report on Stripo](https://hackerone.com/reports/1047125) to Stripo Inc - 19 upvotes, $0
+191. [Leaking Rockset API key on Github](https://hackerone.com/reports/1094151) to Rockset - 19 upvotes, $0
+192. [Low authorization level at server side API operation e2e.updateGroupKey, let an attacker break the E2E architecture.](https://hackerone.com/reports/1757663) to Rocket.Chat - 19 upvotes, $0
+193. [Bypassing creation of  API tokens without email verification](https://hackerone.com/reports/1812705) to Cloudflare Public Bug Bounty - 19 upvotes, $0
+194. [Invalid Phabricator API token revealed through error message when escalating a report](https://hackerone.com/reports/335123) to HackerOne - 18 upvotes, $500
+195. [IDOR- Activate Mopub on different organizations- steal api token- Fabric.io](https://hackerone.com/reports/95552) to X / xAI - 18 upvotes, $0
+196. [XSS (reflected, and then, cookie persisted)  on api documentation site theme selector (old version of dokuwiki)](https://hackerone.com/reports/1066502) to Mail.ru - 18 upvotes, $0
+197. [Non-Production API Endpoints for the Glue Service Fail to Log to CloudTrail Resulting in Silent Permission Enumeration](https://hackerone.com/reports/3031512) to AWS VDP - 18 upvotes, $0
+198. [Non-Production API Endpoints for the AI Ops Service Fails to Log to CloudTrail Resulting in Silent Permission Enumeration](https://hackerone.com/reports/3418966) to AWS VDP - 18 upvotes, $0
+199. [Race condition on the Federalist API endpoints can lead to the Denial of Service attack](https://hackerone.com/reports/249319) to GSA Bounty - 17 upvotes, $0
+200. [CSRF in attach phone API endpoint on delivery-club.ru](https://hackerone.com/reports/690812) to Mail.ru - 17 upvotes, $0
+201. [CVE-2016-6415 on api-staging.plazius.ru [46.148.201.218]](https://hackerone.com/reports/962872) to Mail.ru - 17 upvotes, $0
+202. [anti_ransomware_service.exe REST API does not require authentication](https://hackerone.com/reports/858608) to Acronis - 17 upvotes, $0
+203. [Akismet API keys are exposed by authentication method](https://hackerone.com/reports/1736846) to Automattic - 17 upvotes, $0
+204. [Chat room member disclosure via autocomplete API](https://hackerone.com/reports/1850407) to Nextcloud - 17 upvotes, $0
+205. [Non-Production API Endpoints for the Neptune Graph Service Fail to Log to CloudTrail Resulting in Silent Permission Enumeration](https://hackerone.com/reports/3068422) to AWS VDP - 17 upvotes, $0
+206. [Race condition on global `gss_context` during SOCKS5 GSS-API negotiation in libcurl](https://hackerone.com/reports/3356088) to curl - 17 upvotes, $0
+207. [Blind SQL Injection — IBM Training Course Search API](https://hackerone.com/reports/4152726) to IBM - 17 upvotes, $0
+208. [Improper data update process on UpdatePhabricatorIntegration mutation leads to leak of Phabricator Conduit API token.](https://hackerone.com/reports/1161141) to HackerOne - 16 upvotes, $0
+209. [api keys leaked](https://hackerone.com/reports/1762927) to Reddit - 16 upvotes, $0
+210. [Full Path Disclosure in Wordpress Rest API Response](https://hackerone.com/reports/1358888) to Showmax - 15 upvotes, $50
+211. [Employees with Any Permissions Can Create App with Full Permissions and Perform any API Action](https://hackerone.com/reports/135989) to Moneybird - 15 upvotes, $0
+212. [No rate limit in stats api token endpoint](https://hackerone.com/reports/412526) to Chaturbate - 15 upvotes, $0
+213. [MemeCTF serial exploitation to local file read to Papertrail access via API-token leakage and more](https://hackerone.com/reports/416123) to h1-5411-CTF - 15 upvotes, $0
+214. [https://zest.co.th/zestlinepay/checkproduct API endpoint suffers from Boolean-based SQL injection](https://hackerone.com/reports/783147) to Razer - 15 upvotes, $0
+215. [SSL expired subdomain leads to API swap with main and flagged cookies. Unable to log device ids and certain session tokens. ](https://hackerone.com/reports/1024880) to Basecamp - 15 upvotes, $0
+216. [Full name of other accounts exposed through NR API Explorer (another workaround of #476958)](https://hackerone.com/reports/520518) to New Relic - 14 upvotes, $750
+217. [DOM XSS at `https://adobedocs.github.io/indesign-api-docs/?configUrl={site}` due to outdated Swagger UI](https://hackerone.com/reports/1736327) to Adobe - 14 upvotes, $0
+218. [Non-Production API Endpoints for the Route 53 Service Fail to Log to CloudTrail Resulting in Silent Permission Enumeration](https://hackerone.com/reports/3092085) to AWS VDP - 14 upvotes, $0
+219. [Socket API drops expired timeouts for transfers queued behind a connection limit](https://hackerone.com/reports/4021952) to curl - 14 upvotes, $0
+220. [IDOR - setAttribute action of user object in API](https://hackerone.com/reports/285432) to Open-Xchange - 13 upvotes, $400
+221. [Open API - AWS S3 GET Bucket (List Objects) Version 1](https://hackerone.com/reports/609233) to ecobee - 13 upvotes, $0
+222. [API Keys Hardcoded in Github repository](https://hackerone.com/reports/766346) to Rocket.Chat - 13 upvotes, $0
+223. [Transferring a public group to a private group doesn't remove code from the Elastichsearch API search result](https://hackerone.com/reports/748375) to GitLab - 13 upvotes, $0
+224. [Improper authorization on `/api/as/v1/credentials/` allows any App Search user to access all API keys and escalate privileges](https://hackerone.com/reports/1168528) to Elastic - 13 upvotes, $0
+225. [Post-Auth Blind NoSQL Injection in the users.list API leads to Remote Code Execution](https://hackerone.com/reports/1130874) to Rocket.Chat - 13 upvotes, $0
+226. [Non-revoked API Key Information disclosure via Stripo_report()](https://hackerone.com/reports/1613714) to Stripo Inc - 13 upvotes, $0
+227. [Non-revoked API Key Disclosure in a Disclosed API Key Disclosure Report on Stripo](https://hackerone.com/reports/1709815) to Stripo Inc - 13 upvotes, $0
+228. [Unauthenticated access to internal API at██████████.███.edu  [HtUS]](https://hackerone.com/reports/1627980) to U.S. Dept Of Defense - 13 upvotes, $0
+229. [Eval-based XSS in Game JS API (mailru.core.js) via cross-origin postMessage()](https://hackerone.com/reports/1071294) to Mail.ru - 12 upvotes, $200
+230. [DOS: out of memory from gif through upload api](https://hackerone.com/reports/1620170) to Mattermost - 12 upvotes, $150
+231. [Leaking sensitive information lead to compromise employer API keys](https://hackerone.com/reports/273630) to Yelp - 12 upvotes, $0
+232. [Secret API Key Leakage via Query String](https://hackerone.com/reports/276041) to Zendesk - 12 upvotes, $0
+233. [Remote attacker can impersonate Social users via ActivityPub API](https://hackerone.com/reports/461308) to Nextcloud - 12 upvotes, $0
+234. [User personal data disclosure via API](https://hackerone.com/reports/630235) to Vercel - 12 upvotes, $0
+235. [Отправка произвольных запросов к API с правами любого установленного у пользователя iframe/miniapp](https://hackerone.com/reports/987132) to VK.com - 12 upvotes, $0
+236. [vidyard api auth_token exposed](https://hackerone.com/reports/878434) to 8x8 - 12 upvotes, $0
+237. [Reachable assertion in node:zlib sync API crashes the entire process via spoofed TypedArray byteLength (all 11 *Sync functions affected)](https://hackerone.com/reports/3857258) to Node.js - 12 upvotes, $0
+238. [Users with read-only access to a Nextcloud Table can enumerate its share recipients via the Tables API](https://hackerone.com/reports/3524971) to Nextcloud - 12 upvotes, $0
+239. [Theme Access passwords could read staff-member PII through the Admin API](https://hackerone.com/reports/3576972) to Shopify - 12 upvotes, $0
+240. [Authenticated but unauthorized users may enumerate Application names via the API](https://hackerone.com/reports/1916583) to Internet Bug Bounty - 11 upvotes, $2400
+241. [No brute force protection on web-api-cloud.acronis.com](https://hackerone.com/reports/972045) to Acronis - 11 upvotes, $100
+242. [Publicy accessible IDRAC instance at api-m.inapp.pushwoosh.com](https://hackerone.com/reports/187025) to Pushwoosh - 11 upvotes, $0
+243. [User Information Disclosure via REST API](https://hackerone.com/reports/197786) to ownCloud - 11 upvotes, $0
+244. [Private API key leakage due to lack of access control](https://hackerone.com/reports/376060) to Cloudflare Vulnerability Disclosure - 11 upvotes, $0
+245. [H1514 Shopify API ruby SDK session setup lacks input validation, resulting in SSRF and leakage of client secret](https://hackerone.com/reports/423437) to Shopify - 11 upvotes, $0
+246. [Hard-coded API keys at NordVpn Android App](https://hackerone.com/reports/792850) to Nord Security - 11 upvotes, $0
+247. [HTML injection in API response including request url](https://hackerone.com/reports/1719588) to Reddit - 11 upvotes, $0
+248. [Group admin can remove user from all his groups via API](https://hackerone.com/reports/199286) to Nextcloud - 10 upvotes, $0
+249. [Insecure Cache-Control Leading to API key Retrieval](https://hackerone.com/reports/231805) to ThisData - 10 upvotes, $0
+250. [Reflected XSS in openapi.starbucks.com /searchasyoutype/v1/search?x-api-key=](https://hackerone.com/reports/213190) to Starbucks - 10 upvotes, $0
+251. [Хранимая XSS ( API )](https://hackerone.com/reports/311063) to Mail.ru - 10 upvotes, $0
+252. [Insecure Storage and Overly Permissive Google Maps API Key in Android App](https://hackerone.com/reports/488371) to Mail.ru - 10 upvotes, $0
+253. [Git repo on https://██████.mil/ discloses API password](https://hackerone.com/reports/765825) to U.S. Dept Of Defense - 10 upvotes, $0
+254. [Sending trusted ████ and ██████████ emails through public API endpoint in ███████ site](https://hackerone.com/reports/1067276) to U.S. Dept Of Defense - 10 upvotes, $0
+255. [Revoked User can still view  the Merge Request  created by him via API](https://hackerone.com/reports/962604) to GitLab - 9 upvotes, $1500
+256. [Conduit feed.publish API allows you to spoof other users or make it look like you have access to a restricted object](https://hackerone.com/reports/1566325) to Phabricator - 9 upvotes, $300
+257. [API Webhooks Fire And Are Unlisted After Permissions Removed](https://hackerone.com/reports/227230) to Shopify - 9 upvotes, $0
+258. [Disclosure of Users Information On Wordpress Api  [https://jitsi.org/]](https://hackerone.com/reports/772778) to 8x8 - 9 upvotes, $0
+259. [Unauthorized users can enumerate internal team resources via the Teams API when a team is visible to everyone](https://hackerone.com/reports/3511955) to Nextcloud - 9 upvotes, $0
+260. [Ability to view monitor names of other NR accounts through internal API (v3) via "monitor_id" parameter ](https://hackerone.com/reports/462321) to New Relic - 8 upvotes, $2000
+261. [API: missing invalidation of OAuth2 Authorization Code during access revocation causes authorization bypass](https://hackerone.com/reports/57603) to Vimeo - 8 upvotes, $0
+262. [Shopify android client all API request's response leakage, including access_token, cookie, response header, response body content](https://hackerone.com/reports/56002) to Shopify - 8 upvotes, $0
+263. [User Information Disclosure via REST API](https://hackerone.com/reports/197877) to Nextcloud - 8 upvotes, $0
+264. [Подмена SSL-сертификата для любой группы в секции Управление группой-\>Работа с API неавторизированным пользователем.](https://hackerone.com/reports/215326) to VK.com - 8 upvotes, $0
+265. [Wordpress.com REST API oauth bypass via Cross Site Flashing](https://hackerone.com/reports/176308) to Automattic - 8 upvotes, $0
+266. [Google Maps API Key Leakage](https://hackerone.com/reports/1321830) to Uber - 8 upvotes, $0
+267. [hardcoded api secret & api key in com.reddit.frontpage](https://hackerone.com/reports/1241116) to Reddit - 8 upvotes, $0
+268. [User information disclosed via API](https://hackerone.com/reports/1218461) to U.S. General Services Administration - 8 upvotes, $0
+269. [Blockstack Browser For Mac leaks "Core API Password" to 3rd parties](https://hackerone.com/reports/541760) to Hiro - 8 upvotes, $0
+270. [[Critical Data Breach] Exposure of PII Data Leak via API Response](https://hackerone.com/reports/3078508) to U.S. Dept Of Defense - 8 upvotes, $0
+271. [Session ID reuse allowing XML‑RPC API authentication bypass](https://hackerone.com/reports/3672641) to Revive Adserver - 8 upvotes, $0
+272. [Deprecated owners.query API bypasses object view policy](https://hackerone.com/reports/1584409) to Phabricator - 7 upvotes, $300
+273. [Disclosure of Users Information via Wordpress API (?rest_route)](https://hackerone.com/reports/335341) to LocalTapiola - 7 upvotes, $50
+274. [Private snippets in public / internal projects leaked though GitLab API](https://hackerone.com/reports/134305) to GitLab - 7 upvotes, $0
+275. [CSRF : Reset API ](https://hackerone.com/reports/223333) to Weblate - 7 upvotes, $0
+276. [Stored XSS in content when Graph is created via API](https://hackerone.com/reports/287562) to Infogram - 7 upvotes, $0
+277. [Api token exposed in Reverb.com's public github repository](https://hackerone.com/reports/352623) to Reverb.com - 7 upvotes, $0
+278. [Insecure Storage and Overly Permissive API Keys](https://hackerone.com/reports/1283575) to Stripo Inc - 7 upvotes, $0
+279. [API Key reported in #1465145 not rotated and thus is still valid and can be used by anyone](https://hackerone.com/reports/1591770) to Adobe - 7 upvotes, $0
+280. [I found some api keys in js files ,huge leak of  token addresses and huge amount of js files are not forbidden ](https://hackerone.com/reports/1787121) to AMBER AI - 7 upvotes, $0
+281. [API Key added for one Indices works for all other indices too.](https://hackerone.com/reports/118925) to Algolia - 6 upvotes, $1000
+282. [[NR Infrastructure] Restricted user can update integration provider account name via integrations API](https://hackerone.com/reports/397483) to New Relic - 6 upvotes, $750
+283. [[NR Alerts] Internal API exposes Synthetics monitor details to a restricted user without view monitor permissions](https://hackerone.com/reports/386556) to New Relic - 6 upvotes, $750
+284. [API: Bug in method auth.signup , дающий возможность бесконечно звонить ](https://hackerone.com/reports/107877) to VK.com - 6 upvotes, $500
+285. [Urgent : Disclosure of all the apps with hash ID in mopub through API request (Authentication bypass) ](https://hackerone.com/reports/98432) to X / xAI - 6 upvotes, $0
+286. [[api.data.gov] Leak Valid API With out Verification -](https://hackerone.com/reports/266449) to GSA Bounty - 6 upvotes, $0
+287. [Public and secret api key leaked via omise github repo(owned by omise)](https://hackerone.com/reports/508024) to Omise - 6 upvotes, $0
+288. [Mapbox API Access Token with No Scope Can Read Styles](https://hackerone.com/reports/122050) to Mapbox - 5 upvotes, $200
+289. [API OAuth Public Key disclosure in mobile app](https://hackerone.com/reports/160120) to Instacart - 5 upvotes, $0
+290. [The mailbox verification API interface is unlimited and can be used as a mailbox bomb](https://hackerone.com/reports/221948) to Phabricator - 5 upvotes, $0
+291. [No Rate Limitation on Regenerate Api Key](https://hackerone.com/reports/243619) to Weblate - 5 upvotes, $0
+292. [Private account causes displayed through API](https://hackerone.com/reports/826005) to Staging.every.org - 5 upvotes, $0
+293. [SSRF in login page using fetch API exposes victims IP address to attacker controled server](https://hackerone.com/reports/996273) to U.S. Dept Of Defense - 5 upvotes, $0
+294. [Acessed internal api documentation and information](https://hackerone.com/reports/1049733) to Mail.ru - 5 upvotes, $0
+295. [NULL pointer dereference in libcurl URL API redirect_url() with CURLU_DEFAULT_SCHEME](https://hackerone.com/reports/3736234) to curl - 5 upvotes, $0
+296. [Bypass access restrictions from API](https://hackerone.com/reports/67557) to Shopify - 4 upvotes, $1000
+297. [Conversation API Leaks Details Of UnAuthorized Conversations](https://hackerone.com/reports/674866) to Vanilla - 4 upvotes, $150
+298. [User Enumeration, Information Disclosure and Lack of Rate Limitation on API](https://hackerone.com/reports/5200) to Coinbase - 4 upvotes, $0
+299. [Timing Attack Side-Channel on API Token Verification](https://hackerone.com/reports/31167) to joola.io - 4 upvotes, $0
+300. [Stored XSS in api key of operator wallet](https://hackerone.com/reports/41758) to Enter - 4 upvotes, $0
+301. [Header Misconfiguration - PHP API](https://hackerone.com/reports/64941) to Shopify - 4 upvotes, $0
+302. [The email API to reset password is unlimited and can be used as a email bomb](https://hackerone.com/reports/222080) to Nextcloud - 4 upvotes, $0
+303. [Abuse of Api that causes spamming users and possible DOS due to missing rate limit on contact form](https://hackerone.com/reports/223542) to Weblate - 4 upvotes, $0
+304. [API Does Not Apply Access Controls to Translations](https://hackerone.com/reports/232994) to Weblate - 4 upvotes, $0
+305. [Insecure Direct Object Reference on API without API key](https://hackerone.com/reports/284963) to Semrush - 4 upvotes, $0
+306. [twitter api access token leaked on github ](https://hackerone.com/reports/361089) to Liberapay - 4 upvotes, $0
+307. [API key is not validated for C.R.M integration [Pipedrive] of LOGGED IN USER, A user can use another USER'S API key for this operation.](https://hackerone.com/reports/962033) to Dropcontact - 4 upvotes, $0
+308. [Getting API access key Through  Introspection query Graphql](https://hackerone.com/reports/969456) to New Relic - 4 upvotes, $0
+309. [API route chat.getThreadsList leaks private message content](https://hackerone.com/reports/1446767) to Rocket.Chat - 4 upvotes, $0
+310. [Permission Model bypass via FileHandle.utimes() in the promises API](https://hackerone.com/reports/3625987) to Node.js - 4 upvotes, $0
+311. [Inadequate input validation on API endpoint leading to self denial of service and increased system load.](https://hackerone.com/reports/90912) to IRCCloud - 3 upvotes, $500
+312. [Apps can access 'channels' beta api](https://hackerone.com/reports/98499) to Shopify - 3 upvotes, $500
+313. [API keys being cached ](https://hackerone.com/reports/12425) to Kadira - 3 upvotes, $0
+314. [API: Bug in method auth.validatePhone](https://hackerone.com/reports/64963) to VK.com - 3 upvotes, $0
+315. [Cross site scripting On api Calculator API requests](https://hackerone.com/reports/78003) to ok.ru - 3 upvotes, $0
+316. [Unprotected Api EndPoints](https://hackerone.com/reports/511536) to Semmle - 3 upvotes, $0
+317. [Логирование ответов запросов VK API в приложении Клевер](https://hackerone.com/reports/475177) to VK.com - 3 upvotes, $0
+318. [Cross-Site Request Forgery (CSRF) in my.games API](https://hackerone.com/reports/855269) to Mail.ru - 3 upvotes, $0
+319. [Unprotected ██████ and Test site API Exposes Documents, Credentials, and Emails in ██████████ Proposal System](https://hackerone.com/reports/745171) to U.S. Dept Of Defense - 3 upvotes, $0
+320. [REST API gets `query` as parameter and executes it](https://hackerone.com/reports/1140631) to Rocket.Chat - 3 upvotes, $0
+321. [Unauthenticated Stored XSS in API Panel](https://hackerone.com/reports/107321) to WePay - 2 upvotes, $100
+322. [Reflected XSS on Zomato API](https://hackerone.com/reports/125762) to Eternal - 2 upvotes, $0
+323. [The email API to test email-server settings is unlimited and can be used as a email bomb](https://hackerone.com/reports/222660) to Nextcloud - 2 upvotes, $0
+324. [Abuse of Api that causes spamming users and possible DOS due to missing rate limit](https://hackerone.com/reports/223557) to Weblate - 2 upvotes, $0
+325. [CRLF Injection in legacy url API (url.parse().hostname)](https://hackerone.com/reports/771596) to Node.js - 2 upvotes, $0
+326. [Account owner/admin can't actually delete personal users' API keys](https://hackerone.com/reports/782703) to New Relic - 2 upvotes, $0
+327. [[api.33slona.ru] Доступ к API из за неправильной конфигурации сервера 302 редирет.](https://hackerone.com/reports/819714) to Mail.ru - 2 upvotes, $0
+328. [Google API Key is not restricted for specific application package name and signature [Mail.ru Cloud for Android]](https://hackerone.com/reports/797636) to Mail.ru - 2 upvotes, $0
+329. [API Server DoS (crash?) if many large resources (~1MB each) are concurrently/repeatedly sent to an external Validating WebHook endpoint](https://hackerone.com/reports/1096907) to Kubernetes - 2 upvotes, $0
+330. [libcurl upload read callbacks miss recursive API guard, allowing prohibited multi API reentry and ASAN-confirmed UAF](https://hackerone.com/reports/3832393) to curl - 2 upvotes, $0
+331. [Legacy API exposes private video titles](https://hackerone.com/reports/111386) to Vimeo - 1 upvotes, $0
+332. [CSRF - Regenerate all admin api keys](https://hackerone.com/reports/119148) to New Relic - 1 upvotes, $0
+333. [Create Api Key is not working](https://hackerone.com/reports/255025) to Legal Robot - 1 upvotes, $0

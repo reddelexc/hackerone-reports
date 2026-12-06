@@ -78,25 +78,25 @@ Top 100 paid reports from HackerOne:
 76. [Arbitrary Read of Another Users private repository without Authorization](https://hackerone.com/reports/3124517) to GitHub - $10000, 276 upvotes
 77. [Deserialization of untrusted data at https://www.redtube.com/media/hls?s=data](https://hackerone.com/reports/1312641) to Pornhub - $10000, 271 upvotes
 78. [Malformed NAV file leads to buffer overflow and code execution in Left4Dead2.exe](https://hackerone.com/reports/542180) to Valve - $10000, 268 upvotes
-79. [sys_fsc2h_ctrl kernel stack free](https://hackerone.com/reports/2900606) to PlayStation - $10000, 236 upvotes
-80. [Double fdrop on a socket through sys_netcontrol](https://hackerone.com/reports/3320669) to PlayStation - $10000, 228 upvotes
-81. [Publicly exposed SVN repository, ht.pornhub.com](https://hackerone.com/reports/72243) to Pornhub - $10000, 211 upvotes
-82. [Hacker can bypass 2FA requirement and reporter blacklist through embedded submission form](https://hackerone.com/reports/418767) to HackerOne - $10000, 208 upvotes
-83. [read new emails from any inbox IOS APP in notification center](https://hackerone.com/reports/977212) to Mail.ru - $10000, 186 upvotes
-84. [Authentication bypass on gist.github.com through SSH Certificates](https://hackerone.com/reports/1901040) to GitHub - $10000, 182 upvotes
-85. [CSRF protection bypass in GitHub Enterprise management console](https://hackerone.com/reports/1497169) to GitHub - $10000, 152 upvotes
-86. [Use-after-free in setsockopt IPV6_2292PKTOPTIONS (CVE-2020-7457)](https://hackerone.com/reports/1441103) to PlayStation - $10000, 143 upvotes
-87. [uber.com may RCE by Flask Jinja2 Template Injection](https://hackerone.com/reports/125980) to Uber - $10000, 137 upvotes
-88. [Using gossip to drain miner wallets](https://hackerone.com/reports/1058879) to Zilliqa - $10000, 111 upvotes
-89. [password reset token leaking allowed for ATO of an Uber account](https://hackerone.com/reports/173551) to Uber - $10000, 100 upvotes
-90. [OneLogin authentication bypass on WordPress sites](https://hackerone.com/reports/136169) to Uber - $10000, 58 upvotes
-91. [Exposure of a valid Gitlab-Workhorse JWT leading to various bad things](https://hackerone.com/reports/1040786) to GitLab - $10000, 36 upvotes
-92. [RCE hazard in reporting (via Chromium)](https://hackerone.com/reports/1168765) to Elastic - $10000, 25 upvotes
-93. [Invalid handling of zero-length heredoc identifiers leads to infinite loop in the sandbox](https://hackerone.com/reports/187305) to shopify-scripts - $10000, 23 upvotes
-94. [Crash: Overwriting NoMethodError with a builtin class crashes/corrupts memory](https://hackerone.com/reports/186723) to shopify-scripts - $10000, 20 upvotes
-95. [Segfault and/or potential unwanted (byte)code execution with "break" and "||=" inside a loop](https://hackerone.com/reports/183356) to shopify-scripts - $10000, 14 upvotes
-96. [Buffer overflow in mrb_time_asctime](https://hackerone.com/reports/188326) to shopify-scripts - $10000, 13 upvotes
-97. [Certain inputs cause tight C-level recursion leading to process stack overflow](https://hackerone.com/reports/189633) to shopify-scripts - $10000, 12 upvotes
-98. [Crash: Initialize Decimal with itself triggers an assertion](https://hackerone.com/reports/185775) to shopify-scripts - $10000, 10 upvotes
-99. [Broken handling of maximum number of method call arguments leads to segfault](https://hackerone.com/reports/182484) to shopify-scripts - $10000, 10 upvotes
-100. [Range#initialize_copy null pointer dereference](https://hackerone.com/reports/181685) to shopify-scripts - $10000, 9 upvotes
+79. [Unauthenticated remote process termination of Arc RPC nodes via custom JS tracer (Boa engine) leads to sustained node DoS](https://hackerone.com/reports/3966160) to Arc - $10000, 254 upvotes
+80. [sys_fsc2h_ctrl kernel stack free](https://hackerone.com/reports/2900606) to PlayStation - $10000, 236 upvotes
+81. [Double fdrop on a socket through sys_netcontrol](https://hackerone.com/reports/3320669) to PlayStation - $10000, 228 upvotes
+82. [Publicly exposed SVN repository, ht.pornhub.com](https://hackerone.com/reports/72243) to Pornhub - $10000, 211 upvotes
+83. [Hacker can bypass 2FA requirement and reporter blacklist through embedded submission form](https://hackerone.com/reports/418767) to HackerOne - $10000, 208 upvotes
+84. [read new emails from any inbox IOS APP in notification center](https://hackerone.com/reports/977212) to Mail.ru - $10000, 186 upvotes
+85. [Authentication bypass on gist.github.com through SSH Certificates](https://hackerone.com/reports/1901040) to GitHub - $10000, 182 upvotes
+86. [CSRF protection bypass in GitHub Enterprise management console](https://hackerone.com/reports/1497169) to GitHub - $10000, 152 upvotes
+87. [Use-after-free in setsockopt IPV6_2292PKTOPTIONS (CVE-2020-7457)](https://hackerone.com/reports/1441103) to PlayStation - $10000, 143 upvotes
+88. [uber.com may RCE by Flask Jinja2 Template Injection](https://hackerone.com/reports/125980) to Uber - $10000, 137 upvotes
+89. [Using gossip to drain miner wallets](https://hackerone.com/reports/1058879) to Zilliqa - $10000, 111 upvotes
+90. [password reset token leaking allowed for ATO of an Uber account](https://hackerone.com/reports/173551) to Uber - $10000, 100 upvotes
+91. [OneLogin authentication bypass on WordPress sites](https://hackerone.com/reports/136169) to Uber - $10000, 58 upvotes
+92. [Exposure of a valid Gitlab-Workhorse JWT leading to various bad things](https://hackerone.com/reports/1040786) to GitLab - $10000, 36 upvotes
+93. [RCE hazard in reporting (via Chromium)](https://hackerone.com/reports/1168765) to Elastic - $10000, 25 upvotes
+94. [Invalid handling of zero-length heredoc identifiers leads to infinite loop in the sandbox](https://hackerone.com/reports/187305) to shopify-scripts - $10000, 23 upvotes
+95. [Crash: Overwriting NoMethodError with a builtin class crashes/corrupts memory](https://hackerone.com/reports/186723) to shopify-scripts - $10000, 20 upvotes
+96. [Segfault and/or potential unwanted (byte)code execution with "break" and "||=" inside a loop](https://hackerone.com/reports/183356) to shopify-scripts - $10000, 14 upvotes
+97. [Buffer overflow in mrb_time_asctime](https://hackerone.com/reports/188326) to shopify-scripts - $10000, 13 upvotes
+98. [Certain inputs cause tight C-level recursion leading to process stack overflow](https://hackerone.com/reports/189633) to shopify-scripts - $10000, 12 upvotes
+99. [Crash: Initialize Decimal with itself triggers an assertion](https://hackerone.com/reports/185775) to shopify-scripts - $10000, 10 upvotes
+100. [Broken handling of maximum number of method call arguments leads to segfault](https://hackerone.com/reports/182484) to shopify-scripts - $10000, 10 upvotes

@@ -312,298 +312,299 @@ Top reports from HackerOne program at HackerOne:
 310. [Hackers can reveal the names of private programs that have an external link and Enterprise Product Edition](https://hackerone.com/reports/1130235) to HackerOne - 32 upvotes, $0
 311. [Private information exposed through GraphQL search endpoints aggregates](https://hackerone.com/reports/1838329) to HackerOne - 32 upvotes, $0
 312. [Reports submitted by a non 2fa setupped user account can be transferred to a 2fa require submission program ](https://hackerone.com/reports/2569993) to HackerOne - 32 upvotes, $0
-313. [Improper Authentication - 2FA OTP Reusable](https://hackerone.com/reports/2529780) to HackerOne - 31 upvotes, $0
-314. [Non-secure requests are not automatically upgraded to HTTPS](https://hackerone.com/reports/158186) to HackerOne - 30 upvotes, $0
-315. [Blind SSRF in "Integrations" by abusing a bug in Ruby's native resolver.](https://hackerone.com/reports/287245) to HackerOne - 30 upvotes, $0
-316. [CSRF at [Apply to this program] that lead to submit your request automatic with out any validations](https://hackerone.com/reports/334253) to HackerOne - 30 upvotes, $0
-317. [A small set of users were assigned someone else's payout preference](https://hackerone.com/reports/498845) to HackerOne - 30 upvotes, $0
-318. [HackerOne Pentesters can access any structured scope object through GraphQL node interface](https://hackerone.com/reports/781150) to HackerOne - 30 upvotes, $0
-319. [Read-only team members can read all properties of webhooks](https://hackerone.com/reports/818848) to HackerOne - 30 upvotes, $0
-320. [A team member of the program with Report rights can ban the Admin](https://hackerone.com/reports/816143) to HackerOne - 30 upvotes, $0
-321. [Information disclosure - Feedback is accessible on Public profile even after 'disallowed' at https://hackerone.com/settings/feedback](https://hackerone.com/reports/1264725) to HackerOne - 30 upvotes, $0
-322. [Submitting report through Embedded Submission form gives user indefinite access to a profile](https://hackerone.com/reports/463828) to HackerOne - 29 upvotes, $500
-323. [Dangling cloud instance at vpn.inverselink.com](https://hackerone.com/reports/1112679) to HackerOne - 29 upvotes, $500
-324. [Information leakage via CSV when content is valid JavaScript](https://hackerone.com/reports/207266) to HackerOne - 29 upvotes, $0
-325. [Program profile metrics endpoint contains mean time to triage, even when turned off](https://hackerone.com/reports/289568) to HackerOne - 29 upvotes, $0
-326. [Disclosure of h1 challenges name through the calendar](https://hackerone.com/reports/488643) to HackerOne - 29 upvotes, $0
-327. [Editing Pentest Summary Report Answers After Submitting Them](https://hackerone.com/reports/1139528) to HackerOne - 29 upvotes, $0
-328. [Hacker can bypass minimum bounty amount restrictions in "invitation preferences" setting via UpdateInvitationPreferencesMutation GraphQL operation](https://hackerone.com/reports/981036) to HackerOne - 29 upvotes, $0
-329. [Attachment references in markdown don't warn before downloading ](https://hackerone.com/reports/1386277) to HackerOne - 29 upvotes, $0
-330. [Ability to escape database transaction through SQL injection, leading to arbitrary code execution](https://hackerone.com/reports/1663299) to HackerOne - 29 upvotes, $0
-331. [Private invitation links/tokens leak to third-party analytics site](https://hackerone.com/reports/1491127) to HackerOne - 28 upvotes, $500
-332. [Can read features from any user](https://hackerone.com/reports/316810) to HackerOne - 28 upvotes, $250
-333. [Email spoofing ](https://hackerone.com/reports/575) to HackerOne - 28 upvotes, $0
-334. [Interstitial redirect bypass / open redirect in https://hackerone.com/zendesk_session](https://hackerone.com/reports/111968) to HackerOne - 28 upvotes, $0
-335. [2FA Bypass via Leaked Cookies](https://hackerone.com/reports/2479622) to HackerOne - 28 upvotes, $0
-336. [Session Not Expire / 2FA Bypass](https://hackerone.com/reports/2469706) to HackerOne - 28 upvotes, $0
-337. [Program profile_metrics.json contains time to triage for deptofdefense even it's turned off](https://hackerone.com/reports/318399) to HackerOne - 27 upvotes, $250
-338. [Switching the user to the attacker's account](https://hackerone.com/reports/727) to HackerOne - 27 upvotes, $150
-339. [Report redaction doesn't apply to report title update activities](https://hackerone.com/reports/196358) to HackerOne - 27 upvotes, $0
-340. [Able To Check The Exact Bounty Balance of any Bug Bounty Program](https://hackerone.com/reports/293593) to HackerOne - 27 upvotes, $0
-341. [A user can request a report to be retested even though the program has not been verified by HackerOne](https://hackerone.com/reports/448078) to HackerOne - 27 upvotes, $0
-342. [SAML Response Reuse on hackerone.com/users/saml/auth](https://hackerone.com/reports/888930) to HackerOne - 26 upvotes, $0
-343. [Lack of input sanitization in Marketo form leads to execution of HTML in lead emails](https://hackerone.com/reports/220009) to HackerOne - 25 upvotes, $500
-344. [resolved bugs in a program are public despite the program settings](https://hackerone.com/reports/270993) to HackerOne - 25 upvotes, $0
-345. [Unicorn worker pool exhaustion by continuously updating payout preferences](https://hackerone.com/reports/317543) to HackerOne - 25 upvotes, $0
-346. [Information Disclosure when /invitations/\<token\>.json is not yet accepted](https://hackerone.com/reports/290930) to HackerOne - 25 upvotes, $0
-347. [Stored Cross-Site Scripting vulnerability in example Custom Digital Agreement](https://hackerone.com/reports/983077) to HackerOne - 25 upvotes, $0
-348. [2fa can't be activated on app.pullrequest.com](https://hackerone.com/reports/2463069) to HackerOne - 25 upvotes, $0
-349. [Transitioning a Private Program to Public Does Not Clear Previously Private Updates to Hackers](https://hackerone.com/reports/210190) to HackerOne - 24 upvotes, $500
-350. [Information disclosure (reset password token) and changing the user's password](https://hackerone.com/reports/738) to HackerOne - 24 upvotes, $100
-351. [Improper session management](https://hackerone.com/reports/737) to HackerOne - 24 upvotes, $100
-352. [CSRF login](https://hackerone.com/reports/547) to HackerOne - 24 upvotes, $0
-353. [Hackerone Email Addresses Enumeration](https://hackerone.com/reports/2429) to HackerOne - 24 upvotes, $0
-354. [Ability to enumerate private programs using SAML](https://hackerone.com/reports/167828) to HackerOne - 24 upvotes, $0
-355. [User object in GraphQL exposes number of trial reports for External Programs that also have a Private Program](https://hackerone.com/reports/350964) to HackerOne - 24 upvotes, $0
-356. [report id is exposed for undisclosed reports in Hacktivity](https://hackerone.com/reports/493484) to HackerOne - 24 upvotes, $0
-357. [Disabled account can still use GraphQL endpoint](https://hackerone.com/reports/608656) to HackerOne - 24 upvotes, $0
-358. [Improperly validated fields allows injection of arbitrary HTML via spoofed React objects](https://hackerone.com/reports/49652) to HackerOne - 23 upvotes, $5000
-359. [People who interviewed for HackerOne security analyst position can be enumerated and their personal email address may be exposed](https://hackerone.com/reports/353310) to HackerOne - 23 upvotes, $500
-360. [Hacker can request mediation for published reports](https://hackerone.com/reports/412988) to HackerOne - 23 upvotes, $500
-361. [Tab nabbing in Hackerone inbox.](https://hackerone.com/reports/1145563) to HackerOne - 23 upvotes, $500
-362. [Login page password-guessing attack](https://hackerone.com/reports/110) to HackerOne - 23 upvotes, $0
-363. [Know undisclosed Bounty Amount when Bounty Statistics are enabled.](https://hackerone.com/reports/148050) to HackerOne - 23 upvotes, $0
-364. [HackerOne is still prone to Internet Explorer UXSS](https://hackerone.com/reports/108056) to HackerOne - 23 upvotes, $0
-365. [Self DOM-Based XSS in www.hackerone.com](https://hackerone.com/reports/406587) to HackerOne - 23 upvotes, $0
-366. [Mishandling of hackerone clear background checks resulting in disclosure of other hacker's information](https://hackerone.com/reports/1240162) to HackerOne - 23 upvotes, $0
-367. [Session not expired on logout](https://hackerone.com/reports/353) to HackerOne - 22 upvotes, $100
-368. [Introspection query leaks sensitive graphql system information.](https://hackerone.com/reports/291531) to HackerOne - 22 upvotes, $0
-369. [program_analytics_benchmarks query shows information not visible in public](https://hackerone.com/reports/826176) to HackerOne - 22 upvotes, $0
-370. [Rounding errors on rewarding a bounty leads to bypassing the 20% H1 commission fee](https://hackerone.com/reports/808975) to HackerOne - 22 upvotes, $0
-371. [2FA requirement bypass when claiming bounty ](https://hackerone.com/reports/2528919) to HackerOne - 22 upvotes, $0
-372. [Vulnerability with the way \ escaped characters in \<http://danlec.com\> style links are rendered](https://hackerone.com/reports/46072) to HackerOne - 21 upvotes, $5000
-373. [HTML injection can lead to data theft](https://hackerone.com/reports/110578) to HackerOne - 21 upvotes, $500
-374. [Notifications sent due to "Transfer report" functionality may be sent to users who are no longer authorized to see the report](https://hackerone.com/reports/442843) to HackerOne - 21 upvotes, $500
-375. [CRLF injection in info.hacker.one](https://hackerone.com/reports/217058) to HackerOne - 21 upvotes, $0
-376. [Session  hijacking attack](https://hackerone.com/reports/163381) to HackerOne - 21 upvotes, $0
-377. [Used email confirmation link reveals the email address which is tied to it](https://hackerone.com/reports/1128358) to HackerOne - 21 upvotes, $0
-378. [HTML injection that may lead to XSS on HackerOne.com through H1 Triage Wizard Chrome Extension](https://hackerone.com/reports/1874260) to HackerOne - 21 upvotes, $0
-379. [Users querying dim_hacker_reports table through Analytics API can determine data from dim_reports table using WHERE or HAVING query](https://hackerone.com/reports/1824342) to HackerOne - 21 upvotes, $0
-380. [Enumeration of users](https://hackerone.com/reports/761) to HackerOne - 20 upvotes, $0
-381. [Able to create basic user account via Google login on HackerOne Drupal CMS](https://hackerone.com/reports/208407) to HackerOne - 20 upvotes, $0
-382. [Missing Certificate Authority Authorization rule](https://hackerone.com/reports/129992) to HackerOne - 20 upvotes, $0
-383. [Additional bypass allows SSRF for internal netblocks](https://hackerone.com/reports/288950) to HackerOne - 20 upvotes, $0
-384. [Homograph attack in escalate report](https://hackerone.com/reports/143975) to HackerOne - 20 upvotes, $0
-385. [Graphql: Sorting the reports by jira_status field resulted to different value](https://hackerone.com/reports/955286) to HackerOne - 20 upvotes, $0
-386. [DNS Misconfiguration](https://hackerone.com/reports/1509) to HackerOne - 19 upvotes, $0
-387. [Limited Open redirection using SSO-SAML](https://hackerone.com/reports/178345) to HackerOne - 19 upvotes, $0
-388. [Insecure SHA1withRSA in b5s.hackerone-ext-content.com and a4l.hackerone-ext-content.com](https://hackerone.com/reports/225754) to HackerOne - 19 upvotes, $0
-389. [Corrupted Authorization header can cause logs not to be ingested properly in ████████](https://hackerone.com/reports/447488) to HackerOne - 19 upvotes, $0
-390. [CSRF allows to test email forwarding](https://hackerone.com/reports/1131473) to HackerOne - 19 upvotes, $0
-391. [TOTP Authenticator implementation Accepts Expired Codes](https://hackerone.com/reports/2588810) to HackerOne - 19 upvotes, $0
-392. [PNG compression DoS](https://hackerone.com/reports/454) to HackerOne - 18 upvotes, $500
-393. [Invalid Phabricator API token revealed through error message when escalating a report](https://hackerone.com/reports/335123) to HackerOne - 18 upvotes, $500
-394. [Names not completely redacted despite "Redact the names of the involved users" is selected](https://hackerone.com/reports/2122644) to HackerOne - 18 upvotes, $500
-395. [HTTP header injection in info.hackerone.com allows setting cookies for hackerone.com](https://hackerone.com/reports/97292) to HackerOne - 18 upvotes, $0
-396. [Know whether private program for company exist or not](https://hackerone.com/reports/105887) to HackerOne - 18 upvotes, $0
-397. [Unintended HTML inclusion as a result of https://hackerone.com/reports/110578](https://hackerone.com/reports/112935) to HackerOne - 18 upvotes, $0
-398. [Possible CSRF during joining report as participant ](https://hackerone.com/reports/148517) to HackerOne - 18 upvotes, $0
-399. [Exposing hackerone users personally identifiable information by abusing sandbox with swag reward enabled](https://hackerone.com/reports/357576) to HackerOne - 18 upvotes, $0
-400. [Lack of length validation on user address attribute](https://hackerone.com/reports/161947) to HackerOne - 18 upvotes, $0
-401. [Attacker may be able to bounce enough emails which suspend HackerOne's SES service and cause a DoS of HackerOne's email service](https://hackerone.com/reports/823915) to HackerOne - 18 upvotes, $0
-402. [Race condition allows to send multiple times feedback for the hacker](https://hackerone.com/reports/1132171) to HackerOne - 18 upvotes, $0
-403. [File Name Enumeration ](https://hackerone.com/reports/33935) to HackerOne - 17 upvotes, $0
-404. [Homograph attack](https://hackerone.com/reports/59375) to HackerOne - 17 upvotes, $0
-405. [Example HackerOne security@ forward domain is not registered](https://hackerone.com/reports/218705) to HackerOne - 17 upvotes, $0
-406. [www.hackerone.com website CSP "script-src" includes "unsafe-inline"](https://hackerone.com/reports/225833) to HackerOne - 17 upvotes, $0
-407. [Private partial disclosure of h1 infrastructure ](https://hackerone.com/reports/283361) to HackerOne - 17 upvotes, $0
-408. [Missing Certificate Authority Authorization rule](https://hackerone.com/reports/410245) to HackerOne - 17 upvotes, $0
-409. [Previous attachments can be referenced when creating a new report](https://hackerone.com/reports/129773) to HackerOne - 17 upvotes, $0
-410. [Markdown parsing issue enables insertion of malicious tags and event handlers](https://hackerone.com/reports/46916) to HackerOne - 16 upvotes, $5000
-411. [Invited team member can disclosure slack channels](https://hackerone.com/reports/509574) to HackerOne - 16 upvotes, $500
-412. [Password Reset Bug](https://hackerone.com/reports/8082) to HackerOne - 16 upvotes, $100
-413. [Account takeover](https://hackerone.com/reports/17512) to HackerOne - 16 upvotes, $0
-414. [Flawed account creation process allows registration of usernames corresponding to existing file names](https://hackerone.com/reports/275) to HackerOne - 16 upvotes, $0
-415. [Old titles are not hidden in reports with limited disclosure](https://hackerone.com/reports/144129) to HackerOne - 16 upvotes, $0
-416. [Ability to monitor reports' submission in real time](https://hackerone.com/reports/159890) to HackerOne - 16 upvotes, $0
-417. [Users contents on AWS  is cacheable ](https://hackerone.com/reports/163131) to HackerOne - 16 upvotes, $0
-418. [Submitted reports state logs leakage](https://hackerone.com/reports/306733) to HackerOne - 16 upvotes, $0
-419. [Improper data update process on UpdatePhabricatorIntegration mutation leads to leak of Phabricator Conduit API token.](https://hackerone.com/reports/1161141) to HackerOne - 16 upvotes, $0
-420. [PII data Leakage through hackerone reports ](https://hackerone.com/reports/1256371) to HackerOne - 16 upvotes, $0
-421. [Hackers can reveal the names of private programs that have an external link](https://hackerone.com/reports/1127455) to HackerOne - 16 upvotes, $0
-422. [Enumerating HackerOne Pentests](https://hackerone.com/reports/1139541) to HackerOne - 16 upvotes, $0
-423. [Pre-generation of 2FA secret/backup codes seems like an unnecessary risk](https://hackerone.com/reports/100509) to HackerOne - 15 upvotes, $1000
-424. [Session not invalidated after password reset](https://hackerone.com/reports/15785) to HackerOne - 15 upvotes, $0
-425. [Category- Broken Authentication and Session Management (leads to account compromise if some conditions are met)](https://hackerone.com/reports/17383) to HackerOne - 15 upvotes, $0
-426. [Logical issues with account settings](https://hackerone.com/reports/546) to HackerOne - 15 upvotes, $0
-427. [Inadequate access controls in "Vote" functionality???](https://hackerone.com/reports/137503) to HackerOne - 15 upvotes, $0
-428. [Able to remove the admin access of my program](https://hackerone.com/reports/141629) to HackerOne - 15 upvotes, $0
-429. [Report title and issue information prepopulated ](https://hackerone.com/reports/111868) to HackerOne - 15 upvotes, $0
-430. [Researcher gets email updates on a private program after he/she quits that program.](https://hackerone.com/reports/174449) to HackerOne - 15 upvotes, $0
-431. [Lack of cross-origin request blocking allows leaking of sensitive information on several endpoints](https://hackerone.com/reports/350739) to HackerOne - 15 upvotes, $0
-432. [CSV Injection at the CSV export feature](https://hackerone.com/reports/118582) to HackerOne - 15 upvotes, $0
-433. [Moving a report to a different program doesn't reassign the Custom Field Values](https://hackerone.com/reports/511779) to HackerOne - 15 upvotes, $0
-434. [Changes to data in a CVE request after draft via GraphQL query](https://hackerone.com/reports/813300) to HackerOne - 15 upvotes, $0
-435. [Control Characters Not Stripped From Username on Signup](https://hackerone.com/reports/3227) to HackerOne - 14 upvotes, $0
-436. [Session Management](https://hackerone.com/reports/288) to HackerOne - 14 upvotes, $0
-437. [Gain reputation by creating a duplicate of an existing report](https://hackerone.com/reports/35237) to HackerOne - 14 upvotes, $0
-438. [Race Conditions Exist When Accepting Invitations](https://hackerone.com/reports/119354) to HackerOne - 14 upvotes, $0
-439. [Obtain the username & the uid of the one doing the S3 sync on Hackerone](https://hackerone.com/reports/173175) to HackerOne - 14 upvotes, $0
-440. [Missing rate limit on critical user actions e.g. reset password, change email, disable account.](https://hackerone.com/reports/157750) to HackerOne - 14 upvotes, $0
-441. [Bypassing the External Link Warning](https://hackerone.com/reports/1139520) to HackerOne - 14 upvotes, $0
-442. [CSS leaks SCSS debug info](https://hackerone.com/reports/2221) to HackerOne - 13 upvotes, $0
-443. [CSV Injection with the CVS export feature](https://hackerone.com/reports/72785) to HackerOne - 13 upvotes, $0
-444. [Requesting Mediation possible on reports that are too old for mediation](https://hackerone.com/reports/159512) to HackerOne - 13 upvotes, $0
-445. [Hackers can Invite Collaborators Without 2FA on Programs Requiring 2FA](https://hackerone.com/reports/2575079) to HackerOne - 13 upvotes, $0
-446. [homograph attack. IDNs displayed in unicode in bug reports and on external link warning page](https://hackerone.com/reports/29491) to HackerOne - 12 upvotes, $500
-447. [Open redirect in "Language change".](https://hackerone.com/reports/52035) to HackerOne - 12 upvotes, $500
-448. [Improve signals in reputation](https://hackerone.com/reports/106305) to HackerOne - 12 upvotes, $0
-449. [Manipulate report timeline activity by using null byte.](https://hackerone.com/reports/133322) to HackerOne - 12 upvotes, $0
-450. [Unauthorized Team members viewing](https://hackerone.com/reports/123572) to HackerOne - 12 upvotes, $0
-451. [Possible CSRF during external programs](https://hackerone.com/reports/174470) to HackerOne - 12 upvotes, $0
-452. [javascript: and mailto: links are allowed in JIRA integration settings](https://hackerone.com/reports/209917) to HackerOne - 12 upvotes, $0
-453. [GitHub users outside of HackerOne organization can create and update Wiki pages of certain public HackerOne repositories](https://hackerone.com/reports/459634) to HackerOne - 12 upvotes, $0
-454. [Temporary banned user (from platform) is able to make submissions via embedded submission forms](https://hackerone.com/reports/1133536) to HackerOne - 12 upvotes, $0
-455. [CSRF possible when SOP Bypass/UXSS is available ](https://hackerone.com/reports/103787) to HackerOne - 11 upvotes, $2500
-456. [No email verification on username change](https://hackerone.com/reports/29331) to HackerOne - 11 upvotes, $500
-457. [Flawed account creation process allows registration of usernames corresponding to existing file names](https://hackerone.com/reports/477) to HackerOne - 11 upvotes, $100
-458. [A password reset page does not properly validate the authenticity token at the server side.](https://hackerone.com/reports/742) to HackerOne - 11 upvotes, $100
-459. [All Active user sessions should be deleted when user change his password!](https://hackerone.com/reports/9950) to HackerOne - 11 upvotes, $100
-460. [RTL override symbol not stripped from file names](https://hackerone.com/reports/298) to HackerOne - 11 upvotes, $0
-461. [Privilege escalation..., or not?!](https://hackerone.com/reports/345) to HackerOne - 11 upvotes, $0
-462. [Verbose PHP error messages exposed on a blog article](https://hackerone.com/reports/439174) to HackerOne - 11 upvotes, $0
-463. [CSP Bypass: Click handler for links with data-method="post" can cause authenticity_token to be sent off domain](https://hackerone.com/reports/47472) to HackerOne - 10 upvotes, $2000
-464. [New hacktivity view discloses report IDs of non-public reports](https://hackerone.com/reports/127620) to HackerOne - 10 upvotes, $500
-465. [Session Hijacking attack (Different Scenario)](https://hackerone.com/reports/19640) to HackerOne - 10 upvotes, $0
-466. [CSV Injection via the CSV export feature](https://hackerone.com/reports/111192) to HackerOne - 10 upvotes, $0
-467. [Reflected File Download](https://hackerone.com/reports/39658) to HackerOne - 10 upvotes, $0
-468. [LinkedIN URL should be HTTPS](https://hackerone.com/reports/1093) to HackerOne - 10 upvotes, $0
-469. [Reward Money Leakage](https://hackerone.com/reports/149435) to HackerOne - 10 upvotes, $0
-470. [Missing Password Confirmation at a Critical Function (Payout Method)](https://hackerone.com/reports/303299) to HackerOne - 10 upvotes, $0
-471. [While adding a payment method - Notification email not sent to newly added email ID as well as there is no verification for new email id (Paypal)](https://hackerone.com/reports/307424) to HackerOne - 10 upvotes, $0
-472. [Limited CSRF bypass.](https://hackerone.com/reports/99708) to HackerOne - 9 upvotes, $500
-473. [Change Any username and profile link in hackerone](https://hackerone.com/reports/25281) to HackerOne - 9 upvotes, $100
-474. ["early preview" programs disclosure](https://hackerone.com/reports/29185) to HackerOne - 9 upvotes, $0
-475. [Anti-MIME-Sniffing header X-Content-Type-Options header has not been set.](https://hackerone.com/reports/9479) to HackerOne - 9 upvotes, $0
-476. [Private program activity timeline information disclosure](https://hackerone.com/reports/116029) to HackerOne - 9 upvotes, $0
-477. [Reputation Manipulation (Theoretical)](https://hackerone.com/reports/132057) to HackerOne - 9 upvotes, $0
-478. [Reflected Filename Download](https://hackerone.com/reports/54034) to HackerOne - 9 upvotes, $0
-479. [Disclosure of external users invited to a specific report](https://hackerone.com/reports/157699) to HackerOne - 9 upvotes, $0
-480. [Information disclosure via policy update notifications after removal from program](https://hackerone.com/reports/177484) to HackerOne - 9 upvotes, $0
-481. [Search query text, including from potentially undisclosed reports, sent to Google Analytics on Inbox query page](https://hackerone.com/reports/280770) to HackerOne - 9 upvotes, $0
-482. [GraphQL sessions aren't immediately invalidated when user password is changed](https://hackerone.com/reports/283847) to HackerOne - 9 upvotes, $0
-483. [External programs revealing info](https://hackerone.com/reports/124929) to HackerOne - 8 upvotes, $1500
-484. [Redirect while opening links in new tabs](https://hackerone.com/reports/23386) to HackerOne - 8 upvotes, $500
-485. [Insecure Direct Object Reference vulnerability](https://hackerone.com/reports/46397) to HackerOne - 8 upvotes, $500
-486. [Weird Bug - Ability to see partial of other user's notification](https://hackerone.com/reports/2584) to HackerOne - 8 upvotes, $0
-487. [Adding an user email address to the list before confirming.](https://hackerone.com/reports/3923) to HackerOne - 8 upvotes, $0
-488. [Email changing](https://hackerone.com/reports/18846) to HackerOne - 8 upvotes, $0
-489. [Ability to see common response titles of other teams (limited)](https://hackerone.com/reports/31383) to HackerOne - 8 upvotes, $0
-490. [Restrict any user from logging into his account.](https://hackerone.com/reports/48416) to HackerOne - 8 upvotes, $0
-491. [Logic Issue with Reputation: Boost Reputation Points](https://hackerone.com/reports/36211) to HackerOne - 8 upvotes, $0
-492. [javascript: and mailto: links are allowed on users' profiles](https://hackerone.com/reports/4184) to HackerOne - 8 upvotes, $0
-493. [Autocomplete enabled in Paypal preferences](https://hackerone.com/reports/842) to HackerOne - 8 upvotes, $0
-494. [Report title autocompletion](https://hackerone.com/reports/263) to HackerOne - 8 upvotes, $0
-495. [External links should use rel="noopener" or use the redirect service](https://hackerone.com/reports/124620) to HackerOne - 8 upvotes, $0
-496. [Increase number of bugs by sending duplicate of your own valid report](https://hackerone.com/reports/116951) to HackerOne - 8 upvotes, $0
-497. [Private Program all members disclosed ](https://hackerone.com/reports/283309) to HackerOne - 8 upvotes, $0
-498. [Leakage badges on disabled user](https://hackerone.com/reports/325594) to HackerOne - 8 upvotes, $0
-499. [Information leakage - Private reports cached by Google ](https://hackerone.com/reports/80118) to HackerOne - 8 upvotes, $0
-500. [Information disclosure](https://hackerone.com/reports/350432) to HackerOne - 8 upvotes, $0
-501. [Accessing title of the report of which you are marked as duplicate](https://hackerone.com/reports/75556) to HackerOne - 7 upvotes, $500
-502. [Team Member███ associated with a Custom Group Created with 'Program Managment' only permissions can Comments on Bug Reports ](https://hackerone.com/reports/106084) to HackerOne - 7 upvotes, $500
-503. ["learn more here", reward email - domain expired.](https://hackerone.com/reports/52532) to HackerOne - 7 upvotes, $0
-504. [In markdown, parsing things like @danlec and #46072 after links is unsafe](https://hackerone.com/reports/46312) to HackerOne - 7 upvotes, $0
-505. [Send AJAX request to external domain](https://hackerone.com/reports/97191) to HackerOne - 7 upvotes, $0
-506. [Team Member(s) associated with a  Group have Read-only permission (Post internal comments) can post comment to all the participants ](https://hackerone.com/reports/107336) to HackerOne - 7 upvotes, $0
-507. [Null byte injection ](https://hackerone.com/reports/116189) to HackerOne - 7 upvotes, $0
-508. [Deleted name still present via mouseover functionality for user accounts](https://hackerone.com/reports/127914) to HackerOne - 7 upvotes, $0
-509. [Accepting Invalid characters on email address](https://hackerone.com/reports/3991) to HackerOne - 7 upvotes, $0
-510. [Open redirect deceive in hackerone.com via another open redirect link.](https://hackerone.com/reports/296706) to HackerOne - 7 upvotes, $0
-511. [Ajouter le même utilisateur que celui déjà inscrit dans les équipes](https://hackerone.com/reports/378209) to HackerOne - 7 upvotes, $0
-512. [Mismatch between frontend and backend validation via `ban_researcher` leads to H1 support and hackers email spam](https://hackerone.com/reports/808755) to HackerOne - 7 upvotes, $0
-513. [Redirect FILTER bypass in report/comment](https://hackerone.com/reports/28865) to HackerOne - 6 upvotes, $500
-514. [Multiple issues with Markdown and URL parsing](https://hackerone.com/reports/113070) to HackerOne - 6 upvotes, $500
-515. [creating titleless and non-closable bugs ](https://hackerone.com/reports/6350) to HackerOne - 6 upvotes, $0
-516. [Securing sensitive pages from SearchBots](https://hackerone.com/reports/3986) to HackerOne - 6 upvotes, $0
-517. [Flooding mailbox of user](https://hackerone.com/reports/10109) to HackerOne - 6 upvotes, $0
-518. [harvesting attack on user registration](https://hackerone.com/reports/2193) to HackerOne - 6 upvotes, $0
-519. [Team member invitations to sandboxed teams are not invalidated consistently (v2)](https://hackerone.com/reports/48422) to HackerOne - 6 upvotes, $0
-520. [Auto Approval of Invitation to join Team as a Team member](https://hackerone.com/reports/49566) to HackerOne - 6 upvotes, $0
-521. [Open-redirect on hackerone.com](https://hackerone.com/reports/57163) to HackerOne - 6 upvotes, $0
-522. [Enumeration/Guess of Private (Invited) Programs](https://hackerone.com/reports/32990) to HackerOne - 6 upvotes, $0
-523. [Making any Report Failed to load](https://hackerone.com/reports/59369) to HackerOne - 6 upvotes, $0
-524. [SPF whitelist of mandrill leads to email forgery](https://hackerone.com/reports/56742) to HackerOne - 6 upvotes, $0
-525. [Reopen Disable Accounts/ Hidden Access After Disable](https://hackerone.com/reports/59659) to HackerOne - 6 upvotes, $0
-526. [Markdown code block sequence makes report unreadable](https://hackerone.com/reports/46952) to HackerOne - 6 upvotes, $0
-527. [Invitation is not properly cancelled while inviting to bug reports.](https://hackerone.com/reports/66151) to HackerOne - 6 upvotes, $0
-528. [Logical Issue (Boosting Reputation points)](https://hackerone.com/reports/60429) to HackerOne - 6 upvotes, $0
-529. [Cross-domain AJAX request](https://hackerone.com/reports/97948) to HackerOne - 6 upvotes, $0
-530. [profile cover can also load external URL's ](https://hackerone.com/reports/99687) to HackerOne - 6 upvotes, $0
-531. [Private Program Disclosure in /:handle/reports/draft.json endpoint](https://hackerone.com/reports/116032) to HackerOne - 6 upvotes, $0
-532. [Denial of Service any Report](https://hackerone.com/reports/118663) to HackerOne - 6 upvotes, $0
-533. [Websites opened from reports can change url of report page](https://hackerone.com/reports/124889) to HackerOne - 6 upvotes, $0
-534. [Signals get affected once reports closed as self ](https://hackerone.com/reports/108928) to HackerOne - 6 upvotes, $0
-535. [New hacktivity view discloses report IDs of non-public reports](https://hackerone.com/reports/127235) to HackerOne - 6 upvotes, $0
-536. [DOS Report  FILE html inside \<code\> in markdown](https://hackerone.com/reports/127827) to HackerOne - 6 upvotes, $0
-537. [Partial disclosure of undisclosed programs through \<meta\> tags](https://hackerone.com/reports/302620) to HackerOne - 6 upvotes, $0
-538. [CSV injection in the credentials export](https://hackerone.com/reports/1131887) to HackerOne - 6 upvotes, $0
-539. [Team member invitations to sandboxed teams are not invalidated consistently](https://hackerone.com/reports/46429) to HackerOne - 5 upvotes, $500
-540. [Issue with password change](https://hackerone.com/reports/38343) to HackerOne - 5 upvotes, $500
-541. [Issue with remember_user_token](https://hackerone.com/reports/7931) to HackerOne - 5 upvotes, $150
-542. [Improper filtering of classes used in codeblocks in Markdown](https://hackerone.com/reports/12815) to HackerOne - 5 upvotes, $0
-543. [No option to logout concurrent sessions](https://hackerone.com/reports/20122) to HackerOne - 5 upvotes, $0
-544. [Improper way of validating a program](https://hackerone.com/reports/44888) to HackerOne - 5 upvotes, $0
-545. [HTTPS is not enforced for objects stored by HackerOne on Amazon S3](https://hackerone.com/reports/43280) to HackerOne - 5 upvotes, $0
-546. [Substantially weakened authenticity verification when using 'Remember me for a week'](https://hackerone.com/reports/49357) to HackerOne - 5 upvotes, $0
-547. [Missing spf flags for hackerone.com](https://hackerone.com/reports/57736) to HackerOne - 5 upvotes, $0
-548. [Homograph attack](https://hackerone.com/reports/58612) to HackerOne - 5 upvotes, $0
-549. [Homograph Attack](https://hackerone.com/reports/59372) to HackerOne - 5 upvotes, $0
-550. [Content Spoofing - External Link Warning Page](https://hackerone.com/reports/60402) to HackerOne - 5 upvotes, $0
-551. [Potential denial of service in hackerone.com/\<program\>/reward_settings](https://hackerone.com/reports/63865) to HackerOne - 5 upvotes, $0
-552. [mailto: link injection on https://hackerone.com/directory](https://hackerone.com/reports/66262) to HackerOne - 5 upvotes, $0
-553. [Email Notification should be get while changing Paypal Email](https://hackerone.com/reports/62827) to HackerOne - 5 upvotes, $0
-554. [Minor Bug: Public un-compiled CSS with original sass, versioning, source map, comments, etc.](https://hackerone.com/reports/90367) to HackerOne - 5 upvotes, $0
-555. [Minimum bounty of a private program is visible for users that were removed from the program](https://hackerone.com/reports/94336) to HackerOne - 5 upvotes, $0
-556. [attack in not an authorized user](https://hackerone.com/reports/111676) to HackerOne - 5 upvotes, $0
-557. [Private Program Disclosure in /:handle/settings/allow_report_submission.json endpoint](https://hackerone.com/reports/116798) to HackerOne - 5 upvotes, $0
-558. [Possible XSS](https://hackerone.com/reports/123278) to HackerOne - 5 upvotes, $0
-559. [Add text to the title of the page "Thanks"](https://hackerone.com/reports/44359) to HackerOne - 5 upvotes, $0
-560. [Spamming any user from Reset Password Function](https://hackerone.com/reports/12782) to HackerOne - 5 upvotes, $0
-561. [HackerOne Important Emails Notification are sent in clear-text](https://hackerone.com/reports/127175) to HackerOne - 5 upvotes, $0
-562. [URL Crashing browser. {Tested on firefox, Chrome and Safari}](https://hackerone.com/reports/39139) to HackerOne - 5 upvotes, $0
-563. [Information Disclosure which violate program privacy](https://hackerone.com/reports/313075) to HackerOne - 5 upvotes, $0
-564. [Edit Auto Response Messages](https://hackerone.com/reports/123027) to HackerOne - 4 upvotes, $1000
-565. [Logic error with notifications: user that has left team continues to receive notifications and can not 'clean' this area on account](https://hackerone.com/reports/63729) to HackerOne - 4 upvotes, $500
-566. [Private Program and bounty details disclosed as part of JSON search response](https://hackerone.com/reports/80936) to HackerOne - 4 upvotes, $500
-567. [Mediation link can be accepted by other users](https://hackerone.com/reports/123420) to HackerOne - 4 upvotes, $500
-568. [Denial of Service](https://hackerone.com/reports/17785) to HackerOne - 4 upvotes, $100
-569. [Criptographic Issue: Strisct Transport Security with not good max age..(TOO SHORT!)](https://hackerone.com/reports/3709) to HackerOne - 4 upvotes, $0
-570. [Arbitrary file uploads to Amazon WS.](https://hackerone.com/reports/7929) to HackerOne - 4 upvotes, $0
-571. [Cache leads to Privacy leaks](https://hackerone.com/reports/17105) to HackerOne - 4 upvotes, $0
-572. [Account Hijacking (Only rare case scenario)](https://hackerone.com/reports/21083) to HackerOne - 4 upvotes, $0
-573. [Window Opener Property Bug](https://hackerone.com/reports/27987) to HackerOne - 4 upvotes, $0
-574. [Breaking Bugs as team member](https://hackerone.com/reports/38232) to HackerOne - 4 upvotes, $0
-575. [Reflected File Download attack allows attacker to 'upload' executables to hackerone.com domain](https://hackerone.com/reports/50658) to HackerOne - 4 upvotes, $0
-576. [Marking notifications as read CSRF bug](https://hackerone.com/reports/5946) to HackerOne - 4 upvotes, $0
-577. [(lack of) smtp transport layer security](https://hackerone.com/reports/6547) to HackerOne - 4 upvotes, $0
-578. [Number of invited researchers disclosed as part of JSON search response](https://hackerone.com/reports/80597) to HackerOne - 4 upvotes, $0
-579. [Content spoofing on invitations page ](https://hackerone.com/reports/92607) to HackerOne - 4 upvotes, $0
-580. [HackerOne Private Programs users disclosure and de-anonymous-ize](https://hackerone.com/reports/92716) to HackerOne - 4 upvotes, $0
-581. [Sending emails (via HackerOne) impersonating other users](https://hackerone.com/reports/123743) to HackerOne - 4 upvotes, $0
-582. [Email Address Leak](https://hackerone.com/reports/123170) to HackerOne - 4 upvotes, $0
-583. [Disclosure of private programs that have an "external" page on HackerOne](https://hackerone.com/reports/124611) to HackerOne - 4 upvotes, $0
-584. [Putting link inside link in markdown](https://hackerone.com/reports/115205) to HackerOne - 4 upvotes, $0
-585. [Distinguish EP+Private vs Private programs in HackerOne](https://hackerone.com/reports/118965) to HackerOne - 4 upvotes, $0
-586. [Content Spoofing via reports](https://hackerone.com/reports/32137) to HackerOne - 4 upvotes, $0
-587. [Issue with password change in Disabled Account](https://hackerone.com/reports/279914) to HackerOne - 4 upvotes, $0
-588. [Reputation gain split by company can be used to track the existence of otherwise undisclosed reports](https://hackerone.com/reports/311449) to HackerOne - 4 upvotes, $0
-589. [User with Read-Only permissions can request/approve public disclosure](https://hackerone.com/reports/109483) to HackerOne - 3 upvotes, $500
-590. [User with Read-Only permissions can edit the Internal comment Activities on Bug Reports After Revoke the team access permissions](https://hackerone.com/reports/119221) to HackerOne - 3 upvotes, $500
-591. [Internal bounty and swag details disclosed as part of JSON response](https://hackerone.com/reports/81083) to HackerOne - 3 upvotes, $500
-592. [Potential denial of service in hackerone.com/teams/new](https://hackerone.com/reports/13748) to HackerOne - 3 upvotes, $0
-593. [Fake URL + Additional vectors for homograph attack](https://hackerone.com/reports/59469) to HackerOne - 3 upvotes, $0
-594. [External URL page bypass](https://hackerone.com/reports/63158) to HackerOne - 3 upvotes, $0
-595. [Weak HSTS age in support hackerone site](https://hackerone.com/reports/86067) to HackerOne - 3 upvotes, $0
-596. [Hackerone impersonation](https://hackerone.com/reports/97377) to HackerOne - 3 upvotes, $0
-597. [Abusing HOF rankings in limited circumstances](https://hackerone.com/reports/118684) to HackerOne - 3 upvotes, $0
-598. [CSV Injection via the CSV export feature](https://hackerone.com/reports/124223) to HackerOne - 3 upvotes, $0
-599. [SECURITY: Referencing  previous Reports attachment_IDs on new Reports via Draft_Sync DELETES Attachments](https://hackerone.com/reports/123615) to HackerOne - 3 upvotes, $0
-600. [Redirection Page throwing error instead of redirecting to site](https://hackerone.com/reports/67929) to HackerOne - 3 upvotes, $0
-601. [Reverse Tabnabbing Vulnerability in Outgoing Links](https://hackerone.com/reports/284143) to HackerOne - 3 upvotes, $0
-602. [User with Read-Only permissions can manually public disclosure the report ](https://hackerone.com/reports/118718) to HackerOne - 2 upvotes, $500
-603. [Notification of previous signed out user leakage.](https://hackerone.com/reports/26395) to HackerOne - 2 upvotes, $0
-604. [Requesting unknown file type returns Ruby object w/ address](https://hackerone.com/reports/109420) to HackerOne - 2 upvotes, $0
-605. [User with Read-Only permissions can edit the SwagAwarded Activities on Bug Reports](https://hackerone.com/reports/118731) to HackerOne - 2 upvotes, $0
-606. [Denial of service in report view.](https://hackerone.com/reports/140720) to HackerOne - 2 upvotes, $0
-607. [Pending member invitations are not revoked on program name change](https://hackerone.com/reports/275293) to HackerOne - 2 upvotes, $0
+313. [SSRF Protection Bypass via IPv4-Compatible IPv6 Addresses in private_address_check](https://hackerone.com/reports/4133874) to HackerOne - 31 upvotes, $200
+314. [Improper Authentication - 2FA OTP Reusable](https://hackerone.com/reports/2529780) to HackerOne - 31 upvotes, $0
+315. [Non-secure requests are not automatically upgraded to HTTPS](https://hackerone.com/reports/158186) to HackerOne - 30 upvotes, $0
+316. [Blind SSRF in "Integrations" by abusing a bug in Ruby's native resolver.](https://hackerone.com/reports/287245) to HackerOne - 30 upvotes, $0
+317. [CSRF at [Apply to this program] that lead to submit your request automatic with out any validations](https://hackerone.com/reports/334253) to HackerOne - 30 upvotes, $0
+318. [A small set of users were assigned someone else's payout preference](https://hackerone.com/reports/498845) to HackerOne - 30 upvotes, $0
+319. [HackerOne Pentesters can access any structured scope object through GraphQL node interface](https://hackerone.com/reports/781150) to HackerOne - 30 upvotes, $0
+320. [Read-only team members can read all properties of webhooks](https://hackerone.com/reports/818848) to HackerOne - 30 upvotes, $0
+321. [A team member of the program with Report rights can ban the Admin](https://hackerone.com/reports/816143) to HackerOne - 30 upvotes, $0
+322. [Information disclosure - Feedback is accessible on Public profile even after 'disallowed' at https://hackerone.com/settings/feedback](https://hackerone.com/reports/1264725) to HackerOne - 30 upvotes, $0
+323. [Submitting report through Embedded Submission form gives user indefinite access to a profile](https://hackerone.com/reports/463828) to HackerOne - 29 upvotes, $500
+324. [Dangling cloud instance at vpn.inverselink.com](https://hackerone.com/reports/1112679) to HackerOne - 29 upvotes, $500
+325. [Information leakage via CSV when content is valid JavaScript](https://hackerone.com/reports/207266) to HackerOne - 29 upvotes, $0
+326. [Program profile metrics endpoint contains mean time to triage, even when turned off](https://hackerone.com/reports/289568) to HackerOne - 29 upvotes, $0
+327. [Disclosure of h1 challenges name through the calendar](https://hackerone.com/reports/488643) to HackerOne - 29 upvotes, $0
+328. [Editing Pentest Summary Report Answers After Submitting Them](https://hackerone.com/reports/1139528) to HackerOne - 29 upvotes, $0
+329. [Hacker can bypass minimum bounty amount restrictions in "invitation preferences" setting via UpdateInvitationPreferencesMutation GraphQL operation](https://hackerone.com/reports/981036) to HackerOne - 29 upvotes, $0
+330. [Attachment references in markdown don't warn before downloading ](https://hackerone.com/reports/1386277) to HackerOne - 29 upvotes, $0
+331. [Ability to escape database transaction through SQL injection, leading to arbitrary code execution](https://hackerone.com/reports/1663299) to HackerOne - 29 upvotes, $0
+332. [Private invitation links/tokens leak to third-party analytics site](https://hackerone.com/reports/1491127) to HackerOne - 28 upvotes, $500
+333. [Can read features from any user](https://hackerone.com/reports/316810) to HackerOne - 28 upvotes, $250
+334. [Email spoofing ](https://hackerone.com/reports/575) to HackerOne - 28 upvotes, $0
+335. [Interstitial redirect bypass / open redirect in https://hackerone.com/zendesk_session](https://hackerone.com/reports/111968) to HackerOne - 28 upvotes, $0
+336. [2FA Bypass via Leaked Cookies](https://hackerone.com/reports/2479622) to HackerOne - 28 upvotes, $0
+337. [Session Not Expire / 2FA Bypass](https://hackerone.com/reports/2469706) to HackerOne - 28 upvotes, $0
+338. [Program profile_metrics.json contains time to triage for deptofdefense even it's turned off](https://hackerone.com/reports/318399) to HackerOne - 27 upvotes, $250
+339. [Switching the user to the attacker's account](https://hackerone.com/reports/727) to HackerOne - 27 upvotes, $150
+340. [Report redaction doesn't apply to report title update activities](https://hackerone.com/reports/196358) to HackerOne - 27 upvotes, $0
+341. [Able To Check The Exact Bounty Balance of any Bug Bounty Program](https://hackerone.com/reports/293593) to HackerOne - 27 upvotes, $0
+342. [A user can request a report to be retested even though the program has not been verified by HackerOne](https://hackerone.com/reports/448078) to HackerOne - 27 upvotes, $0
+343. [SAML Response Reuse on hackerone.com/users/saml/auth](https://hackerone.com/reports/888930) to HackerOne - 26 upvotes, $0
+344. [Lack of input sanitization in Marketo form leads to execution of HTML in lead emails](https://hackerone.com/reports/220009) to HackerOne - 25 upvotes, $500
+345. [resolved bugs in a program are public despite the program settings](https://hackerone.com/reports/270993) to HackerOne - 25 upvotes, $0
+346. [Unicorn worker pool exhaustion by continuously updating payout preferences](https://hackerone.com/reports/317543) to HackerOne - 25 upvotes, $0
+347. [Information Disclosure when /invitations/\<token\>.json is not yet accepted](https://hackerone.com/reports/290930) to HackerOne - 25 upvotes, $0
+348. [Stored Cross-Site Scripting vulnerability in example Custom Digital Agreement](https://hackerone.com/reports/983077) to HackerOne - 25 upvotes, $0
+349. [2fa can't be activated on app.pullrequest.com](https://hackerone.com/reports/2463069) to HackerOne - 25 upvotes, $0
+350. [Transitioning a Private Program to Public Does Not Clear Previously Private Updates to Hackers](https://hackerone.com/reports/210190) to HackerOne - 24 upvotes, $500
+351. [Information disclosure (reset password token) and changing the user's password](https://hackerone.com/reports/738) to HackerOne - 24 upvotes, $100
+352. [Improper session management](https://hackerone.com/reports/737) to HackerOne - 24 upvotes, $100
+353. [CSRF login](https://hackerone.com/reports/547) to HackerOne - 24 upvotes, $0
+354. [Hackerone Email Addresses Enumeration](https://hackerone.com/reports/2429) to HackerOne - 24 upvotes, $0
+355. [Ability to enumerate private programs using SAML](https://hackerone.com/reports/167828) to HackerOne - 24 upvotes, $0
+356. [User object in GraphQL exposes number of trial reports for External Programs that also have a Private Program](https://hackerone.com/reports/350964) to HackerOne - 24 upvotes, $0
+357. [report id is exposed for undisclosed reports in Hacktivity](https://hackerone.com/reports/493484) to HackerOne - 24 upvotes, $0
+358. [Disabled account can still use GraphQL endpoint](https://hackerone.com/reports/608656) to HackerOne - 24 upvotes, $0
+359. [Improperly validated fields allows injection of arbitrary HTML via spoofed React objects](https://hackerone.com/reports/49652) to HackerOne - 23 upvotes, $5000
+360. [People who interviewed for HackerOne security analyst position can be enumerated and their personal email address may be exposed](https://hackerone.com/reports/353310) to HackerOne - 23 upvotes, $500
+361. [Hacker can request mediation for published reports](https://hackerone.com/reports/412988) to HackerOne - 23 upvotes, $500
+362. [Tab nabbing in Hackerone inbox.](https://hackerone.com/reports/1145563) to HackerOne - 23 upvotes, $500
+363. [Login page password-guessing attack](https://hackerone.com/reports/110) to HackerOne - 23 upvotes, $0
+364. [Know undisclosed Bounty Amount when Bounty Statistics are enabled.](https://hackerone.com/reports/148050) to HackerOne - 23 upvotes, $0
+365. [HackerOne is still prone to Internet Explorer UXSS](https://hackerone.com/reports/108056) to HackerOne - 23 upvotes, $0
+366. [Self DOM-Based XSS in www.hackerone.com](https://hackerone.com/reports/406587) to HackerOne - 23 upvotes, $0
+367. [Mishandling of hackerone clear background checks resulting in disclosure of other hacker's information](https://hackerone.com/reports/1240162) to HackerOne - 23 upvotes, $0
+368. [Session not expired on logout](https://hackerone.com/reports/353) to HackerOne - 22 upvotes, $100
+369. [Introspection query leaks sensitive graphql system information.](https://hackerone.com/reports/291531) to HackerOne - 22 upvotes, $0
+370. [program_analytics_benchmarks query shows information not visible in public](https://hackerone.com/reports/826176) to HackerOne - 22 upvotes, $0
+371. [Rounding errors on rewarding a bounty leads to bypassing the 20% H1 commission fee](https://hackerone.com/reports/808975) to HackerOne - 22 upvotes, $0
+372. [2FA requirement bypass when claiming bounty ](https://hackerone.com/reports/2528919) to HackerOne - 22 upvotes, $0
+373. [Vulnerability with the way \ escaped characters in \<http://danlec.com\> style links are rendered](https://hackerone.com/reports/46072) to HackerOne - 21 upvotes, $5000
+374. [HTML injection can lead to data theft](https://hackerone.com/reports/110578) to HackerOne - 21 upvotes, $500
+375. [Notifications sent due to "Transfer report" functionality may be sent to users who are no longer authorized to see the report](https://hackerone.com/reports/442843) to HackerOne - 21 upvotes, $500
+376. [CRLF injection in info.hacker.one](https://hackerone.com/reports/217058) to HackerOne - 21 upvotes, $0
+377. [Session  hijacking attack](https://hackerone.com/reports/163381) to HackerOne - 21 upvotes, $0
+378. [Used email confirmation link reveals the email address which is tied to it](https://hackerone.com/reports/1128358) to HackerOne - 21 upvotes, $0
+379. [HTML injection that may lead to XSS on HackerOne.com through H1 Triage Wizard Chrome Extension](https://hackerone.com/reports/1874260) to HackerOne - 21 upvotes, $0
+380. [Users querying dim_hacker_reports table through Analytics API can determine data from dim_reports table using WHERE or HAVING query](https://hackerone.com/reports/1824342) to HackerOne - 21 upvotes, $0
+381. [Enumeration of users](https://hackerone.com/reports/761) to HackerOne - 20 upvotes, $0
+382. [Able to create basic user account via Google login on HackerOne Drupal CMS](https://hackerone.com/reports/208407) to HackerOne - 20 upvotes, $0
+383. [Missing Certificate Authority Authorization rule](https://hackerone.com/reports/129992) to HackerOne - 20 upvotes, $0
+384. [Additional bypass allows SSRF for internal netblocks](https://hackerone.com/reports/288950) to HackerOne - 20 upvotes, $0
+385. [Homograph attack in escalate report](https://hackerone.com/reports/143975) to HackerOne - 20 upvotes, $0
+386. [Graphql: Sorting the reports by jira_status field resulted to different value](https://hackerone.com/reports/955286) to HackerOne - 20 upvotes, $0
+387. [DNS Misconfiguration](https://hackerone.com/reports/1509) to HackerOne - 19 upvotes, $0
+388. [Limited Open redirection using SSO-SAML](https://hackerone.com/reports/178345) to HackerOne - 19 upvotes, $0
+389. [Insecure SHA1withRSA in b5s.hackerone-ext-content.com and a4l.hackerone-ext-content.com](https://hackerone.com/reports/225754) to HackerOne - 19 upvotes, $0
+390. [Corrupted Authorization header can cause logs not to be ingested properly in ████████](https://hackerone.com/reports/447488) to HackerOne - 19 upvotes, $0
+391. [CSRF allows to test email forwarding](https://hackerone.com/reports/1131473) to HackerOne - 19 upvotes, $0
+392. [TOTP Authenticator implementation Accepts Expired Codes](https://hackerone.com/reports/2588810) to HackerOne - 19 upvotes, $0
+393. [PNG compression DoS](https://hackerone.com/reports/454) to HackerOne - 18 upvotes, $500
+394. [Invalid Phabricator API token revealed through error message when escalating a report](https://hackerone.com/reports/335123) to HackerOne - 18 upvotes, $500
+395. [Names not completely redacted despite "Redact the names of the involved users" is selected](https://hackerone.com/reports/2122644) to HackerOne - 18 upvotes, $500
+396. [HTTP header injection in info.hackerone.com allows setting cookies for hackerone.com](https://hackerone.com/reports/97292) to HackerOne - 18 upvotes, $0
+397. [Know whether private program for company exist or not](https://hackerone.com/reports/105887) to HackerOne - 18 upvotes, $0
+398. [Unintended HTML inclusion as a result of https://hackerone.com/reports/110578](https://hackerone.com/reports/112935) to HackerOne - 18 upvotes, $0
+399. [Possible CSRF during joining report as participant ](https://hackerone.com/reports/148517) to HackerOne - 18 upvotes, $0
+400. [Exposing hackerone users personally identifiable information by abusing sandbox with swag reward enabled](https://hackerone.com/reports/357576) to HackerOne - 18 upvotes, $0
+401. [Lack of length validation on user address attribute](https://hackerone.com/reports/161947) to HackerOne - 18 upvotes, $0
+402. [Attacker may be able to bounce enough emails which suspend HackerOne's SES service and cause a DoS of HackerOne's email service](https://hackerone.com/reports/823915) to HackerOne - 18 upvotes, $0
+403. [Race condition allows to send multiple times feedback for the hacker](https://hackerone.com/reports/1132171) to HackerOne - 18 upvotes, $0
+404. [File Name Enumeration ](https://hackerone.com/reports/33935) to HackerOne - 17 upvotes, $0
+405. [Homograph attack](https://hackerone.com/reports/59375) to HackerOne - 17 upvotes, $0
+406. [Example HackerOne security@ forward domain is not registered](https://hackerone.com/reports/218705) to HackerOne - 17 upvotes, $0
+407. [www.hackerone.com website CSP "script-src" includes "unsafe-inline"](https://hackerone.com/reports/225833) to HackerOne - 17 upvotes, $0
+408. [Private partial disclosure of h1 infrastructure ](https://hackerone.com/reports/283361) to HackerOne - 17 upvotes, $0
+409. [Missing Certificate Authority Authorization rule](https://hackerone.com/reports/410245) to HackerOne - 17 upvotes, $0
+410. [Previous attachments can be referenced when creating a new report](https://hackerone.com/reports/129773) to HackerOne - 17 upvotes, $0
+411. [Markdown parsing issue enables insertion of malicious tags and event handlers](https://hackerone.com/reports/46916) to HackerOne - 16 upvotes, $5000
+412. [Invited team member can disclosure slack channels](https://hackerone.com/reports/509574) to HackerOne - 16 upvotes, $500
+413. [Password Reset Bug](https://hackerone.com/reports/8082) to HackerOne - 16 upvotes, $100
+414. [Account takeover](https://hackerone.com/reports/17512) to HackerOne - 16 upvotes, $0
+415. [Flawed account creation process allows registration of usernames corresponding to existing file names](https://hackerone.com/reports/275) to HackerOne - 16 upvotes, $0
+416. [Old titles are not hidden in reports with limited disclosure](https://hackerone.com/reports/144129) to HackerOne - 16 upvotes, $0
+417. [Ability to monitor reports' submission in real time](https://hackerone.com/reports/159890) to HackerOne - 16 upvotes, $0
+418. [Users contents on AWS  is cacheable ](https://hackerone.com/reports/163131) to HackerOne - 16 upvotes, $0
+419. [Submitted reports state logs leakage](https://hackerone.com/reports/306733) to HackerOne - 16 upvotes, $0
+420. [Improper data update process on UpdatePhabricatorIntegration mutation leads to leak of Phabricator Conduit API token.](https://hackerone.com/reports/1161141) to HackerOne - 16 upvotes, $0
+421. [PII data Leakage through hackerone reports ](https://hackerone.com/reports/1256371) to HackerOne - 16 upvotes, $0
+422. [Hackers can reveal the names of private programs that have an external link](https://hackerone.com/reports/1127455) to HackerOne - 16 upvotes, $0
+423. [Enumerating HackerOne Pentests](https://hackerone.com/reports/1139541) to HackerOne - 16 upvotes, $0
+424. [Pre-generation of 2FA secret/backup codes seems like an unnecessary risk](https://hackerone.com/reports/100509) to HackerOne - 15 upvotes, $1000
+425. [Session not invalidated after password reset](https://hackerone.com/reports/15785) to HackerOne - 15 upvotes, $0
+426. [Category- Broken Authentication and Session Management (leads to account compromise if some conditions are met)](https://hackerone.com/reports/17383) to HackerOne - 15 upvotes, $0
+427. [Logical issues with account settings](https://hackerone.com/reports/546) to HackerOne - 15 upvotes, $0
+428. [Inadequate access controls in "Vote" functionality???](https://hackerone.com/reports/137503) to HackerOne - 15 upvotes, $0
+429. [Able to remove the admin access of my program](https://hackerone.com/reports/141629) to HackerOne - 15 upvotes, $0
+430. [Report title and issue information prepopulated ](https://hackerone.com/reports/111868) to HackerOne - 15 upvotes, $0
+431. [Researcher gets email updates on a private program after he/she quits that program.](https://hackerone.com/reports/174449) to HackerOne - 15 upvotes, $0
+432. [Lack of cross-origin request blocking allows leaking of sensitive information on several endpoints](https://hackerone.com/reports/350739) to HackerOne - 15 upvotes, $0
+433. [CSV Injection at the CSV export feature](https://hackerone.com/reports/118582) to HackerOne - 15 upvotes, $0
+434. [Moving a report to a different program doesn't reassign the Custom Field Values](https://hackerone.com/reports/511779) to HackerOne - 15 upvotes, $0
+435. [Changes to data in a CVE request after draft via GraphQL query](https://hackerone.com/reports/813300) to HackerOne - 15 upvotes, $0
+436. [Control Characters Not Stripped From Username on Signup](https://hackerone.com/reports/3227) to HackerOne - 14 upvotes, $0
+437. [Session Management](https://hackerone.com/reports/288) to HackerOne - 14 upvotes, $0
+438. [Gain reputation by creating a duplicate of an existing report](https://hackerone.com/reports/35237) to HackerOne - 14 upvotes, $0
+439. [Race Conditions Exist When Accepting Invitations](https://hackerone.com/reports/119354) to HackerOne - 14 upvotes, $0
+440. [Obtain the username & the uid of the one doing the S3 sync on Hackerone](https://hackerone.com/reports/173175) to HackerOne - 14 upvotes, $0
+441. [Missing rate limit on critical user actions e.g. reset password, change email, disable account.](https://hackerone.com/reports/157750) to HackerOne - 14 upvotes, $0
+442. [Bypassing the External Link Warning](https://hackerone.com/reports/1139520) to HackerOne - 14 upvotes, $0
+443. [CSS leaks SCSS debug info](https://hackerone.com/reports/2221) to HackerOne - 13 upvotes, $0
+444. [CSV Injection with the CVS export feature](https://hackerone.com/reports/72785) to HackerOne - 13 upvotes, $0
+445. [Requesting Mediation possible on reports that are too old for mediation](https://hackerone.com/reports/159512) to HackerOne - 13 upvotes, $0
+446. [Hackers can Invite Collaborators Without 2FA on Programs Requiring 2FA](https://hackerone.com/reports/2575079) to HackerOne - 13 upvotes, $0
+447. [homograph attack. IDNs displayed in unicode in bug reports and on external link warning page](https://hackerone.com/reports/29491) to HackerOne - 12 upvotes, $500
+448. [Open redirect in "Language change".](https://hackerone.com/reports/52035) to HackerOne - 12 upvotes, $500
+449. [Improve signals in reputation](https://hackerone.com/reports/106305) to HackerOne - 12 upvotes, $0
+450. [Manipulate report timeline activity by using null byte.](https://hackerone.com/reports/133322) to HackerOne - 12 upvotes, $0
+451. [Unauthorized Team members viewing](https://hackerone.com/reports/123572) to HackerOne - 12 upvotes, $0
+452. [Possible CSRF during external programs](https://hackerone.com/reports/174470) to HackerOne - 12 upvotes, $0
+453. [javascript: and mailto: links are allowed in JIRA integration settings](https://hackerone.com/reports/209917) to HackerOne - 12 upvotes, $0
+454. [GitHub users outside of HackerOne organization can create and update Wiki pages of certain public HackerOne repositories](https://hackerone.com/reports/459634) to HackerOne - 12 upvotes, $0
+455. [Temporary banned user (from platform) is able to make submissions via embedded submission forms](https://hackerone.com/reports/1133536) to HackerOne - 12 upvotes, $0
+456. [CSRF possible when SOP Bypass/UXSS is available ](https://hackerone.com/reports/103787) to HackerOne - 11 upvotes, $2500
+457. [No email verification on username change](https://hackerone.com/reports/29331) to HackerOne - 11 upvotes, $500
+458. [Flawed account creation process allows registration of usernames corresponding to existing file names](https://hackerone.com/reports/477) to HackerOne - 11 upvotes, $100
+459. [A password reset page does not properly validate the authenticity token at the server side.](https://hackerone.com/reports/742) to HackerOne - 11 upvotes, $100
+460. [All Active user sessions should be deleted when user change his password!](https://hackerone.com/reports/9950) to HackerOne - 11 upvotes, $100
+461. [RTL override symbol not stripped from file names](https://hackerone.com/reports/298) to HackerOne - 11 upvotes, $0
+462. [Privilege escalation..., or not?!](https://hackerone.com/reports/345) to HackerOne - 11 upvotes, $0
+463. [Verbose PHP error messages exposed on a blog article](https://hackerone.com/reports/439174) to HackerOne - 11 upvotes, $0
+464. [CSP Bypass: Click handler for links with data-method="post" can cause authenticity_token to be sent off domain](https://hackerone.com/reports/47472) to HackerOne - 10 upvotes, $2000
+465. [New hacktivity view discloses report IDs of non-public reports](https://hackerone.com/reports/127620) to HackerOne - 10 upvotes, $500
+466. [Session Hijacking attack (Different Scenario)](https://hackerone.com/reports/19640) to HackerOne - 10 upvotes, $0
+467. [CSV Injection via the CSV export feature](https://hackerone.com/reports/111192) to HackerOne - 10 upvotes, $0
+468. [Reflected File Download](https://hackerone.com/reports/39658) to HackerOne - 10 upvotes, $0
+469. [LinkedIN URL should be HTTPS](https://hackerone.com/reports/1093) to HackerOne - 10 upvotes, $0
+470. [Reward Money Leakage](https://hackerone.com/reports/149435) to HackerOne - 10 upvotes, $0
+471. [Missing Password Confirmation at a Critical Function (Payout Method)](https://hackerone.com/reports/303299) to HackerOne - 10 upvotes, $0
+472. [While adding a payment method - Notification email not sent to newly added email ID as well as there is no verification for new email id (Paypal)](https://hackerone.com/reports/307424) to HackerOne - 10 upvotes, $0
+473. [Limited CSRF bypass.](https://hackerone.com/reports/99708) to HackerOne - 9 upvotes, $500
+474. [Change Any username and profile link in hackerone](https://hackerone.com/reports/25281) to HackerOne - 9 upvotes, $100
+475. ["early preview" programs disclosure](https://hackerone.com/reports/29185) to HackerOne - 9 upvotes, $0
+476. [Anti-MIME-Sniffing header X-Content-Type-Options header has not been set.](https://hackerone.com/reports/9479) to HackerOne - 9 upvotes, $0
+477. [Private program activity timeline information disclosure](https://hackerone.com/reports/116029) to HackerOne - 9 upvotes, $0
+478. [Reputation Manipulation (Theoretical)](https://hackerone.com/reports/132057) to HackerOne - 9 upvotes, $0
+479. [Reflected Filename Download](https://hackerone.com/reports/54034) to HackerOne - 9 upvotes, $0
+480. [Disclosure of external users invited to a specific report](https://hackerone.com/reports/157699) to HackerOne - 9 upvotes, $0
+481. [Information disclosure via policy update notifications after removal from program](https://hackerone.com/reports/177484) to HackerOne - 9 upvotes, $0
+482. [Search query text, including from potentially undisclosed reports, sent to Google Analytics on Inbox query page](https://hackerone.com/reports/280770) to HackerOne - 9 upvotes, $0
+483. [GraphQL sessions aren't immediately invalidated when user password is changed](https://hackerone.com/reports/283847) to HackerOne - 9 upvotes, $0
+484. [External programs revealing info](https://hackerone.com/reports/124929) to HackerOne - 8 upvotes, $1500
+485. [Redirect while opening links in new tabs](https://hackerone.com/reports/23386) to HackerOne - 8 upvotes, $500
+486. [Insecure Direct Object Reference vulnerability](https://hackerone.com/reports/46397) to HackerOne - 8 upvotes, $500
+487. [Weird Bug - Ability to see partial of other user's notification](https://hackerone.com/reports/2584) to HackerOne - 8 upvotes, $0
+488. [Adding an user email address to the list before confirming.](https://hackerone.com/reports/3923) to HackerOne - 8 upvotes, $0
+489. [Email changing](https://hackerone.com/reports/18846) to HackerOne - 8 upvotes, $0
+490. [Ability to see common response titles of other teams (limited)](https://hackerone.com/reports/31383) to HackerOne - 8 upvotes, $0
+491. [Restrict any user from logging into his account.](https://hackerone.com/reports/48416) to HackerOne - 8 upvotes, $0
+492. [Logic Issue with Reputation: Boost Reputation Points](https://hackerone.com/reports/36211) to HackerOne - 8 upvotes, $0
+493. [javascript: and mailto: links are allowed on users' profiles](https://hackerone.com/reports/4184) to HackerOne - 8 upvotes, $0
+494. [Autocomplete enabled in Paypal preferences](https://hackerone.com/reports/842) to HackerOne - 8 upvotes, $0
+495. [Report title autocompletion](https://hackerone.com/reports/263) to HackerOne - 8 upvotes, $0
+496. [External links should use rel="noopener" or use the redirect service](https://hackerone.com/reports/124620) to HackerOne - 8 upvotes, $0
+497. [Increase number of bugs by sending duplicate of your own valid report](https://hackerone.com/reports/116951) to HackerOne - 8 upvotes, $0
+498. [Private Program all members disclosed ](https://hackerone.com/reports/283309) to HackerOne - 8 upvotes, $0
+499. [Leakage badges on disabled user](https://hackerone.com/reports/325594) to HackerOne - 8 upvotes, $0
+500. [Information leakage - Private reports cached by Google ](https://hackerone.com/reports/80118) to HackerOne - 8 upvotes, $0
+501. [Information disclosure](https://hackerone.com/reports/350432) to HackerOne - 8 upvotes, $0
+502. [Accessing title of the report of which you are marked as duplicate](https://hackerone.com/reports/75556) to HackerOne - 7 upvotes, $500
+503. [Team Member███ associated with a Custom Group Created with 'Program Managment' only permissions can Comments on Bug Reports ](https://hackerone.com/reports/106084) to HackerOne - 7 upvotes, $500
+504. ["learn more here", reward email - domain expired.](https://hackerone.com/reports/52532) to HackerOne - 7 upvotes, $0
+505. [In markdown, parsing things like @danlec and #46072 after links is unsafe](https://hackerone.com/reports/46312) to HackerOne - 7 upvotes, $0
+506. [Send AJAX request to external domain](https://hackerone.com/reports/97191) to HackerOne - 7 upvotes, $0
+507. [Team Member(s) associated with a  Group have Read-only permission (Post internal comments) can post comment to all the participants ](https://hackerone.com/reports/107336) to HackerOne - 7 upvotes, $0
+508. [Null byte injection ](https://hackerone.com/reports/116189) to HackerOne - 7 upvotes, $0
+509. [Deleted name still present via mouseover functionality for user accounts](https://hackerone.com/reports/127914) to HackerOne - 7 upvotes, $0
+510. [Accepting Invalid characters on email address](https://hackerone.com/reports/3991) to HackerOne - 7 upvotes, $0
+511. [Open redirect deceive in hackerone.com via another open redirect link.](https://hackerone.com/reports/296706) to HackerOne - 7 upvotes, $0
+512. [Ajouter le même utilisateur que celui déjà inscrit dans les équipes](https://hackerone.com/reports/378209) to HackerOne - 7 upvotes, $0
+513. [Mismatch between frontend and backend validation via `ban_researcher` leads to H1 support and hackers email spam](https://hackerone.com/reports/808755) to HackerOne - 7 upvotes, $0
+514. [Redirect FILTER bypass in report/comment](https://hackerone.com/reports/28865) to HackerOne - 6 upvotes, $500
+515. [Multiple issues with Markdown and URL parsing](https://hackerone.com/reports/113070) to HackerOne - 6 upvotes, $500
+516. [creating titleless and non-closable bugs ](https://hackerone.com/reports/6350) to HackerOne - 6 upvotes, $0
+517. [Securing sensitive pages from SearchBots](https://hackerone.com/reports/3986) to HackerOne - 6 upvotes, $0
+518. [Flooding mailbox of user](https://hackerone.com/reports/10109) to HackerOne - 6 upvotes, $0
+519. [harvesting attack on user registration](https://hackerone.com/reports/2193) to HackerOne - 6 upvotes, $0
+520. [Team member invitations to sandboxed teams are not invalidated consistently (v2)](https://hackerone.com/reports/48422) to HackerOne - 6 upvotes, $0
+521. [Auto Approval of Invitation to join Team as a Team member](https://hackerone.com/reports/49566) to HackerOne - 6 upvotes, $0
+522. [Open-redirect on hackerone.com](https://hackerone.com/reports/57163) to HackerOne - 6 upvotes, $0
+523. [Enumeration/Guess of Private (Invited) Programs](https://hackerone.com/reports/32990) to HackerOne - 6 upvotes, $0
+524. [Making any Report Failed to load](https://hackerone.com/reports/59369) to HackerOne - 6 upvotes, $0
+525. [SPF whitelist of mandrill leads to email forgery](https://hackerone.com/reports/56742) to HackerOne - 6 upvotes, $0
+526. [Reopen Disable Accounts/ Hidden Access After Disable](https://hackerone.com/reports/59659) to HackerOne - 6 upvotes, $0
+527. [Markdown code block sequence makes report unreadable](https://hackerone.com/reports/46952) to HackerOne - 6 upvotes, $0
+528. [Invitation is not properly cancelled while inviting to bug reports.](https://hackerone.com/reports/66151) to HackerOne - 6 upvotes, $0
+529. [Logical Issue (Boosting Reputation points)](https://hackerone.com/reports/60429) to HackerOne - 6 upvotes, $0
+530. [Cross-domain AJAX request](https://hackerone.com/reports/97948) to HackerOne - 6 upvotes, $0
+531. [profile cover can also load external URL's ](https://hackerone.com/reports/99687) to HackerOne - 6 upvotes, $0
+532. [Private Program Disclosure in /:handle/reports/draft.json endpoint](https://hackerone.com/reports/116032) to HackerOne - 6 upvotes, $0
+533. [Denial of Service any Report](https://hackerone.com/reports/118663) to HackerOne - 6 upvotes, $0
+534. [Websites opened from reports can change url of report page](https://hackerone.com/reports/124889) to HackerOne - 6 upvotes, $0
+535. [Signals get affected once reports closed as self ](https://hackerone.com/reports/108928) to HackerOne - 6 upvotes, $0
+536. [New hacktivity view discloses report IDs of non-public reports](https://hackerone.com/reports/127235) to HackerOne - 6 upvotes, $0
+537. [DOS Report  FILE html inside \<code\> in markdown](https://hackerone.com/reports/127827) to HackerOne - 6 upvotes, $0
+538. [Partial disclosure of undisclosed programs through \<meta\> tags](https://hackerone.com/reports/302620) to HackerOne - 6 upvotes, $0
+539. [CSV injection in the credentials export](https://hackerone.com/reports/1131887) to HackerOne - 6 upvotes, $0
+540. [Team member invitations to sandboxed teams are not invalidated consistently](https://hackerone.com/reports/46429) to HackerOne - 5 upvotes, $500
+541. [Issue with password change](https://hackerone.com/reports/38343) to HackerOne - 5 upvotes, $500
+542. [Issue with remember_user_token](https://hackerone.com/reports/7931) to HackerOne - 5 upvotes, $150
+543. [Improper filtering of classes used in codeblocks in Markdown](https://hackerone.com/reports/12815) to HackerOne - 5 upvotes, $0
+544. [No option to logout concurrent sessions](https://hackerone.com/reports/20122) to HackerOne - 5 upvotes, $0
+545. [Improper way of validating a program](https://hackerone.com/reports/44888) to HackerOne - 5 upvotes, $0
+546. [HTTPS is not enforced for objects stored by HackerOne on Amazon S3](https://hackerone.com/reports/43280) to HackerOne - 5 upvotes, $0
+547. [Substantially weakened authenticity verification when using 'Remember me for a week'](https://hackerone.com/reports/49357) to HackerOne - 5 upvotes, $0
+548. [Missing spf flags for hackerone.com](https://hackerone.com/reports/57736) to HackerOne - 5 upvotes, $0
+549. [Homograph attack](https://hackerone.com/reports/58612) to HackerOne - 5 upvotes, $0
+550. [Homograph Attack](https://hackerone.com/reports/59372) to HackerOne - 5 upvotes, $0
+551. [Content Spoofing - External Link Warning Page](https://hackerone.com/reports/60402) to HackerOne - 5 upvotes, $0
+552. [Potential denial of service in hackerone.com/\<program\>/reward_settings](https://hackerone.com/reports/63865) to HackerOne - 5 upvotes, $0
+553. [mailto: link injection on https://hackerone.com/directory](https://hackerone.com/reports/66262) to HackerOne - 5 upvotes, $0
+554. [Email Notification should be get while changing Paypal Email](https://hackerone.com/reports/62827) to HackerOne - 5 upvotes, $0
+555. [Minor Bug: Public un-compiled CSS with original sass, versioning, source map, comments, etc.](https://hackerone.com/reports/90367) to HackerOne - 5 upvotes, $0
+556. [Minimum bounty of a private program is visible for users that were removed from the program](https://hackerone.com/reports/94336) to HackerOne - 5 upvotes, $0
+557. [attack in not an authorized user](https://hackerone.com/reports/111676) to HackerOne - 5 upvotes, $0
+558. [Private Program Disclosure in /:handle/settings/allow_report_submission.json endpoint](https://hackerone.com/reports/116798) to HackerOne - 5 upvotes, $0
+559. [Possible XSS](https://hackerone.com/reports/123278) to HackerOne - 5 upvotes, $0
+560. [Add text to the title of the page "Thanks"](https://hackerone.com/reports/44359) to HackerOne - 5 upvotes, $0
+561. [Spamming any user from Reset Password Function](https://hackerone.com/reports/12782) to HackerOne - 5 upvotes, $0
+562. [HackerOne Important Emails Notification are sent in clear-text](https://hackerone.com/reports/127175) to HackerOne - 5 upvotes, $0
+563. [URL Crashing browser. {Tested on firefox, Chrome and Safari}](https://hackerone.com/reports/39139) to HackerOne - 5 upvotes, $0
+564. [Information Disclosure which violate program privacy](https://hackerone.com/reports/313075) to HackerOne - 5 upvotes, $0
+565. [Edit Auto Response Messages](https://hackerone.com/reports/123027) to HackerOne - 4 upvotes, $1000
+566. [Logic error with notifications: user that has left team continues to receive notifications and can not 'clean' this area on account](https://hackerone.com/reports/63729) to HackerOne - 4 upvotes, $500
+567. [Private Program and bounty details disclosed as part of JSON search response](https://hackerone.com/reports/80936) to HackerOne - 4 upvotes, $500
+568. [Mediation link can be accepted by other users](https://hackerone.com/reports/123420) to HackerOne - 4 upvotes, $500
+569. [Denial of Service](https://hackerone.com/reports/17785) to HackerOne - 4 upvotes, $100
+570. [Criptographic Issue: Strisct Transport Security with not good max age..(TOO SHORT!)](https://hackerone.com/reports/3709) to HackerOne - 4 upvotes, $0
+571. [Arbitrary file uploads to Amazon WS.](https://hackerone.com/reports/7929) to HackerOne - 4 upvotes, $0
+572. [Cache leads to Privacy leaks](https://hackerone.com/reports/17105) to HackerOne - 4 upvotes, $0
+573. [Account Hijacking (Only rare case scenario)](https://hackerone.com/reports/21083) to HackerOne - 4 upvotes, $0
+574. [Window Opener Property Bug](https://hackerone.com/reports/27987) to HackerOne - 4 upvotes, $0
+575. [Breaking Bugs as team member](https://hackerone.com/reports/38232) to HackerOne - 4 upvotes, $0
+576. [Reflected File Download attack allows attacker to 'upload' executables to hackerone.com domain](https://hackerone.com/reports/50658) to HackerOne - 4 upvotes, $0
+577. [Marking notifications as read CSRF bug](https://hackerone.com/reports/5946) to HackerOne - 4 upvotes, $0
+578. [(lack of) smtp transport layer security](https://hackerone.com/reports/6547) to HackerOne - 4 upvotes, $0
+579. [Number of invited researchers disclosed as part of JSON search response](https://hackerone.com/reports/80597) to HackerOne - 4 upvotes, $0
+580. [Content spoofing on invitations page ](https://hackerone.com/reports/92607) to HackerOne - 4 upvotes, $0
+581. [HackerOne Private Programs users disclosure and de-anonymous-ize](https://hackerone.com/reports/92716) to HackerOne - 4 upvotes, $0
+582. [Sending emails (via HackerOne) impersonating other users](https://hackerone.com/reports/123743) to HackerOne - 4 upvotes, $0
+583. [Email Address Leak](https://hackerone.com/reports/123170) to HackerOne - 4 upvotes, $0
+584. [Disclosure of private programs that have an "external" page on HackerOne](https://hackerone.com/reports/124611) to HackerOne - 4 upvotes, $0
+585. [Putting link inside link in markdown](https://hackerone.com/reports/115205) to HackerOne - 4 upvotes, $0
+586. [Distinguish EP+Private vs Private programs in HackerOne](https://hackerone.com/reports/118965) to HackerOne - 4 upvotes, $0
+587. [Content Spoofing via reports](https://hackerone.com/reports/32137) to HackerOne - 4 upvotes, $0
+588. [Issue with password change in Disabled Account](https://hackerone.com/reports/279914) to HackerOne - 4 upvotes, $0
+589. [Reputation gain split by company can be used to track the existence of otherwise undisclosed reports](https://hackerone.com/reports/311449) to HackerOne - 4 upvotes, $0
+590. [User with Read-Only permissions can request/approve public disclosure](https://hackerone.com/reports/109483) to HackerOne - 3 upvotes, $500
+591. [User with Read-Only permissions can edit the Internal comment Activities on Bug Reports After Revoke the team access permissions](https://hackerone.com/reports/119221) to HackerOne - 3 upvotes, $500
+592. [Internal bounty and swag details disclosed as part of JSON response](https://hackerone.com/reports/81083) to HackerOne - 3 upvotes, $500
+593. [Potential denial of service in hackerone.com/teams/new](https://hackerone.com/reports/13748) to HackerOne - 3 upvotes, $0
+594. [Fake URL + Additional vectors for homograph attack](https://hackerone.com/reports/59469) to HackerOne - 3 upvotes, $0
+595. [External URL page bypass](https://hackerone.com/reports/63158) to HackerOne - 3 upvotes, $0
+596. [Weak HSTS age in support hackerone site](https://hackerone.com/reports/86067) to HackerOne - 3 upvotes, $0
+597. [Hackerone impersonation](https://hackerone.com/reports/97377) to HackerOne - 3 upvotes, $0
+598. [Abusing HOF rankings in limited circumstances](https://hackerone.com/reports/118684) to HackerOne - 3 upvotes, $0
+599. [CSV Injection via the CSV export feature](https://hackerone.com/reports/124223) to HackerOne - 3 upvotes, $0
+600. [SECURITY: Referencing  previous Reports attachment_IDs on new Reports via Draft_Sync DELETES Attachments](https://hackerone.com/reports/123615) to HackerOne - 3 upvotes, $0
+601. [Redirection Page throwing error instead of redirecting to site](https://hackerone.com/reports/67929) to HackerOne - 3 upvotes, $0
+602. [Reverse Tabnabbing Vulnerability in Outgoing Links](https://hackerone.com/reports/284143) to HackerOne - 3 upvotes, $0
+603. [User with Read-Only permissions can manually public disclosure the report ](https://hackerone.com/reports/118718) to HackerOne - 2 upvotes, $500
+604. [Notification of previous signed out user leakage.](https://hackerone.com/reports/26395) to HackerOne - 2 upvotes, $0
+605. [Requesting unknown file type returns Ruby object w/ address](https://hackerone.com/reports/109420) to HackerOne - 2 upvotes, $0
+606. [User with Read-Only permissions can edit the SwagAwarded Activities on Bug Reports](https://hackerone.com/reports/118731) to HackerOne - 2 upvotes, $0
+607. [Denial of service in report view.](https://hackerone.com/reports/140720) to HackerOne - 2 upvotes, $0
+608. [Pending member invitations are not revoked on program name change](https://hackerone.com/reports/275293) to HackerOne - 2 upvotes, $0
